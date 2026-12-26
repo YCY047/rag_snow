@@ -1,0 +1,177 @@
+[
+  {
+    "card_id": "SAD-DEF-01",
+    "module": "Basic Knowledge & Symptoms",
+    "category": "Clinical Definition & Diagnosis",
+    "cbt_stage_mapping": "General / Step 1",
+    "title": "Clinical Definition and Diagnostic Criteria of SAD",
+    "keywords": [
+      "seasonal affective disorder",
+      "seasonal pattern",
+      "major depressive disorder",
+      "DSM-5",
+      "ICD-11",
+      "autumn onset",
+      "spring remission"
+    ],
+    "content": "Seasonal Affective Disorder (SAD) is classified as a 'seasonal pattern' modifier of recurrent major depressive disorder (MDD). To meet DSM-5 and ICD-11 diagnostic criteria, an individual must demonstrate a consistent seasonal relationship between the onset of depressive episodes—typically in autumn or winter—and spontaneous remission in spring for at least two consecutive years without intervening relapses. Furthermore, these seasonal depressive episodes must markedly outnumber any previous non-seasonal depressive episodes.",
+    "source": "Melton et al. (2025)"
+  },
+  {
+    "card_id": "SAD-SYM-01",
+    "module": "Basic Knowledge & Symptoms",
+    "category": "Symptom Profile",
+    "cbt_stage_mapping": "General / Step 1",
+    "title": "Core Depressive and Atypical Winter Symptoms",
+    "keywords": [
+      "fatigue",
+      "hypersomnia",
+      "carbohydrate craving",
+      "weight gain",
+      "atypical depression",
+      "hypomania",
+      "anhedonia"
+    ],
+    "content": "Like non-seasonal MDD, SAD involves depressed mood and loss of interest or pleasure lasting at least two weeks, alongside symptoms such as poor concentration, feelings of worthlessness, psychomotor changes, or suicidal ideation. However, SAD is distinctively associated with atypical depressive (reverse vegetative) symptoms, including pronounced daytime fatigue, hypersomnia (excessive sleeping), intense carbohydrate cravings, and weight gain. During spring and summer months, some individuals with SAD also experience hypomanic features marked by above-average motivation and increased social interaction.",
+    "source": "Melton et al. (2025); Rohan et al. (2004)"
+  },
+  {
+    "card_id": "SAD-EPI-01",
+    "module": "Basic Knowledge & Symptoms",
+    "category": "Epidemiology & Etiology",
+    "cbt_stage_mapping": "General / Step 2",
+    "title": "Prevalence and Biological Etiology of SAD",
+    "keywords": [
+      "prevalence",
+      "latitude",
+      "circadian rhythm",
+      "daylight",
+      "neurotransmitters",
+      "hormones",
+      "biological etiology"
+    ],
+    "content": "SAD affects approximately 2 million people in the United Kingdom and 12 million across northern Europe. While North American studies suggest that SAD prevalence rises with increasing distance from the equator, European research indicates that latitude alone is not significant and points to climate, genetics, and societal context as contributing factors. Biological models attribute SAD to reduced daylight exposure in winter and increased light in summer, which shifts circadian rhythms and disrupts the regulation of mood-related neurotransmitters and hormones.",
+    "source": "Melton et al. (2025)"
+  },
+  {
+    "card_id": "SAD-PE-01",
+    "module": "Core Treatment Methods",
+    "category": "Psychoeducation",
+    "cbt_stage_mapping": "Step 2: Psychoeducation & Normalization",
+    "title": "Psychoeducation: Breaking the SAD Vicious Cycle",
+    "keywords": [
+      "Coping with the Seasons",
+      "psychoeducation",
+      "vicious cycle",
+      "rationale",
+      "self-blame",
+      "normalization"
+    ],
+    "content": "In the Coping with the Seasons CBT-SAD protocol, treatment begins with psychoeducation on the onset, maintenance, and therapeutic rationale of SAD. CBT focuses on breaking the vicious cycle in which negative emotions, physical sensations (such as low energy and fatigue), maladaptive cognitions, and withdrawal behaviors reinforce one another. Helping clients understand that winter sluggishness stems from an interaction of seasonal shifts and psychological responses—rather than personal laziness or failure—reduces self-blame and supports healthier coping strategies.",
+    "source": "Melton et al. (2025); Rohan et al. (2004, 2015)"
+  },
+  {
+    "card_id": "SAD-BA-01",
+    "module": "Core Treatment Methods",
+    "category": "Behavioral Activation",
+    "cbt_stage_mapping": "Step 4: Behavioral Activation",
+    "title": "Behavioral Activation: Combating Winter Anhedonia and Withdrawal",
+    "keywords": [
+      "behavioral activation",
+      "Pleasant Events Schedule",
+      "winter anhedonia",
+      "withdrawal",
+      "rumination",
+      "sleep schedule",
+      "daily momentum"
+    ],
+    "content": "Winter anhedonia, reduced activity, and rumination are key psychological factors maintaining SAD. CBT-SAD applies behavioral activation to counteract hibernation-like withdrawal by using the Pleasant Events Schedule to help clients identify and schedule enjoyable, manageable wintertime activities. Practical SAD-management behaviors—such as maintaining a regular sleep schedule, brightening the home environment, and sustaining social contact—help interrupt inactivity and gradually rebuild daily momentum even when initial motivation is low.",
+    "source": "Melton et al. (2025); Rohan et al. (2004)"
+  },
+  {
+    "card_id": "SAD-CR-01",
+    "module": "Core Treatment Methods",
+    "category": "Cognitive Restructuring",
+    "cbt_stage_mapping": "Step 5: Cognitive Restructuring",
+    "title": "Cognitive Restructuring: Challenging SAD-Specific Seasonal Beliefs",
+    "keywords": [
+      "cognitive restructuring",
+      "maladaptive seasonal beliefs",
+      "SAD-specific cognitions",
+      "winter",
+      "light",
+      "weather",
+      "negative automatic thoughts"
+    ],
+    "content": "Beyond addressing general depressive thoughts, CBT-SAD specifically targets SAD-related cognitions concerning winter, reduced daylight, and cold weather. Cognitive restructuring guides clients to identify, evaluate, and reframe maladaptive seasonal beliefs and rigid negative automatic thoughts (e.g., assuming that dark winter days make productivity or enjoyment impossible). Developing balanced, flexible perspectives on seasonal changes helps alleviate acute depressive symptoms and protects against future winter episodes.",
+    "source": "Melton et al. (2025); Rohan et al. (2004, 2015)"
+  },
+  {
+    "card_id": "SAD-RP-01",
+    "module": "Additional Clinical Knowledge",
+    "category": "Relapse Prevention",
+    "cbt_stage_mapping": "Step 6: Relapse Prevention",
+    "title": "Relapse Prevention: Recognizing Early Winter Warning Signs",
+    "keywords": [
+      "relapse prevention",
+      "negative anticipatory thoughts",
+      "early warning signs",
+      "maintenance",
+      "recurrence"
+    ],
+    "content": "Before concluding the CBT-SAD protocol, clients build a personalized relapse-prevention plan to sustain their treatment gains across future winters. The plan focuses on spotting early warning cues—specifically negative anticipatory thoughts about the upcoming winter season and the earliest signs of SAD-related behavioral withdrawal. Recognizing these signals early prompts clients to proactively re-apply behavioral activation and cognitive restructuring skills, reducing the likelihood of a full depressive recurrence.",
+    "source": "Melton et al. (2025); Rohan et al. (2004)"
+  },
+  {
+    "card_id": "SAD-LT-01",
+    "module": "Additional Clinical Knowledge",
+    "category": "Alternative & Combined Treatments",
+    "cbt_stage_mapping": "General / Treatment Options",
+    "title": "Light Therapy, Pharmacology, and Combined CBT+LT",
+    "keywords": [
+      "light therapy",
+      "10000 lux",
+      "pharmacology",
+      "antidepressants",
+      "melatonin",
+      "adherence",
+      "CBT+LT"
+    ],
+    "content": "Biological treatments for SAD include pharmacotherapy (such as second-generation antidepressants, agomelatine, or melatonin) and light therapy (LT), which uses bright-white full-spectrum light boxes (typically 5,000 to 10,000 lux for at least 30 minutes daily after awakening) to resynchronize circadian rhythms and boost serotonin. However, around 47% of patients do not remit with LT alone, roughly one-third struggle with daily adherence, mild side effects (headaches, eye irritation, nausea) can occur, and post-trial discontinuation reaches 59%. Combined CBT+LT integrates both approaches.",
+    "source": "Melton et al. (2025); Rohan et al. (2004, 2015)"
+  },
+  {
+    "card_id": "SAD-EFF-01",
+    "module": "Additional Clinical Knowledge",
+    "category": "Clinical Efficacy Evidence",
+    "cbt_stage_mapping": "General / Treatment Confidence",
+    "title": "Acute and Long-Term Efficacy: CBT-SAD vs. Light Therapy",
+    "keywords": [
+      "randomized controlled trial",
+      "meta-analysis",
+      "remission rate",
+      "relapse rate",
+      "long-term follow-up",
+      "efficacy"
+    ],
+    "content": "In a 177-participant randomized clinical trial, 6 weeks of CBT-SAD achieved acute post-treatment outcomes comparable to daily LT, with SIGH-SAD remission rates of 47.6% vs. 47.2% (and BDI-II remission of 56.0% vs. 63.6%). Crucially, a meta-analysis of three RCTs (n = 220) found that CBT yielded significantly lower depressive symptoms than LT at 1- to 2-year follow-up (MD = -4.5, 95% CI [-6.88, -2.12], p < 0.05). In an earlier 1-year follow-up trial, relapse rates were 0% for both CBT and CBT+LT compared to 62.5% for LT alone.",
+    "source": "Rohan et al. (2004, 2015); Melton et al. (2025)"
+  },
+  {
+    "card_id": "SAD-PRO-01",
+    "module": "Additional Clinical Knowledge",
+    "category": "Protocol Format & Assessment",
+    "cbt_stage_mapping": "General / Clinical Context",
+    "title": "Condensed 6-Week CBT-SAD Format and Assessment Scales",
+    "keywords": [
+      "6-week protocol",
+      "12 sessions",
+      "SIGH-SAD",
+      "BDI-II",
+      "HAM-D",
+      "springtime remission"
+    ],
+    "content": "While traditional CBT for non-seasonal depression typically spans 12 to 20 weekly 1-hour sessions, the Coping with the Seasons CBT-SAD protocol condenses treatment into 12 group sessions (4–8 participants) held twice weekly for 90 minutes over 6 weeks. This accelerated schedule prevents natural springtime remission from confounding acute winter treatment. Clinical trials commonly evaluate SAD severity using the SIGH-SAD—combining the 21-item HAM-D with an 8-item atypical SAD subscale (assessing hypersomnia and carbohydrate craving)—and the 21-item self-report BDI-II.",
+    "source": "Melton et al. (2025); Rohan et al. (2004, 2015)"
+  }
+]

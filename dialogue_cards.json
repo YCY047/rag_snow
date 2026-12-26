@@ -1,0 +1,1802 @@
+[
+  {
+    "card_id": "DIA-0001",
+    "stage": "STAGE_1",
+    "embedding_key": "Once it got cold, the casual outdoor get-togethers stopped. Most weeknights feel empty now.",
+    "ideal_response": "Those evenings sound harder without the easy company. How have you been filling that gap?",
+    "emotion_tags": [
+      "loneliness"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0002",
+    "stage": "STAGE_1",
+    "embedding_key": "I came out of class into pitch darkness and thought, \"Here we go again.\"",
+    "ideal_response": "It sounds like you've noticed this before. What happens to your energy around that time of day?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0003",
+    "stage": "STAGE_1",
+    "embedding_key": "After work I was so tired I kept losing my place playing music I knew by heart.",
+    "ideal_response": "After a tiring day, even music you know by heart was hard to follow. I can hear how much that bothered you.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0004",
+    "stage": "STAGE_1",
+    "embedding_key": "Maybe I'm not terrible at taking care of my pet. I'm just drained on dark evenings, and realizing that feels less hopeless.",
+    "ideal_response": "You're giving yourself some credit for how much care takes out of you on dark evenings. I'm glad that thought brings a little relief.",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0005",
+    "stage": "STAGE_1",
+    "embedding_key": "Looking back, I can see I jumped to a conclusion. In the moment it felt like a fact.",
+    "ideal_response": "That makes sense. It can be hard to see the steps in between when you're right in the middle of it.",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0006",
+    "stage": "STAGE_1",
+    "embedding_key": "I brush off compliments at work because I'm worried I'll sound like I'm fishing for praise.",
+    "ideal_response": "It's tricky wanting to connect while worrying how you'll come across. When did you start feeling that way?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0007",
+    "stage": "STAGE_1",
+    "embedding_key": "I felt so unprepared that I don't think I deserve to feel good about how I did.",
+    "ideal_response": "It's hard to enjoy what you achieved when your mind keeps going back to how unprepared you felt. That sounds like a lonely place to be.",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0008",
+    "stage": "STAGE_1",
+    "embedding_key": "I practice less in the evenings now. Yesterday I kept missing notes in a familiar piece.",
+    "ideal_response": "That sounds frustrating. What went through your mind when you missed those notes?",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0009",
+    "stage": "STAGE_1",
+    "embedding_key": "This winter I feel flat after exercising and I'm much harsher with myself than usual.",
+    "ideal_response": "You're still putting in the effort to exercise, and afterward you feel flat. Being so hard on yourself on top of that sounds exhausting.",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0010",
+    "stage": "STAGE_1",
+    "embedding_key": "I thought I was the worst at my job. I felt so ashamed I couldn't remember anything I'd done right.",
+    "ideal_response": "That rush of shame sounds painful. In that moment, it was as if all the work you'd done well had disappeared.",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0011",
+    "stage": "STAGE_1",
+    "embedding_key": "Leaving home after dark feels like going out at bedtime. Daytime activities are so much easier to get excited about.",
+    "ideal_response": "The time of day seems to make a real difference for you. Have other parts of your routine shifted too?",
+    "emotion_tags": [
+      "withdrawal"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0012",
+    "stage": "STAGE_1",
+    "embedding_key": "I'm tired all the time, barely see daylight and leave chores sitting for days after work.",
+    "ideal_response": "By the time you get home, even the everyday chores feel out of reach. I hear how worn out you are.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0013",
+    "stage": "STAGE_1",
+    "embedding_key": "I kept making mistakes while practicing and thought I'd never be good again.",
+    "ideal_response": "It hurts to struggle with something you've worked at. I can hear how quickly those mistakes turned into a fear about the future.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0014",
+    "stage": "STAGE_1",
+    "embedding_key": "I hoped starting a new job would help me feel better, but I get irritated most afternoons.",
+    "ideal_response": "It's frustrating when something you hoped would help feels this hard. Could you walk me through one recent afternoon?",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0015",
+    "stage": "STAGE_1",
+    "embedding_key": "I was late to my new job for the first time this morning. I can't stop thinking about it.",
+    "ideal_response": "You were late once, and you've been reliving it all day. That sounds exhausting, especially when you're still finding your feet at work.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0016",
+    "stage": "STAGE_1",
+    "embedding_key": "I thought sleeping more and not starting things meant I was boring. I hadn't connected it to the early darkness.",
+    "ideal_response": "You're noticing a possible link with the darker evenings. What goes through your mind when you can't get started?",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0017",
+    "stage": "STAGE_1",
+    "embedding_key": "Part of me knows I'm exaggerating, but the anxiety still feels strong in the evenings.",
+    "ideal_response": "You can recognize that a worry is exaggerated and still feel it intensely. It makes sense that evenings are hard even with that insight.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0018",
+    "stage": "STAGE_1",
+    "embedding_key": "Is it strange to feel so guilty over one test?",
+    "ideal_response": "It's okay to be surprised by how much guilt you're feeling. You don't have to justify it by how big the test was.",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0019",
+    "stage": "STAGE_1",
+    "embedding_key": "I've stopped volunteering for a while and I keep putting off going back.",
+    "ideal_response": "Thanks for telling me. When did you first notice things starting to shift?",
+    "emotion_tags": [
+      "withdrawal"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0020",
+    "stage": "STAGE_1",
+    "embedding_key": "Since autumn I've felt heavy and slow. I have to drag myself through things I used to enjoy.",
+    "ideal_response": "It sounds like you're dragging yourself through the very things you used to look forward to. I can hear how heavy that feels.",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0021",
+    "stage": "STAGE_1",
+    "embedding_key": "Since mornings got darker, I have to argue with myself to leave home. I still go, but I'm worn out by evening.",
+    "ideal_response": "Getting out the door takes a real effort on those dark mornings. You're still doing it, and that effort deserves some credit.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0022",
+    "stage": "STAGE_1",
+    "embedding_key": "Maybe I'm just lazy and dramatic.",
+    "ideal_response": "I hear how hard you're being on yourself. We can take a moment here without deciding what any of this says about you.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0023",
+    "stage": "STAGE_1",
+    "embedding_key": "Scheduling problems annoy me in summer too. This year I just can't let them go.",
+    "ideal_response": "You've noticed the frustration across seasons. What's different about how long it stays with you now?",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0024",
+    "stage": "STAGE_1",
+    "embedding_key": "What I did felt worth nothing. I know that sounds dramatic.",
+    "ideal_response": "I hear you. You can tell me how worthless it felt without having to soften it for me.",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0025",
+    "stage": "STAGE_1",
+    "embedding_key": "I spend evenings comparing myself to people online and sometimes skip my stretches because I feel beaten.",
+    "ideal_response": "Evenings spent measuring yourself against other people sound draining. By the time you get to your stretches, you already feel defeated.",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0026",
+    "stage": "STAGE_1",
+    "embedding_key": "Since it got cold I've been indoors more. Even tiny mistakes embarrass me and I hesitate to start familiar tasks.",
+    "ideal_response": "Small mistakes have started to feel so painful that even starting is harder. What does that hesitation look like in the evening?",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0027",
+    "stage": "STAGE_1",
+    "embedding_key": "I didn't feel a little off. I felt like I played terribly.",
+    "ideal_response": "I hear you. It felt awful to play that way, and we can leave it there for now.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0028",
+    "stage": "STAGE_1",
+    "embedding_key": "I've been away from volunteering without explaining why. I bet everyone thinks I'm lazy.",
+    "ideal_response": "Being away is hard enough without imagining what everyone might be saying about you. That's a lot of worry to carry back with you.",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0029",
+    "stage": "STAGE_1",
+    "embedding_key": "I almost skipped a volunteer shift for the first time and it scared me.",
+    "ideal_response": "That sounds unsettling. What was happening for you when you nearly skipped it?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0030",
+    "stage": "STAGE_1",
+    "embedding_key": "One bad morning makes me think I'm not really dedicated to running.",
+    "ideal_response": "I can see why a tough morning would sting when running matters to you. One hard morning doesn't have to settle how dedicated you are.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0031",
+    "stage": "STAGE_1",
+    "embedding_key": "My days blur together at the computer. I miss my friends but I've been hiding from them.",
+    "ideal_response": "Feeling stuck and missing people at the same time sounds hard. When did you first notice that shift?",
+    "emotion_tags": [
+      "loneliness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0032",
+    "stage": "STAGE_1",
+    "embedding_key": "I nearly cancelled today. I've been spiraling since I got to work late.",
+    "ideal_response": "Even getting here today took effort after a morning like that. It sounds like the worry has barely let up.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0033",
+    "stage": "STAGE_1",
+    "embedding_key": "One cold night damaged my plants and I thought my whole garden was ruined.",
+    "ideal_response": "Seeing the damage after just one cold night must have been a shock. I can hear how much that garden means to you.",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0034",
+    "stage": "STAGE_1",
+    "embedding_key": "I've felt flat since it started getting dark before my evening activities. My energy just disappeared.",
+    "ideal_response": "That sounds draining. What's a typical day like for you right now?",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0035",
+    "stage": "STAGE_1",
+    "embedding_key": "I love cooking, but when I get home in the dark, making dinner just for myself feels like a huge effort.",
+    "ideal_response": "You still love cooking, yet making dinner alone after dark feels like a huge undertaking. That sounds like a lonely change in your evenings.",
+    "emotion_tags": [
+      "loneliness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0036",
+    "stage": "STAGE_1",
+    "embedding_key": "A photo reminded me how much I enjoyed a moment before the rain. I'd completely forgotten the good part.",
+    "ideal_response": "It sounds unsettling to realize how much of that good moment had slipped away. I'm glad the photo brought some of it back.",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0037",
+    "stage": "STAGE_1",
+    "embedding_key": "The guilt is intense and it's there almost all the time.",
+    "ideal_response": "That guilt sounds relentless. We can sit with how hard it feels without trying to sort it all out right now.",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0038",
+    "stage": "STAGE_1",
+    "embedding_key": "I stay in when it gets dark early and make no plans. By the end of the weekend I'm restless and low.",
+    "ideal_response": "Staying in leaves you feeling worse than you expected. What do you imagine would happen if you went out?",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0039",
+    "stage": "STAGE_1",
+    "embedding_key": "I missed a deadline for an opportunity I really wanted. It scared me that I let that happen.",
+    "ideal_response": "That sounds like it really shook you. What was going through your mind as the deadline got closer?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0040",
+    "stage": "STAGE_1",
+    "embedding_key": "I'm keeping up with chores but snapping at people at home. I feel guilty and turn down invitations.",
+    "ideal_response": "You're keeping things running at home while feeling guilty about snapping at people. That sounds like a lot to carry in private.",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0041",
+    "stage": "STAGE_1",
+    "embedding_key": "Plenty of people go out in the rain. Blaming the weather just sounds like another word for lazy.",
+    "ideal_response": "I can see why the weather feels like an unsatisfying explanation to you. It's okay to be unsure what made going out so hard.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0042",
+    "stage": "STAGE_1",
+    "embedding_key": "By midafternoon I feel like I'm wading through mud. I make mistakes, check everything repeatedly and get even slower.",
+    "ideal_response": "You're working through that afternoon fog and spending even more time checking for mistakes. It sounds exhausting to feel yourself slowing down despite all that effort.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0043",
+    "stage": "STAGE_1",
+    "embedding_key": "Everyone hates it when it gets dark early. That's hardly a breakthrough.",
+    "ideal_response": "Fair enough. What have you actually noticed in your own energy as the evenings got darker?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0044",
+    "stage": "STAGE_1",
+    "embedding_key": "People make it sound so simple. To me it just feels like I'm bad at what I do now.",
+    "ideal_response": "It hurts when other people make something sound easy while you're struggling with it. I hear how deeply that's shaken your confidence.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0045",
+    "stage": "STAGE_1",
+    "embedding_key": "I've been dragging in the afternoons and stopped going for bike rides. It's dark by the time I finish work.",
+    "ideal_response": "The tired afternoons and missed rides seem to have arrived together. What do your evenings look like now?",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0046",
+    "stage": "STAGE_1",
+    "embedding_key": "I'm embarrassed that I have nothing to talk about. I avoid opening group messages because I expect to feel unwanted.",
+    "ideal_response": "It sounds lonely to expect rejection before you've even opened the messages. Even looking at the group chat feels like a risk.",
+    "emotion_tags": [
+      "withdrawal"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0047",
+    "stage": "STAGE_1",
+    "embedding_key": "I've been more irritable since the days got shorter. Please don't just blame the weather.",
+    "ideal_response": "I hear you. We can leave the weather out of it and take your frustration seriously.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "negative",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0048",
+    "stage": "STAGE_1",
+    "embedding_key": "I keep imagining friends criticizing my cooking even though nobody has actually said anything.",
+    "ideal_response": "Imagining your friends criticizing something you made sounds painful. That picture is weighing on you even without anyone saying it aloud.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0049",
+    "stage": "STAGE_1",
+    "embedding_key": "When I feel beaten I skip stretching and eat whatever's handy. Go ahead and add that to my list of faults.",
+    "ideal_response": "I'm here to listen. You don't need to defend how you got through a hard evening.",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0050",
+    "stage": "STAGE_1",
+    "embedding_key": "When people start talking about their successes I go quiet or find something else to do.",
+    "ideal_response": "You've noticed yourself pulling away from those conversations. What goes through your mind just before you leave?",
+    "emotion_tags": [
+      "withdrawal"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0051",
+    "stage": "STAGE_1",
+    "embedding_key": "I don't see what putting a number on how I feel changes.",
+    "ideal_response": "It's fair to wonder what a rating adds. It can help you compare different days, and you can also describe how you feel in words.",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0052",
+    "stage": "STAGE_1",
+    "embedding_key": "I sleep as much as usual but wake up with nothing to look forward to. I dread going out in the cold.",
+    "ideal_response": "Waking up with so little to look forward to sounds hard. Facing the cold on top of that feels like a lot before the day's even begun.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0053",
+    "stage": "STAGE_1",
+    "embedding_key": "I saw a photo of a good moment I'd forgotten. I'm scared the whole season will slip by like that.",
+    "ideal_response": "That photo seems to have brought back something important. Would you like to tell me about that moment?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0054",
+    "stage": "STAGE_1",
+    "embedding_key": "I still go to required activities, but I've dropped the optional ones. I just want to stay home after dark.",
+    "ideal_response": "You're still getting to the things you have to do. It sounds like there's little energy left for anything else once it gets dark.",
+    "emotion_tags": [
+      "withdrawal"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0055",
+    "stage": "STAGE_1",
+    "embedding_key": "Cutting down on gaming before bed helped my mornings, but the afternoon slump came right back. What's the point?",
+    "ideal_response": "You noticed that changing your evenings helped your mornings. That observation still counts, even with the afternoon slump coming back.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "negative",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0056",
+    "stage": "STAGE_1",
+    "embedding_key": "So now I'm impatient and a coward because I've been avoiding things?",
+    "ideal_response": "I hear how harsh those words sound. Let's slow down and leave the labels aside for now.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0057",
+    "stage": "STAGE_1",
+    "embedding_key": "I still get out the door on dark mornings, but it takes an argument with myself. I'm cranky after work too.",
+    "ideal_response": "Getting out the door on dark mornings takes effort that other people might never see. Give yourself some credit for showing up even when it's hard.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0058",
+    "stage": "STAGE_1",
+    "embedding_key": "Everyone gets tired. Not everyone falls apart when they're practicing music.",
+    "ideal_response": "You're right to want an explanation that fits your experience. Saying everyone gets tired hardly captures how upsetting practice has become for you.",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0059",
+    "stage": "STAGE_1",
+    "embedding_key": "I had a beautiful day outdoors but one painful moment made the whole outing feel like a disaster.",
+    "ideal_response": "One painful moment seems to take up so much space when you look back. It's hard to feel that good day slipping out of view.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0060",
+    "stage": "STAGE_1",
+    "embedding_key": "Since the clocks changed I go home in the dark. Mornings are a struggle and by late afternoon my brain feels done.",
+    "ideal_response": "The days feel harder at both ends. What's happening around the time you run out of steam?",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0061",
+    "stage": "STAGE_2",
+    "embedding_key": "Nothing new happened on those dark afternoons. I just spent longer dwelling on things.",
+    "ideal_response": "That's an interesting distinction. How would you view someone else struggling through the same tiring stretch?",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Alternative Perspective"
+  },
+  {
+    "card_id": "DIA-0062",
+    "stage": "STAGE_2",
+    "embedding_key": "I want a job I enjoy and I want my hard work to count. Looking for work feels like begging.",
+    "ideal_response": "Wanting work you enjoy and wanting your effort to count both make sense. Having to keep asking for a chance can feel really uncomfortable.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "positive",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0063",
+    "stage": "STAGE_2",
+    "embedding_key": "I exercised less in past winters too, but I could switch off after work. Now I dwell on work all evening.",
+    "ideal_response": "You've spotted a difference between this winter and earlier ones. How has your energy been during the workday?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0064",
+    "stage": "STAGE_2",
+    "embedding_key": "I went straight into worrying about a bad result without asking what actually felt hard.",
+    "ideal_response": "It's easy to get ahead of the facts when you're worried. What would you ask a friend who thought one bad result predicted every future one?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Alternative Perspective"
+  },
+  {
+    "card_id": "DIA-0065",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm sure trying something new won't change how I feel. I'm worried I'll look like I'm making a fuss.",
+    "ideal_response": "You have a pretty clear prediction about what would happen. Would you be open to a small test to see how it actually feels?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Behavior Experiment"
+  },
+  {
+    "card_id": "DIA-0066",
+    "stage": "STAGE_2",
+    "embedding_key": "I've been counting sensible decisions to skip exercise when I might get hurt as failures.",
+    "ideal_response": "You're seeing a difference between protecting yourself and failing. What evidence would you use to decide whether an alternative activity counts?",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0067",
+    "stage": "STAGE_2",
+    "embedding_key": "My worries feel much more convincing early on a dark morning than they do later.",
+    "ideal_response": "That's a difference you could check. How would you expect your mood and energy to feel after a short indoor activity on a dark morning?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Behavior Experiment"
+  },
+  {
+    "card_id": "DIA-0068",
+    "stage": "STAGE_2",
+    "embedding_key": "I wish I could feel excited about winning something without adding a dozen reasons it doesn't count.",
+    "ideal_response": "There are two sides to how you're seeing the win. Which facts might get left out when you dismiss it?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Evidence-Based Questioning"
+  },
+  {
+    "card_id": "DIA-0069",
+    "stage": "STAGE_2",
+    "embedding_key": "My worry has eased quite a bit and I feel less discouraged, even though it hasn't gone away.",
+    "ideal_response": "I'm glad the worry has eased a little. What feels different now?",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0070",
+    "stage": "STAGE_2",
+    "embedding_key": "The thought still comes up but it doesn't feel like a fact anymore.",
+    "ideal_response": "There's a little more distance from the thought now. How could you put a more balanced version into words using what you've noticed?",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0071",
+    "stage": "STAGE_2",
+    "embedding_key": "Maybe the other person was just tired or dealing with something of their own.",
+    "ideal_response": "You've made room for a possibility you hadn't considered before. It takes some flexibility to see what might be happening on the other person's side.",
+    "emotion_tags": [
+      "hope"
+    ],
+    "attitude": "positive",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0072",
+    "stage": "STAGE_2",
+    "embedding_key": "I left a job unfinished, I've been slower organizing things and I can't focus like I used to.",
+    "ideal_response": "You've named what's been difficult. What are some specific tasks you've completed well this year?",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Evidence-Based Questioning"
+  },
+  {
+    "card_id": "DIA-0073",
+    "stage": "STAGE_2",
+    "embedding_key": "I keep predicting I'll lose my place and mess up every performance from now on.",
+    "ideal_response": "That prediction covers every future performance. What facts have you noticed that support it?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0074",
+    "stage": "STAGE_2",
+    "embedding_key": "At first I was just annoyed about a hike. Weeks later when my energy dropped I remembered it as a disaster.",
+    "ideal_response": "The day stayed the same while your memory of it changed. How would you describe the day now, taking both moments into account?",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0075",
+    "stage": "STAGE_2",
+    "embedding_key": "When it gets dark before I leave work, I go straight home, sleep longer and start making excuses to friends.",
+    "ideal_response": "Your evenings seem to get smaller as the days get shorter. I hear how going straight home and pulling away from friends have started to go together.",
+    "emotion_tags": [
+      "withdrawal"
+    ],
+    "attitude": "positive",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0076",
+    "stage": "STAGE_2",
+    "embedding_key": "Holding on to this expectation gets in my way, but giving it up feels like saying my education doesn't matter.",
+    "ideal_response": "It makes sense to want to protect something important to you. How might you soften that expectation while keeping what you value?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0077",
+    "stage": "STAGE_2",
+    "embedding_key": "I feel bad that people close to me don't know my energy has dipped. Should I tell someone?",
+    "ideal_response": "You could treat telling one person as a small experiment. What do you predict would happen if you shared that?",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0078",
+    "stage": "STAGE_2",
+    "embedding_key": "I'd like to walk at lunch twice a week. What if meetings run over or it's pouring?",
+    "ideal_response": "Those are real obstacles to plan around. What could you put in place ahead of time for days like that?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Problem-Solving Skills Training"
+  },
+  {
+    "card_id": "DIA-0079",
+    "stage": "STAGE_2",
+    "embedding_key": "I really have been making more small mistakes at work lately. That part is true.",
+    "ideal_response": "That's worth acknowledging. What evidence might point away from the idea that you're bad at your job?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Evidence-Based Questioning"
+  },
+  {
+    "card_id": "DIA-0080",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm new at work and I've been snoozing most mornings. I was late once and I'm afraid it'll happen again.",
+    "ideal_response": "You've named some real concerns. What does that one late arrival actually tell you about what will happen next?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "positive",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Evidence-Based Questioning"
+  },
+  {
+    "card_id": "DIA-0081",
+    "stage": "STAGE_2",
+    "embedding_key": "Frost damaged part of my garden. Most of it is still alive but I feel like I messed up.",
+    "ideal_response": "It makes sense to feel disappointed about the damage even with most of the garden still alive. What part of that loss is weighing on you?",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0082",
+    "stage": "STAGE_2",
+    "embedding_key": "When nobody replies to my message I feel lonely, embarrassed and unwanted.",
+    "ideal_response": "That silence can feel personal. What other explanations could there be for nobody answering that evening?",
+    "emotion_tags": [
+      "loneliness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0083",
+    "stage": "STAGE_2",
+    "embedding_key": "I could spend a little longer outside with my pet, but I don't have the energy every night.",
+    "ideal_response": "You can want more time outside with your pet and still have limits on your energy. It's okay to leave some evenings open.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0084",
+    "stage": "STAGE_2",
+    "embedding_key": "I can't feel proud of what I achieved and I'm really disappointed.",
+    "ideal_response": "It's painful to miss out on that feeling of pride. What would you say to someone else who achieved the same thing and felt this way?",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Alternative Perspective"
+  },
+  {
+    "card_id": "DIA-0085",
+    "stage": "STAGE_2",
+    "embedding_key": "Every night feels like the right answer, but realistically I could manage a few evenings.",
+    "ideal_response": "You've been honest about how many evenings you can manage. That gives you a starting point you can actually work with.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0086",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm not going back outside every day in the cold. Twice a week while I'm already in my coat might work.",
+    "ideal_response": "Twice a week sounds like a reasonable limit in the cold. It makes sense to use the time when you're already bundled up.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0087",
+    "stage": "STAGE_2",
+    "embedding_key": "I want some quiet at work on days I'm drained, but I don't want everyone to stop talking to me.",
+    "ideal_response": "You're looking for a little space while keeping the connection. How would you describe what you need in one or two sentences?",
+    "emotion_tags": [
+      "overwhelm"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": "Problem-Solving Skills Training"
+  },
+  {
+    "card_id": "DIA-0088",
+    "stage": "STAGE_2",
+    "embedding_key": "Being tired doesn't change the fact that someone I helped failed a test. You can't blame the sunset for that.",
+    "ideal_response": "You're right that being tired doesn't explain someone else's test result. Let's set that explanation aside and take a breath.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0089",
+    "stage": "STAGE_2",
+    "embedding_key": "A short walk before work might be doable while it's light, but if I oversleep the plan falls apart.",
+    "ideal_response": "Oversleeping would make that morning tricky. Would trying again the next workday feel possible?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Problem-Solving Skills Training"
+  },
+  {
+    "card_id": "DIA-0090",
+    "stage": "STAGE_2",
+    "embedding_key": "I compare myself to others at night when I'm tired and scrolling. In the morning I'm focused on what I'm doing.",
+    "ideal_response": "You're noticing how the comparisons change with the setting. Which conclusions hold up when you look at your actual performance?",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0091",
+    "stage": "STAGE_2",
+    "embedding_key": "I feel silly acknowledging something I achieved. People will probably think I'm showing off.",
+    "ideal_response": "That's a prediction you can check. What reactions have you actually noticed when people ask about it?",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Reality Testing"
+  },
+  {
+    "card_id": "DIA-0092",
+    "stage": "STAGE_2",
+    "embedding_key": "I know it's just a question but I'm still afraid sending it will seem rude.",
+    "ideal_response": "Even a simple question can be hard to send when you're worried about seeming rude. I hear how uncomfortable that uncertainty feels.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0093",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm foggy every afternoon and I work slowly because I check things three times.",
+    "ideal_response": "That afternoon fog sounds wearing. Checking everything three times takes even more out of you when you're already struggling to focus.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0094",
+    "stage": "STAGE_2",
+    "embedding_key": "I feel a knot in my chest whenever I think about the message I didn't send.",
+    "ideal_response": "Even thinking about the unsent message brings that tight feeling back. It sounds like the regret is still very present for you.",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0095",
+    "stage": "STAGE_2",
+    "embedding_key": "I keep going over the same words and feel worse each time. Can we stop dwelling on it?",
+    "ideal_response": "Of course, we can leave it there. You don't have to keep going over something that feels so uncomfortable.",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0096",
+    "stage": "STAGE_2",
+    "embedding_key": "If I really earned the recognition, shouldn't I feel proud whatever season it is?",
+    "ideal_response": "You could explore that thought through experience. What do you imagine would happen if you acknowledged the achievement out loud?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Behavior Experiment"
+  },
+  {
+    "card_id": "DIA-0097",
+    "stage": "STAGE_2",
+    "embedding_key": "Maybe a morning walk would work, but I'm not promising daily walks.",
+    "ideal_response": "That's fair. How often would feel manageable right now?",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0098",
+    "stage": "STAGE_2",
+    "embedding_key": "I can walk near work at lunch without any problems, but going to the park feels different.",
+    "ideal_response": "You've noticed a difference between those places. How would you separate sensible precautions from broader worries about danger?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0099",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm likely to back out if people look busy. I could ask during our regular meeting because mornings are easier.",
+    "ideal_response": "You noticed that mornings are easier and found a time when people are already together. That's a thoughtful way to make asking feel more possible.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0100",
+    "stage": "STAGE_2",
+    "embedding_key": "I've had two bad attempts at baking lately. Maybe the hesitation says more about how I feel than what I can do.",
+    "ideal_response": "It's worth looking at the whole result. What went well with your baking alongside the mistakes?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Reality Testing"
+  },
+  {
+    "card_id": "DIA-0101",
+    "stage": "STAGE_2",
+    "embedding_key": "I give luck more credit than my own effort. I still feel like a fraud.",
+    "ideal_response": "You're leaving some room for your own contribution. How would you describe both parts in a single sentence?",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0102",
+    "stage": "STAGE_2",
+    "embedding_key": "If I set a daily goal and miss it I feel worse. Maybe twice a week with one small task.",
+    "ideal_response": "It makes sense to scale back when a missed daily goal leaves you feeling worse. One small task twice a week is a reasonable place to start.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0103",
+    "stage": "STAGE_2",
+    "embedding_key": "I keep rereading things in the evening and I'm wrecked the next morning.",
+    "ideal_response": "That's taking a toll the next day. What ideas could you try for the evening rereading, even ones that seem a little silly?",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Problem-Solving Skills Training"
+  },
+  {
+    "card_id": "DIA-0104",
+    "stage": "STAGE_2",
+    "embedding_key": "Maybe I should stop making plans altogether and save myself the disappointment.",
+    "ideal_response": "I hear how tired you are of being let down. You don't have to decide anything about future plans right now.",
+    "emotion_tags": [
+      "sadness"
+    ],
+    "attitude": "negative",
+    "response_strategy": "dynamic_pause",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0105",
+    "stage": "STAGE_2",
+    "embedding_key": "Being tired sounds like an excuse. My calendar is empty either way.",
+    "ideal_response": "The empty calendar is real. Would you be open to using a scale to explore what that means to you?",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Continuum Technique"
+  },
+  {
+    "card_id": "DIA-0106",
+    "stage": "STAGE_2",
+    "embedding_key": "I don't see any middle ground when I've burned something I've baked. Burnt is burnt.",
+    "ideal_response": "You're right about the burnt result. You don't have to pretend it turned out well to talk about how it felt.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0107",
+    "stage": "STAGE_2",
+    "embedding_key": "Inviting a coworker to lunch to talk about my progress would sound like fishing for praise.",
+    "ideal_response": "Let's turn the situation around. Would you think a coworker was fishing for praise if they invited you to talk about a good month?",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Alternative Perspective"
+  },
+  {
+    "card_id": "DIA-0108",
+    "stage": "STAGE_2",
+    "embedding_key": "I guess a ten-minute walk around the block still counts as exercise.",
+    "ideal_response": "Ten minutes around the block counts. You've found an amount of movement you can imagine doing, and that's worth recognizing.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "negative",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0109",
+    "stage": "STAGE_2",
+    "embedding_key": "I might manage two lines in a log, but on bad days I can't be bothered with anything.",
+    "ideal_response": "Two lines are enough for a log entry. It's okay if writing feels out of reach on a particularly hard day.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0110",
+    "stage": "STAGE_2",
+    "embedding_key": "Maybe I'm just someone who quits when things get hard. Winter didn't close those job listings, I did.",
+    "ideal_response": "It sounds painful to look back at closing those listings and see a judgment about who you are. I hear how much you're blaming yourself.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0111",
+    "stage": "STAGE_2",
+    "embedding_key": "I normally would have told everyone about winning. It's annoying to realize how quickly I'm dismissing it now.",
+    "ideal_response": "It sounds frustrating to catch yourself brushing off a win you would once have wanted to share. I hear how much you miss that excitement.",
+    "emotion_tags": [
+      "shame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0112",
+    "stage": "STAGE_2",
+    "embedding_key": "I could ask for specific feedback instead of asking if I'm okay. I'd feel less embarrassed doing that.",
+    "ideal_response": "You've found a way to ask for useful feedback that feels a little less exposing. That's a thoughtful adjustment.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "negative",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0113",
+    "stage": "STAGE_2",
+    "embedding_key": "I picked terrible conditions to practice in but I still feel like I should be able to play through anything.",
+    "ideal_response": "You're holding yourself to a demanding standard. What would you say to a learner who had one rough evening when they were tired?",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Alternative Perspective"
+  },
+  {
+    "card_id": "DIA-0114",
+    "stage": "STAGE_2",
+    "embedding_key": "Normally I'd just message someone directly or go out anyway. It's frustrating to admit I could see this differently.",
+    "ideal_response": "It makes sense to feel frustrated even as you start to see other possibilities. You don't have to feel good about that shift right away.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0115",
+    "stage": "STAGE_2",
+    "embedding_key": "I doubt my work makes a difference. Putting a number on how pointless it feels seems arbitrary.",
+    "ideal_response": "It's fair to question how precise a number can be. A rating can be a rough snapshot, and your own words are useful too.",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0116",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm not a mind reader. How am I supposed to know what other people are thinking?",
+    "ideal_response": "You're right that you can't know exactly what others are thinking. It's okay to leave some uncertainty there.",
+    "emotion_tags": [
+      "frustration"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0117",
+    "stage": "STAGE_2",
+    "embedding_key": "Only one attempt out of several went badly, but it feels like much more than that.",
+    "ideal_response": "One bad result can loom large. What would you ask a friend who thought one setback meant every future attempt would go badly?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Alternative Perspective"
+  },
+  {
+    "card_id": "DIA-0118",
+    "stage": "STAGE_2",
+    "embedding_key": "I'm bad at promoting myself, so I must be bad at the work too.",
+    "ideal_response": "Getting noticed is one part of the job. What would tell you how well you do the work itself?",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "cbt_guided_questioning",
+    "cbt_technique": "Evidence-Based Questioning"
+  },
+  {
+    "card_id": "DIA-0119",
+    "stage": "STAGE_2",
+    "embedding_key": "What I really want is company and a reason to get out. I don't want to sit around discussing my feelings.",
+    "ideal_response": "Wanting company and a reason to get out makes sense. You can want connection without wanting a conversation about feelings.",
+    "emotion_tags": [
+      "loneliness"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0120",
+    "stage": "STAGE_2",
+    "embedding_key": "I checked and the worrying news was about other places. When it's dark, the worry still feels like a fact.",
+    "ideal_response": "You checked what the news actually said, and the worry still feels convincing after dark. Both experiences can be real at once.",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0121",
+    "stage": "STAGE_3",
+    "embedding_key": "Winter afternoons make me foggy. I'll use my checklist once and send my work instead of assuming I'll lose my job.",
+    "ideal_response": "When your focus dips in the afternoon, you'll use your checklist once and send the work. You've given yourself a clear stopping point.",
+    "emotion_tags": [
+      "relief"
+    ],
+    "attitude": "positive",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0122",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll stop gaming an hour before bed and track how my mornings feel.",
+    "ideal_response": "You'll stop gaming an hour before bed and track how your mornings feel. That gives you a way to notice what changes for you.",
+    "emotion_tags": [
+      "motivation"
+    ],
+    "attitude": "positive",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0123",
+    "stage": "STAGE_3",
+    "embedding_key": "A slow reply might just mean someone's busy. I'll write that down so I don't talk myself out of reaching out.",
+    "ideal_response": "You've come up with a kinder way to read a slow reply. Writing it down gives you a reminder when the waiting gets hard.",
+    "emotion_tags": [
+      "hope"
+    ],
+    "attitude": "positive",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0124",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll walk to the store instead of driving and cook a meal one evening. Both feel doable.",
+    "ideal_response": "Those sound realistic. You've chosen two ordinary activities that fit into your week.",
+    "emotion_tags": [
+      "motivation"
+    ],
+    "attitude": "positive",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0125",
+    "stage": "STAGE_3",
+    "embedding_key": "When mornings get darker, I sleep longer and get irritable. If I notice both, I'll restart my log and morning walks.",
+    "ideal_response": "You've named longer sleep and irritability as your early signs. If both show up, you'll restart your log and morning walks.",
+    "emotion_tags": [
+      "motivation"
+    ],
+    "attitude": "positive",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0126",
+    "stage": "STAGE_3",
+    "embedding_key": "If work runs late, I skip my hobby and scroll instead. I'll schedule time before lunch when the light is better.",
+    "ideal_response": "You've picked a time before lunch for your hobby. That leaves space for it even on days when work runs late.",
+    "emotion_tags": [
+      "hope"
+    ],
+    "attitude": "positive",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0127",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll explain that I cancel plans because my energy dips in winter, even though I want to go.",
+    "ideal_response": "That could help people understand what's happening. You're finding words for both the fatigue and how much you want to be there.",
+    "emotion_tags": [
+      "motivation"
+    ],
+    "attitude": "positive",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0128",
+    "stage": "STAGE_3",
+    "embedding_key": "I can't focus on reading at night, so I'll try reading by the window at lunch.",
+    "ideal_response": "You've found a way to fit reading into a different part of the day. A little time by the window sounds manageable.",
+    "emotion_tags": [
+      "hope"
+    ],
+    "attitude": "positive",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0129",
+    "stage": "STAGE_3",
+    "embedding_key": "I'd like to take short morning walks, but when I wake up late I think it's too late to bother.",
+    "ideal_response": "That's a realistic obstacle. What could your plan look like on a late morning?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "positive",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0130",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll try a few walks. If I feel like skipping one, could I write down what I expect and see what happens?",
+    "ideal_response": "Yes, you can write down your prediction when you feel like skipping a walk. Afterward you can compare it with how the walk actually felt.",
+    "emotion_tags": [
+      "motivation"
+    ],
+    "attitude": "positive",
+    "response_strategy": "action_commitment",
+    "cbt_technique": "Behavior Experiment"
+  },
+  {
+    "card_id": "DIA-0131",
+    "stage": "STAGE_3",
+    "embedding_key": "I can put the activity on my list, but I'm not promising I'll have the energy.",
+    "ideal_response": "A maybe is fine. You can leave room to decide how much energy you have that day.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0132",
+    "stage": "STAGE_3",
+    "embedding_key": "Keeping a log feels like extra homework. I'll use it after a difficult shift.",
+    "ideal_response": "It's reasonable to keep the log for difficult shifts if daily entries feel like extra homework. You get to decide how much writing is useful.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0133",
+    "stage": "STAGE_3",
+    "embedding_key": "I spend all morning debating whether to exercise. I'll decide the night before and stay indoors if it's icy.",
+    "ideal_response": "Deciding ahead could spare you that morning debate. Adapting the routine still counts.",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0134",
+    "stage": "STAGE_3",
+    "embedding_key": "Evening walks feel too dark and cold. I could play with my pets indoors instead.",
+    "ideal_response": "You're thinking of playing indoors with your pets on cold, dark evenings. That keeps some activity in your evening while staying warm.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0135",
+    "stage": "STAGE_3",
+    "embedding_key": "Running every day feels like too much. I'll start with two lunchtime runs a week.",
+    "ideal_response": "You're starting with two lunchtime runs a week. That's the pace you've chosen for now.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0136",
+    "stage": "STAGE_3",
+    "embedding_key": "Even with the alarm across the room, I can see myself turning it off and crawling back into bed.",
+    "ideal_response": "That's a useful moment to plan for. What could you do then that's simple enough even when you're foggy?",
+    "emotion_tags": [
+      "worry"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0137",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll keep a reminder on my phone, though I don't know if I'll stick with it as mornings get darker.",
+    "ideal_response": "You can give it a shot while feeling unsure. What signs would tell you it's time to revisit the plan?",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0138",
+    "stage": "STAGE_3",
+    "embedding_key": "This week I'll ask someone how they get up on dark mornings. I'm less sure about regular check-ins.",
+    "ideal_response": "Starting with one question sounds reasonable. You can decide about check-ins after you hear how they respond.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0139",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll send the message tomorrow morning before I overthink it. I'm worried I'll spiral if I don't hear back.",
+    "ideal_response": "Sending the message in the morning feels possible, and the wait afterward still scares you. I hear how hard that uncertainty is.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0140",
+    "stage": "STAGE_3",
+    "embedding_key": "Writing down something good about work feels forced. I'll start with numerical ratings.",
+    "ideal_response": "That's fair. The ratings alone can give you something to look back on.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "neutral",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0141",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll try doing the dishes for ten minutes. Missing one day doesn't mean I failed, right?",
+    "ideal_response": "Right, missing a day is okay. Ten minutes is something you'd like to try, not a new rule you have to live up to.",
+    "emotion_tags": [
+      "self_blame"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0142",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll try a lunchtime walk if it's dry. When I'm tired I start thinking none of it matters.",
+    "ideal_response": "It's hard to hold on to your reasons when you're tired. What would you want to remind yourself of before that lunchtime walk?",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0143",
+    "stage": "STAGE_3",
+    "embedding_key": "That feels like too much homework. I'll write twice and keep my usual lunch walks.",
+    "ideal_response": "Twice is a fair start. You've also picked a routine that already fits your day.",
+    "emotion_tags": [
+      "overwhelm"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0144",
+    "stage": "STAGE_3",
+    "embedding_key": "I'm not convinced making a list will help with winter, but I'll try it and record my scores.",
+    "ideal_response": "You can try it while staying skeptical. Even the low scores can tell you something about how it went.",
+    "emotion_tags": [
+      "doubt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0145",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll try one lunchtime walk this week instead of two runs. If it's pouring, I'm staying in.",
+    "ideal_response": "One lunchtime walk feels more realistic than two runs this week. It's okay to leave room for a rainy day.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "validation",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0146",
+    "stage": "STAGE_3",
+    "embedding_key": "I could ask about study habits, but I can't promise I'll stop apologizing. It's an old habit.",
+    "ideal_response": "That habit may take time to change. What might get in the way of asking the question?",
+    "emotion_tags": [
+      "guilt"
+    ],
+    "attitude": "negative",
+    "response_strategy": "exploration",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0147",
+    "stage": "STAGE_3",
+    "embedding_key": "I can set things by the door in the morning. A five-minute timer might help me go outside if I know I can come right back in.",
+    "ideal_response": "You'll put things by the door in the morning and use a five-minute timer outside. When it ends, you can come right back in.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "negative",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0148",
+    "stage": "STAGE_3",
+    "embedding_key": "I'll try a short, familiar trail, but I might be worn out before I've even packed.",
+    "ideal_response": "Even a familiar trail can feel like a lot when you're already worn out. It sounds like getting ready takes energy before the walk even starts.",
+    "emotion_tags": [
+      "fatigue"
+    ],
+    "attitude": "negative",
+    "response_strategy": "empathy",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0149",
+    "stage": "STAGE_3",
+    "embedding_key": "I keep deleting my message. I'll send it tomorrow morning before I can talk myself out of it.",
+    "ideal_response": "You've noticed when you tend to talk yourself out of sending the message. Choosing a morning time is a practical way to give yourself a chance.",
+    "emotion_tags": [
+      "anxiety"
+    ],
+    "attitude": "negative",
+    "response_strategy": "encouragement",
+    "cbt_technique": null
+  },
+  {
+    "card_id": "DIA-0150",
+    "stage": "STAGE_3",
+    "embedding_key": "I usually crawl back under the covers. I'll try standing up and turning on the light before I decide.",
+    "ideal_response": "You'll stand up and turn on the light before deciding whether to get up. That's the whole experiment for now.",
+    "emotion_tags": [
+      "ambivalence"
+    ],
+    "attitude": "negative",
+    "response_strategy": "action_commitment",
+    "cbt_technique": null
+  }
+]

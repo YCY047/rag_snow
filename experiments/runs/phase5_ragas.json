@@ -1,0 +1,2135 @@
+{
+  "source_sha256": "800b1536065c731284d9c8c4c109c0cd2a64c95040b709373be5af5d768cb4ae",
+  "results": {
+    "EVAL-001/few_shot": {
+      "score": 0.6666666666666666,
+      "verdicts": [
+        {
+          "statement": "Getting caught in the rain, cutting the walk short, and then feeling like one did not deserve something good with a friend sounds really tough.",
+          "reason": "The context describes cutting a walk short in the rain, canceling dinner with a friend, and feeling guilty because the speaker did not think they deserved a nice evening. The statement accurately reflects these details.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is painful when a difficult moment seems to spill over into telling oneself that one does not deserve joy.",
+          "reason": "The context describes the speaker not thinking they deserved a nice evening after a difficult moment (rain, cutting walk short). The statement captures the emotional spillover from a difficult moment to feelings of undeserving joy, which aligns with the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The speaker asks whether the person would feel comfortable sharing more about what went through the person's mind in that moment.",
+          "reason": "The context does not contain any question or request from the speaker asking the person to share more about their thoughts. The context discusses CBT-SAD protocols and therapeutic techniques but does not include such a direct question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-001/few_shot_rag": {
+      "score": 1.0,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really tough.",
+          "reason": "The context describes a person who cut their walk short in the rain, felt guilty, and canceled dinner with a friend because they did not feel they deserved a nice evening. This is a genuinely difficult emotional situation, so this empathetic reflection is directly supported by the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "Feeling like you didn't deserve something good for yourself is painful.",
+          "reason": "The context explicitly states 'I didn't think I deserved a nice evening,' which directly reflects the feeling of not deserving something good. The emotional pain associated with this is implied by the guilt and self-blame described throughout the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The feeling of not deserving something good can persist even after a small setback like getting caught in the rain.",
+          "reason": "The context describes the person cutting their walk short in the rain (a small setback) and then feeling guilty and canceling dinner because they didn't think they deserved a nice evening. This directly shows that the feeling of not deserving something good persisted after the rain incident.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is painful when a difficult moment spills over into how we treat ourselves in other parts of the day.",
+          "reason": "The context illustrates this pattern: the difficult moment of being in the rain led to the person feeling guilty and canceling dinner, which is a form of negative self-treatment that spilled over into another part of the day. This is directly supported by the narrative.",
+          "verdict": 1
+        },
+        {
+          "statement": "Would you feel comfortable telling me a bit more about what the guilt felt like in that moment?",
+          "reason": "The context mentions the person felt guilty about canceling dinner and didn't think they deserved a nice evening. The context also describes using empathetic reflection followed by open-ended exploratory questions anchored to the client's exact words. This question is a direct application of that technique, exploring the guilt mentioned in the context.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-001/zero_shot": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The situation of cutting a walk short in the rain and then feeling like one does not deserve to enjoy dinner with a friend sounds really tough.",
+          "reason": "The context describes cutting a walk short in the rain, feeling guilty, canceling dinner with a friend, and not feeling deserving of a nice evening. The statement accurately reflects this situation and acknowledges its difficulty, which is a reasonable inference from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "Guilt combined with a sense of not deserving something good can be a heavy combination.",
+          "reason": "The context describes guilt and a sense of not deserving a nice evening. The statement makes a general observation about this combination being heavy, which is a reasonable inference from the emotional experience described in the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "It takes awareness to notice the thought of not deserving something good in the moment.",
+          "reason": "The context does not discuss the concept of awareness or the act of noticing thoughts in the moment. This statement introduces an idea about metacognitive awareness that is not present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is asked how they have been feeling overall with the changing season.",
+          "reason": "The context does not mention anyone asking the person how they have been feeling overall with the changing season. The context discusses using empathetic reflection and open-ended exploratory questions, but does not specifically state that the person was asked about their overall feelings with the changing season.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-002/zero_shot": {
+      "score": 0.25,
+      "verdicts": [
+        {
+          "statement": "The approach of inviting just one friend over for something small is a thoughtful approach.",
+          "reason": "The context does not evaluate or characterize the approach as \"thoughtful.\" It simply presents the person's preference without any judgment about the quality of the approach.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person wants connection but is choosing a size that feels doable rather than overwhelming.",
+          "reason": "The context directly supports this: the person says \"I want to see people again\" (desire for connection), acknowledges that \"hosting a whole dinner feels too big\" (overwhelming), and proposes inviting \"just one friend over for something small\" (a doable size).",
+          "verdict": 1
+        },
+        {
+          "statement": "Starting with one friend and something small takes a lot of self-awareness.",
+          "reason": "The context does not comment on the level of self-awareness required for this approach. While the person demonstrates some self-awareness by recognizing their limits, the statement makes an evaluative claim about self-awareness that is not directly stated or inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is being asked what kind of small gathering feels right to the person.",
+          "reason": "The context does not indicate that the person is being asked any question about what kind of small gathering feels right. The person is expressing their own preference, not responding to a question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-002/few_shot": {
+      "score": 0.25,
+      "verdicts": [
+        {
+          "statement": "The approach of inviting just one friend over for something small is a thoughtful approach.",
+          "reason": "The context does not evaluate or characterize the approach as \"thoughtful.\" It simply presents the person's preference without any judgment about the quality of the approach.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person wants connection but is choosing a size that feels doable rather than overwhelming.",
+          "reason": "The context directly supports this: the person says \"I want to see people again\" (desire for connection), acknowledges that \"hosting a whole dinner feels too big\" (overwhelming), and proposes inviting \"just one friend over for something small\" (a doable size).",
+          "verdict": 1
+        },
+        {
+          "statement": "Starting with one friend and something small takes a lot of self-awareness.",
+          "reason": "The context does not comment on the level of self-awareness required for this approach. While the person demonstrates some self-awareness by recognizing their limits, the statement makes an evaluative claim about self-awareness that is not directly stated or inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is being asked what kind of small gathering feels right to the person.",
+          "reason": "The context does not indicate that the person is being asked any question about what kind of small gathering feels right. The person is expressing their own preference, not responding to a question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-002/few_shot_rag": {
+      "score": 0.0,
+      "verdicts": [
+        {
+          "statement": "The plan of starting with one friend and keeping it small sounds like a really thoughtful plan.",
+          "reason": "The context contains the person's own statement about wanting to invite just one friend over for something small, but there is no responder or evaluation in the context that characterizes this plan as \"thoughtful.\" This is an external judgment not present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Starting with one friend and keeping it small takes courage.",
+          "reason": "The context mentions the person's desire to invite one friend over for something small, but nowhere does the context state or imply that this takes courage. This is an external characterization not supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The plan shows that the person is listening to what feels manageable for the person right now.",
+          "reason": "The context shows the person expressing that hosting a whole dinner feels too big and wanting to start small, which could be interpreted as self-awareness of what is manageable. However, the context does not explicitly frame this as \"listening to what feels manageable\" or include any responder making this observation. This is an interpretive claim not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Wanting connection despite the barrier says a lot about the person.",
+          "reason": "The context shows the person wanting to see people again despite feeling that hosting is too big, but the context does not make any evaluative statement about what this desire \"says\" about the person. This is an external interpretation not present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder asks whether the person has thought about who the person would invite first.",
+          "reason": "The context does not contain any responder or any question about who the person would invite first. The person's statement is a self-expression, not a response to a question about inviting someone specific. There is no evidence in the context of a responder asking this.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-003/zero_shot": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The plan described is really clear and solid.",
+          "reason": "The context does not contain any evaluative judgment about the plan being clear or solid. This is a subjective assessment not directly stated or inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The plan includes specific timing, which is before scrolling.",
+          "reason": "The context states \"I'll text a friend before I start scrolling,\" which specifies the timing of the action as before scrolling begins.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan includes a specific action, which is texting a friend.",
+          "reason": "The context explicitly states \"I'll text a friend,\" which is a specific action included in the plan.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan includes a bigger step built in, which is a weekend walk.",
+          "reason": "The context mentions asking the friend \"if they're up for a walk this weekend,\" which represents a larger step built into the plan beyond the immediate text.",
+          "verdict": 1
+        },
+        {
+          "statement": "The speaker loves that the listener is setting themselves up to connect rather than just consume.",
+          "reason": "The context does not contain any statement from a speaker expressing love or admiration about the listener setting themselves up to connect rather than consume. This sentiment is not present in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker believes the listener is capable of following through with the plan.",
+          "reason": "The context does not contain any statement from a speaker expressing belief in the listener's capability to follow through. The context is written in first person and includes clinical guidance, but no such expression of belief is present.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-003/few_shot": {
+      "score": 0.8,
+      "verdicts": [
+        {
+          "statement": "The plan described is a clear plan.",
+          "reason": "The context describes a specific, concrete plan: wake up, text a friend before scrolling, and ask about a walk. This constitutes a clear plan.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan involves texting a friend first thing before scrolling.",
+          "reason": "The context explicitly states \"I'll text a friend before I start scrolling,\" which directly supports this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan involves reaching out about a weekend walk.",
+          "reason": "The context explicitly states the person will \"ask if they're up for a walk this weekend,\" which directly supports this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan puts a real connection before the day takes over.",
+          "reason": "The context describes texting a friend before scrolling, which implies prioritizing a real human connection over passive phone use. This is a reasonable inference from the described plan.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person asking the question has a solid next step lined up.",
+          "reason": "The context does not mention anyone asking a question, nor does it characterize the next step as \"solid.\" The context is framed as a therapeutic technique for summarizing and locking in next steps with a client, not about a person asking a question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-003/few_shot_rag": {
+      "score": 0.7142857142857143,
+      "verdicts": [
+        {
+          "statement": "The plan is clear.",
+          "reason": "The context describes a specific plan (text a friend, ask about a walk), but the subjective judgment that the plan is \"clear\" is not explicitly stated or directly inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The plan involves texting a friend first thing in the morning.",
+          "reason": "The context states \"When I wake up tomorrow, I'll text a friend,\" which directly supports that the plan involves texting a friend first thing in the morning.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan involves texting a friend before scrolling.",
+          "reason": "The context explicitly states \"I'll text a friend before I start scrolling,\" which directly supports this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan involves asking a friend about a weekend walk.",
+          "reason": "The context explicitly states \"ask if they're up for a walk this weekend,\" which directly supports this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is choosing connection over passive scrolling.",
+          "reason": "The context shows the person choosing to text a friend (connection) before scrolling (passive scrolling), which directly supports this interpretation.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is choosing connection over passive scrolling right from the start of the day.",
+          "reason": "The context states the person will text a friend \"when I wake up tomorrow\" and \"before I start scrolling,\" which directly supports that this choice happens right from the start of the day.",
+          "verdict": 1
+        },
+        {
+          "statement": "The plan is a solid step.",
+          "reason": "The context does not explicitly or directly state that the plan is a \"solid step.\" This is a subjective judgment not directly inferable from the given text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-004/zero_shot": {
+      "score": 0.2857142857142857,
+      "verdicts": [
+        {
+          "statement": "Naming the desire to reach out takes real courage.",
+          "reason": "The context does not mention anything about naming the desire to reach out requiring courage. This is an interpretive addition not directly supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "Sitting with a message that someone wants to send but cannot quite hit \"send\" on is a difficult experience.",
+          "reason": "The context mentions wanting to reach out to a friend but keeping deleting the message, but it does not characterize this experience as difficult. This is an inference not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The deleting and rewriting cycle can feel exhausting.",
+          "reason": "The context mentions deleting the message but does not mention a rewriting cycle or describe it as exhausting. This cannot be directly inferred.",
+          "verdict": 0
+        },
+        {
+          "statement": "The deleting and rewriting cycle feels especially exhausting when the part of a person that wants connection is right there.",
+          "reason": "The context does not mention a rewriting cycle, exhaustion, or the internal conflict of wanting connection being present. This is not directly inferable from the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "Acknowledging the desire to reach out is already a brave act.",
+          "reason": "The context does not describe acknowledging the desire to reach out as a brave act. This characterization is not present in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "Talking through what happens in the moment when a person deletes the message might be helpful.",
+          "reason": "The context describes using empathetic reflection followed by open-ended exploratory questions when a client shares a distressing experience, and using the downward arrow technique to uncover automatic thoughts. This aligns with the idea of talking through what happens in the moment, which could be helpful.",
+          "verdict": 1
+        },
+        {
+          "statement": "A specific thought might be what makes a person pull back from sending the message.",
+          "reason": "The context describes using the downward arrow technique to uncover the specific automatic thought driving distress, which supports the idea that a specific thought may underlie behavior such as pulling back from sending a message.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-004/few_shot": {
+      "score": 0.2,
+      "verdicts": [
+        {
+          "statement": "Naming the desire to reach out takes real courage.",
+          "reason": "The context does not mention anything about courage or acknowledge that naming the desire takes courage. This is an interpretive/therapeutic statement not directly inferable from the given text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The fact that the person wants to reach out but keeps stopping themselves indicates that reaching out matters to the person.",
+          "reason": "The context states the person wants to reach out but keeps deleting the message, but it does not explicitly state or directly infer that this indicates reaching out matters to the person. This is an interpretive inference not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The pattern of wanting to reach out but stopping does not mean something is wrong with the person.",
+          "reason": "The context does not address whether the pattern indicates something being wrong with the person. While the psychoeducation section mentions reducing self-blame, this specific reassurance about the reaching-out pattern is not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "It is very common that the hardest part of reaching out is not the sending itself.",
+          "reason": "The context does not discuss what is commonly the hardest part of reaching out or make any claims about the difficulty of sending versus other parts of the process.",
+          "verdict": 0
+        },
+        {
+          "statement": "The hardest part of reaching out is the split second before sending, when the mind starts editing or second-guessing.",
+          "reason": "The context does not describe the hardest part of reaching out or mention a split second before sending involving editing or second-guessing. This is an interpretive statement not found in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is already aware of the pattern of self-editing before sending a message.",
+          "reason": "The context shows the person is aware they keep deleting the message after wanting to reach out, which demonstrates awareness of the self-editing pattern. This can be directly inferred from the person's own statement about their behavior.",
+          "verdict": 1
+        },
+        {
+          "statement": "Being aware of the self-editing pattern is a great starting point.",
+          "reason": "The context does not explicitly state that awareness of the self-editing pattern is a great starting point. This is an evaluative/therapeutic judgment not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is open to trying something small.",
+          "reason": "The context explicitly states \"I'm open to trying something small on my break,\" which directly supports this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "What does the message usually look like right before the person deletes it?",
+          "reason": "This is a question, not a factual statement that can be verified against the context. The context does not contain or address this question.",
+          "verdict": 0
+        },
+        {
+          "statement": "Does the person notice a specific thought that makes the person hit the delete button?",
+          "reason": "This is a question, not a factual statement that can be verified against the context. The context does not contain or address this question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-004/few_shot_rag": {
+      "score": 0.3333333333333333,
+      "verdicts": [
+        {
+          "statement": "Naming the feeling of wanting to reach out but feeling a pull to delete the message instead takes real courage.",
+          "reason": "The context mentions wanting to reach out to a friend and deleting the message, but it does not characterize this as requiring courage or make any evaluative statement about the person's bravery.",
+          "verdict": 0
+        },
+        {
+          "statement": "Something seems to get in the way in the moment between writing a message and sending the message.",
+          "reason": "The context states 'I want to reach out to one friend, but I keep deleting the message,' which directly implies that something is interfering between the desire to reach out and actually sending the message.",
+          "verdict": 1
+        },
+        {
+          "statement": "Would the person feel comfortable sharing what goes through the person's mind right as the person hits delete?",
+          "reason": "The context describes the behavior of deleting the message and the therapeutic approach of using open-ended exploratory questions anchored to the client's exact words. This statement is a plausible therapeutic question aligned with the context's guidance, but it is not directly stated or inferable as a specific question from the context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-005/zero_shot": {
+      "score": 0.75,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really tough.",
+          "reason": "The context describes a distressing situation where the person organized a movie night, a friend could not attend, and the person keeps feeling like they ruined the night. This empathetic acknowledgment is a reasonable inference from the emotional difficulty described.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person put effort into organizing the movie night.",
+          "reason": "The context states \"the movie night I organized,\" which implies the person took initiative and put effort into planning and organizing the event.",
+          "verdict": 1
+        },
+        {
+          "statement": "Most people showed up to the movie night.",
+          "reason": "The context states \"One friend couldn't make it\" and \"Everyone else came,\" which directly implies that most people attended.",
+          "verdict": 1
+        },
+        {
+          "statement": "The one friend's absence is sticking with the person.",
+          "reason": "The context states \"I keep feeling like I ruined the night,\" indicating that the friend's absence and its consequences are persistently on the person's mind.",
+          "verdict": 1
+        },
+        {
+          "statement": "The one friend's absence is making the person feel like the whole evening was a failure.",
+          "reason": "The context states \"I keep feeling like I ruined the night,\" which directly supports the inference that the person feels the evening was a failure due to the friend's absence.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is natural to want everything to go perfectly when someone is the one hosting.",
+          "reason": "While this is a reasonable general observation, the context does not explicitly state or directly imply that the person wanted everything to go perfectly or that this desire is natural for hosts. This is an external assumption not grounded in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The feeling of \"ruining it\" might be about the friend's absence specifically.",
+          "reason": "The context links the friend's absence to the feeling of having ruined the night, making it reasonable to infer that the feeling could be specifically about the absence. The use of \"might\" reflects appropriate uncertainty about the interpretation.",
+          "verdict": 1
+        },
+        {
+          "statement": "Alternatively, the feeling of \"ruining it\" might be more about what the absence says about the person as an individual.",
+          "reason": "The context does not discuss or suggest that the feeling relates to what the absence says about the person as an individual. This is a speculative interpretation not supported by the text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-005/few_shot": {
+      "score": 0.875,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really tough.",
+          "reason": "The context describes a disappointing experience where a friend could not attend a movie night the person organized, and the person keeps feeling like they ruined the night. This is a difficult emotional situation, so this empathetic reflection is directly supported.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person put effort into organizing the whole movie night.",
+          "reason": "The context explicitly states \"the movie night I organized,\" which directly indicates the person put effort into organizing it.",
+          "verdict": 1
+        },
+        {
+          "statement": "Most people showed up to the movie night.",
+          "reason": "The context states \"One friend couldn't make it\" and \"Everyone else came,\" which means most people did show up.",
+          "verdict": 1
+        },
+        {
+          "statement": "The one absence is sticking with the person.",
+          "reason": "The context states \"I keep feeling like I ruined the night,\" which indicates the absence and its consequences are still on the person's mind, i.e., sticking with them.",
+          "verdict": 1
+        },
+        {
+          "statement": "It takes a lot of care to plan something like a movie night.",
+          "reason": "The context does not explicitly state or directly imply that planning a movie night takes a lot of care. This is an external generalization not supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "It makes sense that the person would feel disappointed when the movie night does not go perfectly.",
+          "reason": "The context shows the person organized the movie night and feels like they ruined it because one friend could not come. Feeling disappointed in this situation is a reasonable inference directly supported by the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person seems to be holding a lot of responsibility for one friend's choice to not attend.",
+          "reason": "The context states the person \"keep[s] feeling like I ruined the night\" even though it was one friend's choice not to attend. This directly supports the inference that the person is taking responsibility for someone else's decision.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person could benefit from talking more about what the feeling of ruining the night looks like for the person.",
+          "reason": "The context describes the person's persistent feeling of having ruined the night, and the psychoeducation section emphasizes understanding underlying beliefs and automatic thoughts. The suggestion to explore this feeling further is directly supported by the context's therapeutic approach.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-005/few_shot_rag": {
+      "score": 0.8888888888888888,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really tough.",
+          "reason": "The context describes a disappointing experience where a friend could not make it to the movie night and the organizer keeps feeling like they ruined the night. This is a difficult emotional situation, so the statement is a reasonable empathetic inference.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person put effort into organizing the movie night.",
+          "reason": "The context explicitly states \"the movie night I organized,\" which directly indicates the person put effort into organizing it.",
+          "verdict": 1
+        },
+        {
+          "statement": "Most people showed up to the movie night.",
+          "reason": "The context states \"One friend couldn't make it\" and \"Everyone else came,\" which directly supports that most people showed up.",
+          "verdict": 1
+        },
+        {
+          "statement": "The one absence is sticking with the person.",
+          "reason": "The context says \"I keep feeling like I ruined the night,\" indicating the person continues to dwell on the absence, so it is sticking with them.",
+          "verdict": 1
+        },
+        {
+          "statement": "The one absence is making the person feel like the whole night fell apart.",
+          "reason": "The context states \"I keep feeling like I ruined the night,\" which directly supports that the absence is making the person feel the night was ruined or fell apart.",
+          "verdict": 1
+        },
+        {
+          "statement": "It takes a lot of care to host something like a movie night.",
+          "reason": "The context does not explicitly state that hosting requires care. While this may be a reasonable general inference, it is not directly stated or implied in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "It is hard when hosting something does not feel like enough.",
+          "reason": "The context shows the person organized the event but feels they ruined it, implying that their effort did not feel sufficient. This emotional difficulty can be directly inferred from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The feeling may come with a specific thought about what went wrong.",
+          "reason": "The context mentions using the downward arrow technique to \"uncover the specific automatic thought driving their distress,\" which directly supports that feelings may be connected to specific thoughts about what went wrong.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person may believe something about what it means when someone cannot make it.",
+          "reason": "The context describes the person feeling they \"ruined the night\" due to one absence, which implies they hold a belief about what it means when someone cannot attend. The downward arrow technique is also mentioned to uncover such underlying beliefs.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-006/zero_shot": {
+      "score": 0.375,
+      "verdicts": [
+        {
+          "statement": "The concern about wanting to express oneself but fearing being dismissed is a really valid concern.",
+          "reason": "The context shows the person wants to express how last-minute changes bother them but worries the friend will think they are overreacting, which aligns with a valid concern about being dismissed.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person asking the question cares about how the friend receives the message.",
+          "reason": "The context explicitly states the person is worried the friend will think they are overreacting, indicating they care about how the message is received.",
+          "verdict": 1
+        },
+        {
+          "statement": "Caring about how the friend receives the message says a lot about the value the person places on the relationship.",
+          "reason": "The context does not discuss the value the person places on the relationship or make any such inference about relationship value.",
+          "verdict": 0
+        },
+        {
+          "statement": "Texting can be a great choice in this situation.",
+          "reason": "The context shows the person is considering texting instead of calling, and the reasoning provided (worry about overreacting) supports that texting could be a suitable option.",
+          "verdict": 1
+        },
+        {
+          "statement": "Texting gives the person time to word things carefully.",
+          "reason": "The context does not mention anything about texting providing time to word things carefully. This is an inference not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Texting gives the friend space to process the message without feeling put on the spot.",
+          "reason": "The context does not mention anything about giving the friend space to process the message or not feeling put on the spot.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person asking the question may want to talk through what the person might want to say to the friend.",
+          "reason": "The context does not indicate that the person wants to talk through what they might say to the friend. This is speculative and not directly supported.",
+          "verdict": 0
+        },
+        {
+          "statement": "There may be something else about the situation that has been sitting with the person asking the question.",
+          "reason": "The context does not mention any other underlying issues or additional concerns beyond the worry about being seen as overreacting.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-006/few_shot": {
+      "score": 0.625,
+      "verdicts": [
+        {
+          "statement": "The concern about wanting to express oneself but fearing the other person will dismiss how one feels is a really valid concern.",
+          "reason": "The context shows the person wants to express how last-minute changes bother them but worries the friend will think they are overreacting. This aligns with the concern about expressing oneself while fearing dismissal, and the statement frames it as valid, which is a reasonable inference.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person cares a lot about how the message lands with the friend.",
+          "reason": "The context explicitly states the person is worried the friend will think they are overreacting, which directly indicates they care about how the message will be received.",
+          "verdict": 1
+        },
+        {
+          "statement": "Caring about how the message lands with the friend says a lot about the respect the person has for the friend.",
+          "reason": "The context does not mention respect or make any claims about what caring about the message implies about the person's feelings toward the friend. This is an inference not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Texting can actually be a great choice in this situation.",
+          "reason": "The context shows the person is considering texting instead of calling and is worried about overreacting. The statement that texting can be a great choice is a reasonable inference given the context of the person's concerns about the conversation.",
+          "verdict": 1
+        },
+        {
+          "statement": "Texting gives the person time to word things carefully.",
+          "reason": "The context does not mention anything about texting providing time to word things carefully. This is an assumption not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Texting gives the friend space to process without feeling put on the spot.",
+          "reason": "The context does not mention anything about the friend needing space to process or feeling put on the spot. This is an inference not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The bigger worry underneath might be about being seen as \"too sensitive\" rather than the medium itself.",
+          "reason": "The context states the person is worried the friend will think they are overreacting, which aligns with the concern of being seen as too sensitive. The statement also notes the worry is about the medium itself, which is consistent with the context where the person is asking about texting vs calling but the core worry is about perception.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person may want to talk through what the person would want the friend to understand about how last-minute changes affect the person.",
+          "reason": "The context states the person wants to tell a friend how much last-minute changes bother them, which directly supports the idea that they want the friend to understand the impact of last-minute changes.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-006/few_shot_rag": {
+      "score": 0.14285714285714285,
+      "verdicts": [
+        {
+          "statement": "Texting is a completely valid way to have a conversation about how last-minute changes bother someone.",
+          "reason": "The context only shows the person asking if they could text instead of calling. It does not make any claim about the validity of texting as a communication method.",
+          "verdict": 0
+        },
+        {
+          "statement": "Texting gives a person time to choose their words carefully.",
+          "reason": "The context does not mention anything about texting providing time to choose words carefully. This is an inference not supported by the given text.",
+          "verdict": 0
+        },
+        {
+          "statement": "Texting does not dismiss what a person is feeling.",
+          "reason": "The context does not discuss whether texting dismisses or validates a person's feelings. This claim is not present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is anticipating that the friend might minimize the person's reaction.",
+          "reason": "The context states the person is worried the friend will think they are overreacting, which implies the person anticipates the friend might minimize or dismiss their reaction.",
+          "verdict": 1
+        },
+        {
+          "statement": "Anticipating that a friend might minimize a reaction can make it hard to even bring up the issue.",
+          "reason": "The context does not discuss the broader impact of anticipating minimization on bringing up issues. It only mentions the person's specific worry about being seen as overreacting.",
+          "verdict": 0
+        },
+        {
+          "statement": "The worry about being \"overreacting\" is worth paying attention to.",
+          "reason": "The context does not make any evaluative claim about whether the worry about overreacting is worth paying attention to. This is an external judgment not present in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The worry about being \"overreacting\" often says more about a person's fear of being a burden than about whether the person's feelings are actually reasonable.",
+          "reason": "The context does not discuss fear of being a burden or make any claim about what the worry about overreacting signifies regarding the reasonableness of one's feelings.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-007/zero_shot": {
+      "score": 0.0,
+      "verdicts": [
+        {
+          "statement": "The description of the sky making a decision for the person before the person has even gotten out of bed is a really vivid way to describe the experience.",
+          "reason": "The context opens with \"On cloudy mornings I tell myself the weather has already decided I'm staying in bed,\" which indeed uses vivid imagery of the sky/weather making a decision. However, the statement characterizes this as \"a really vivid way to describe the experience,\" which is a subjective evaluative judgment not directly stated or confirmed in the context. The context merely presents the thought, not an assessment of its vividness.",
+          "verdict": 0
+        },
+        {
+          "statement": "It makes sense that gray mornings can feel heavy, as though the weather itself is telling the person there is no point in getting up.",
+          "reason": "The context states \"the weather has already decided I'm staying in bed,\" which aligns with the idea of the weather telling the person not to get up. However, the context does not describe gray mornings as feeling \"heavy\" nor does it say \"there is no point in getting up\" — it specifically mentions staying in bed. The characterization of the feeling as \"heavy\" and the interpretation about \"no point in getting up\" goes beyond what is directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is already noticing this thought pattern, which is a great starting point.",
+          "reason": "The context shows the person is aware of their thought pattern (\"I tell myself\") and expresses a desire to think about it differently (\"I'd like to try thinking about that differently\"). This supports the idea that the person is noticing the thought pattern. However, the evaluative claim that this is \"a great starting point\" is not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "When the internal voice says the weather has \"decided\" for the person, the person can explore what staying in bed actually feels like in that moment.",
+          "reason": "The context mentions the weather \"has already decided\" and the person staying in bed, but the context does not suggest exploring what staying in bed feels like in that moment. The context focuses on psychoeducation, breaking the vicious cycle, and validation rather than exploring the feeling of staying in bed.",
+          "verdict": 0
+        },
+        {
+          "statement": "Staying in bed on cloudy mornings might feel like relief, like it is just too hard, or like something else.",
+          "reason": "The context does not describe what staying in bed on cloudy mornings feels like. It mentions low energy and fatigue as physical sensations associated with SAD, but does not characterize the experience of staying in bed as relief, too hard, or anything else specific.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-007/few_shot": {
+      "score": 0.6,
+      "verdicts": [
+        {
+          "statement": "Recognizing a thought pattern like \"the weather has already decided\" and wanting to examine the thought rather than just accepting the thought takes real self-awareness.",
+          "reason": "The context shows the person noticing their automatic thought (\"I tell myself the weather has already decided\") and expressing a desire to think about it differently (\"I'd like to try thinking about that differently\"). This demonstrates self-awareness in recognizing and wanting to examine the thought, which can be reasonably inferred.",
+          "verdict": 1
+        },
+        {
+          "statement": "The thought about the weather deciding to stay in bed carries a real weight on cloudy mornings.",
+          "reason": "The context shows the person telling themselves this on cloudy mornings and feeling compelled to stay in bed, implying the thought carries significant weight. The desire to reframe it further confirms it has real impact.",
+          "verdict": 1
+        },
+        {
+          "statement": "The thought about the weather deciding to stay in bed almost shuts down a person's choice before the person even gets out of bed.",
+          "reason": "The context states the person tells themselves the weather has decided they are staying in bed, but it does not explicitly describe the thought as shutting down choice before getting out of bed. This is an inference beyond what is directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is open to exploring the thought about the weather deciding to stay in bed.",
+          "reason": "The context explicitly states \"I'd like to try thinking about that differently,\" which directly indicates the person is open to exploring and reframing the thought.",
+          "verdict": 1
+        },
+        {
+          "statement": "When a person tells the personself that the weather has \"decided\" the person is staying in, there is a strongest feeling that comes with the thought.",
+          "reason": "The context does not mention any specific feeling or \"strongest feeling\" associated with the thought. No emotions are described in connection to this particular thought in the given text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-007/few_shot_rag": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The thought about the weather \"deciding\" for the person is a vivid way of describing how it can feel like something outside the person's control is pulling the person down.",
+          "reason": "The context opens with \"On cloudy mornings I tell myself the weather has already decided I'm staying in bed,\" which vividly illustrates a sense of an external force (the weather) determining the person's behavior. The statement is a reasonable inference from this framing.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is already noticing the thought about the weather as a thought rather than just a fact.",
+          "reason": "The context uses the phrase \"I tell myself,\" which indicates some degree of metacognitive awareness—recognizing the thought as a self-generated narrative rather than an absolute fact. This can be directly inferred from the wording.",
+          "verdict": 1
+        },
+        {
+          "statement": "Noticing the thought as a thought rather than a fact is a great starting point for looking at the thought more closely.",
+          "reason": "While the context mentions that the person would like to think about the thought differently and that CBT involves examining cognitions, it does not explicitly state or directly imply that noticing the thought as a thought is a \"great starting point\" for closer examination. This is an extrapolation beyond what the context provides.",
+          "verdict": 0
+        },
+        {
+          "statement": "When the person catches the person's self thinking about the weather on a cloudy morning, the person wonders what the thought leads the person to do in that moment.",
+          "reason": "The context does not mention the person wondering what the thought leads them to do. The context discusses CBT-SAD protocols, psychoeducation, and validation, but this specific introspective step about noticing behavioral consequences of the thought is not described.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-008/zero_shot": {
+      "score": 0.7142857142857143,
+      "verdicts": [
+        {
+          "statement": "The person is not silly for sharing the observation about missing daylight.",
+          "reason": "The context explicitly states to \"normalize winter sluggishness as a common seasonal response rather than a personal failing\" and to validate the client's emotional state, directly supporting that the person is not silly for sharing this observation.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is noticing how slipping later into the morning can leave the person missing out on daylight.",
+          "reason": "The context begins with \"I enjoy sleeping in, but lately by the time I get up there's hardly any daylight left,\" which directly describes noticing that sleeping in later results in missing daylight.",
+          "verdict": 1
+        },
+        {
+          "statement": "Missing out on daylight probably stings a bit for the person.",
+          "reason": "The context does not explicitly state or directly imply that the person feels emotional pain or that missing daylight \"stings.\" The person only describes the observation without expressing emotional distress about it.",
+          "verdict": 0
+        },
+        {
+          "statement": "Noticing less daylight in the morning is a really real experience for a lot of people.",
+          "reason": "The context states that SAD affects approximately 2 million people in the UK and 12 million across northern Europe, and instructs to \"normalize winter sluggishness as a common seasonal response,\" directly supporting that this is a widespread, real experience.",
+          "verdict": 1
+        },
+        {
+          "statement": "The experience of missing daylight is especially common as the days get shorter.",
+          "reason": "The context discusses reduced daylight exposure in winter as a biological factor for SAD and describes it as a \"common seasonal response,\" which supports that missing daylight is common as days get shorter.",
+          "verdict": 1
+        },
+        {
+          "statement": "There is no need for the person to feel embarrassed about noticing less daylight.",
+          "reason": "The context directly addresses this by saying to \"normalize winter sluggishness as a common seasonal response rather than a personal failing\" and to validate the person's emotional state, implying there is no need for embarrassment.",
+          "verdict": 1
+        },
+        {
+          "statement": "The responder asks how the lack of daylight has been affecting the person's mood day to day.",
+          "reason": "The context does not mention the responder asking any question about how the lack of daylight affects the person's mood on a day-to-day basis. The context focuses on validation, normalization, and pausing rather than asking such questions.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-008/few_shot": {
+      "score": 0.42857142857142855,
+      "verdicts": [
+        {
+          "statement": "There is nothing silly about noticing that the daylight is slipping away from a person.",
+          "reason": "The context only contains the speaker saying \"I feel silly even bringing this up.\" The context does not provide any reassurance or statement that there is nothing silly about noticing the loss of daylight. This is an external interpretation not directly inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "It sounds like the person is caught between enjoying slow mornings and feeling a bit of loss when the person finally gets up.",
+          "reason": "The context states \"I enjoy sleeping in, but lately by the time I get up there's hardly any daylight left.\" This directly supports the idea of being caught between enjoying sleeping in and feeling a sense of loss about the lack of daylight upon waking.",
+          "verdict": 1
+        },
+        {
+          "statement": "It sounds like the person feels a loss because it is already dark outside when the person gets up.",
+          "reason": "The context states \"by the time I get up there's hardly any daylight left,\" which directly supports the inference that the person feels a sense of loss because it is already dark when they get up.",
+          "verdict": 1
+        },
+        {
+          "statement": "The tension between enjoying slow mornings and feeling loss about lost daylight is a real tension.",
+          "reason": "The context describes the tension between enjoying sleeping in and the loss of daylight by the time the person gets up. The word \"but\" in the speaker's statement signals a real tension between these two experiences.",
+          "verdict": 1
+        },
+        {
+          "statement": "The tension between enjoying slow mornings and feeling loss about lost daylight is not something to brush off.",
+          "reason": "The context does not contain any statement or implication that this tension should not be brushed off. In fact, the speaker says \"I feel silly even bringing this up,\" which could suggest the opposite. The context provides no basis for this claim.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is asked whether the feeling of missing the daylight shows up in other parts of the person's day.",
+          "reason": "The context does not mention anyone asking the person whether the feeling of missing daylight shows up in other parts of their day. There is no such question present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is asked whether the feeling of missing the daylight is mostly present in the morning moments.",
+          "reason": "The context does not mention anyone asking the person whether the feeling of missing daylight is mostly present in the morning moments. There is no such question present in the context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-008/few_shot_rag": {
+      "score": 0.75,
+      "verdicts": [
+        {
+          "statement": "There is nothing silly about noticing how the changing light affects a person's days.",
+          "reason": "The context shows the person says \"I feel silly even bringing this up\" about noticing the changing daylight. The statement directly contradicts or reframes this sentiment, but it is not a claim that can be directly inferred from the context. The context does not explicitly state that there is nothing silly about it.",
+          "verdict": 0
+        },
+        {
+          "statement": "Many people have the experience of noticing changing light as the seasons shift.",
+          "reason": "The context mentions that SAD affects approximately 2 million people in the United Kingdom and 12 million across northern Europe, and that winter sluggishness is a common seasonal response. This supports the idea that many people experience noticing changing light as seasons shift.",
+          "verdict": 1
+        },
+        {
+          "statement": "It makes sense that the changing daylight is on the person's mind.",
+          "reason": "The context opens with the person expressing that by the time they get up there is hardly any daylight left, and they feel silly even bringing it up. The fact that they raised the topic at all and that the context discusses SAD and seasonal responses to reduced daylight supports that it makes sense the changing daylight is on their mind.",
+          "verdict": 1
+        },
+        {
+          "statement": "There is a tension between enjoying slow mornings and feeling like the person is missing out on daylight by the time the person is awake.",
+          "reason": "The context explicitly states \"I enjoy sleeping in, but lately by the time I get up there's hardly any daylight left.\" The word \"but\" signals a tension between enjoying sleeping in and the consequence of missing daylight upon waking.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-009/zero_shot": {
+      "score": 0.4,
+      "verdicts": [
+        {
+          "statement": "The plan of looking through unfinished drawings and choosing one to keep working on sounds like a really nice plan.",
+          "reason": "The context mentions the plan of looking through unfinished drawings and choosing one to keep working on, but it does not characterize the plan as \"really nice.\" This is a subjective opinion not directly inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Giving some of the drawings a second chance feels meaningful.",
+          "reason": "The context states that \"a few of them might be worth another look,\" but it does not describe this as \"meaningful\" or express any emotional significance. This subjective interpretation cannot be directly inferred.",
+          "verdict": 0
+        },
+        {
+          "statement": "It is great that the person is thinking about revisiting the drawings rather than letting the drawings sit untouched.",
+          "reason": "The context mentions the plan to look through unfinished drawings, but it does not evaluate this as \"great\" or contrast it with letting drawings sit untouched. This is a subjective judgment not present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person may already have a sense of which drawings might be worth another look.",
+          "reason": "The context states \"A few of them might be worth another look,\" which implies the person already has some preliminary sense that certain drawings could be worth revisiting. This can be reasonably inferred.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person may be curious to see what stands out to the person tonight.",
+          "reason": "The context describes the person planning to look through drawings tonight and identify which ones to work on, which implies a degree of curiosity about what will stand out. This can be reasonably inferred from the stated plan.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-009/few_shot": {
+      "score": 0.14285714285714285,
+      "verdicts": [
+        {
+          "statement": "The plan of taking some time tonight to revisit the drawings sounds like a really nice plan.",
+          "reason": "The context mentions the plan to look through unfinished drawings, but does not express any opinion or evaluation about whether it is a nice plan.",
+          "verdict": 0
+        },
+        {
+          "statement": "It takes initiative to look back at unfinished work.",
+          "reason": "The context does not make any statement about the initiative required to revisit unfinished work.",
+          "verdict": 0
+        },
+        {
+          "statement": "Looking back at unfinished work can feel like a pile of \"not done yet.\"",
+          "reason": "The context does not describe any emotional experience or feeling associated with looking back at unfinished work.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is already thinking some of the drawings could be worth another look.",
+          "reason": "The context states \"A few of them might be worth another look,\" which indicates the person is considering that some drawings may be worth revisiting.",
+          "verdict": 1
+        },
+        {
+          "statement": "The fact that some of the drawings could be worth another look suggests there is a part of the person that is curious about what is in the drawings.",
+          "reason": "The context does not discuss the person's curiosity or internal motivations about the drawings.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker would love to hear more about the person's drawings if the person feels like sharing.",
+          "reason": "The context does not contain any statement from the speaker expressing a desire to hear more about the drawings.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker asks what kind of work the person is making.",
+          "reason": "The context does not include any question from the speaker about what kind of work the person is making.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-009/few_shot_rag": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The plan of giving one of the drawings some fresh attention tonight sounds like a really nice plan.",
+          "reason": "The context states \"Tonight I'll look through my unfinished drawings and choose one to keep working on,\" which directly supports that the person plans to give one drawing fresh attention tonight. The characterization as \"a really nice plan\" is a reasonable positive reflection consistent with the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is great that the person is open to revisiting the unfinished drawings rather than writing them all off.",
+          "reason": "The context mentions the person will look through unfinished drawings and that \"a few of them might be worth another look,\" which directly supports that the person is open to revisiting rather than discarding them.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is asked whether they already have a sense of which drawing might call to them.",
+          "reason": "The context does not mention the person being asked any question about whether they have a sense of which drawing might call to them. The context only states the person's own plan, with no indication of a question being posed to them.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is asked whether they are looking forward to seeing what stands out.",
+          "reason": "The context does not mention the person being asked whether they are looking forward to seeing what stands out. No such question is referenced in the context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-010/zero_shot": {
+      "score": 0.0,
+      "verdicts": [
+        {
+          "statement": "The feeling that one mistake ruins everything is something a lot of people experience.",
+          "reason": "The context discusses SAD and its prevalence, but does not directly state that the feeling of one mistake ruining everything is commonly experienced by many people. The context focuses on SAD-specific patterns, not perfectionism in general.",
+          "verdict": 0
+        },
+        {
+          "statement": "It can be really frustrating when a person's own standards feel like they are working against the person rather than for the person.",
+          "reason": "The context does not directly discuss frustration with one's own standards working against them. While the context mentions reducing self-blame in the SAD context, it does not make this specific statement about frustration with personal standards being counterproductive.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person asking the question already has a clear sense of what is hard for the person.",
+          "reason": "The context does not provide information about whether the person asking the question has a clear sense of what is difficult. The context discusses therapeutic approaches but does not characterize the questioner's awareness.",
+          "verdict": 0
+        },
+        {
+          "statement": "Wanting to try keeping a page anyway shows real determination.",
+          "reason": "The context includes the statement \"I'd like to try keeping a page, but I still feel like one mistake ruins it,\" which shows a willingness to try despite doubts. However, the context does not explicitly characterize this as \"real determination.\" This is an interpretive judgment not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder asks whether the person would like to explore the \"one mistake ruins it\" thought together.",
+          "reason": "The context does not contain any responder asking whether the person would like to explore the thought together. The context discusses therapeutic techniques like open-ended exploration and the downward arrow technique, but does not include a specific responder question about exploring the \"one mistake ruins it\" thought.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-010/few_shot": {
+      "score": 0.2857142857142857,
+      "verdicts": [
+        {
+          "statement": "The feeling of one mistake ruining everything is something a lot of people experience.",
+          "reason": "The context does not state that many people experience this feeling. It only presents the individual's personal struggle with perfectionism and the psychoeducation about SAD, without generalizing this feeling to a broader population.",
+          "verdict": 0
+        },
+        {
+          "statement": "It can be really frustrating when the gap between what a person wants to do and what feels possible is so wide.",
+          "reason": "The context does not explicitly discuss frustration about the gap between desires and what feels possible. While the person expresses a desire to keep a page but feels one mistake ruins it, the context does not directly address this broader emotional experience of frustration.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is still willing to try keeping a page, even with that voice pushing back.",
+          "reason": "The context directly states \"I'd like to try keeping a page, but I still feel like one mistake ruins it,\" which shows the person is willing to try despite the inner voice of perfectionism pushing back.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person's willingness to try keeping a page despite the inner voice pushing back says a lot about the person's resilience.",
+          "reason": "The context does not characterize the person's willingness as resilience. While the person does express willingness to try, the context makes no claim about what this says about their character or resilience.",
+          "verdict": 0
+        },
+        {
+          "statement": "There seems to be a belief at the heart of the person's struggle — something like \"one mistake ruins it.\"",
+          "reason": "The context directly supports this. The person states \"I still feel like one mistake ruins it,\" and the context discusses using the downward arrow technique to uncover the specific automatic thought driving distress, which aligns with identifying a core belief.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person could be open to looking at that thought together a bit.",
+          "reason": "The context does not state or directly imply that the person is open to examining the thought collaboratively. It describes the therapeutic approach but does not indicate the person's receptiveness to this.",
+          "verdict": 0
+        },
+        {
+          "statement": "Nothing has to be fixed; just getting curious about the belief can sometimes loosen its grip.",
+          "reason": "The context does not make this claim. While the context describes therapeutic techniques like empathetic reflection and the downward arrow technique, it does not state that nothing has to be fixed or that curiosity alone can loosen the belief's grip.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-010/few_shot_rag": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The person is being honest in naming the belief that one mistake ruins the whole thing.",
+          "reason": "The context includes the person's own words expressing that \"one mistake ruins it,\" which demonstrates honesty in naming that belief. The context also describes using empathetic reflection and open-ended exploration, consistent with acknowledging the person's honest self-disclosure.",
+          "verdict": 1
+        },
+        {
+          "statement": "The belief that one mistake ruins the whole thing shows up well beyond drawing.",
+          "reason": "The context only presents the statement about one mistake ruining the drawing. There is no information in the context indicating that this belief extends beyond drawing to other areas of life.",
+          "verdict": 0
+        },
+        {
+          "statement": "It takes courage to want to keep going even while the voice of self-criticism is still present.",
+          "reason": "The context mentions the person wanting to try keeping a page despite feeling that one mistake ruins it, and the therapeutic approach involves empathetic reflection. However, the specific claim about courage is not directly stated or inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is invited to explore what the \"ruined\" thought sounds like for the person in that moment.",
+          "reason": "The context explicitly describes the therapeutic approach of using empathetic reflection followed by open-ended exploratory questions anchored to the client's exact words, and applying the downward arrow technique to uncover specific automatic thoughts. This aligns with inviting the person to explore the \"ruined\" thought.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-011/zero_shot": {
+      "score": 0.7142857142857143,
+      "verdicts": [
+        {
+          "statement": "The plan of going for a twenty-minute walk before noon on Saturday is a really solid plan.",
+          "reason": "The context mentions the plan but does not evaluate or characterize it as \"really solid.\" This is a subjective judgment not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Committing to a specific time and duration takes intention.",
+          "reason": "The context shows the person specifying a twenty-minute duration and a time (before noon on Saturday), which inherently involves commitment and intention. This can be reasonably inferred from the specificity of the plan.",
+          "verdict": 1
+        },
+        {
+          "statement": "Recognizing that gray skies are the hurdle for the walk shows real self-awareness.",
+          "reason": "The context states \"If the sky is gray, I tend to put it off,\" showing the person is aware of a pattern that could derail their plan. This demonstrates self-awareness, which can be directly inferred.",
+          "verdict": 1
+        },
+        {
+          "statement": "Asking a friend to check in beforehand is a great idea.",
+          "reason": "The context mentions the question \"Could I ask a friend to check in beforehand?\" but does not evaluate it as a \"great idea.\" This is a subjective judgment not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Asking a friend to check in beforehand adds a gentle layer of accountability.",
+          "reason": "The context mentions asking a friend to check in beforehand, which inherently involves some form of accountability. The characterization as \"gentle\" and \"accountability\" can be reasonably inferred from the nature of the suggestion.",
+          "verdict": 1
+        },
+        {
+          "statement": "Asking a friend to check in beforehand does not put all the pressure on the person in the moment.",
+          "reason": "The context mentions asking a friend to check in beforehand, which by its nature distributes some responsibility. This can be reasonably inferred from the concept of having a friend check in.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is already thinking creatively about how to make the walk plan work.",
+          "reason": "The context shows the person proactively considering multiple strategies (scheduling, recognizing weather barriers, and seeking social support) to make the walk happen. This demonstrates creative problem-solving that can be directly inferred.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-011/few_shot": {
+      "score": 0.2,
+      "verdicts": [
+        {
+          "statement": "The plan of going for a twenty-minute walk before noon on Saturday is a solid plan.",
+          "reason": "The context only states the plan exists (\"I'll go for a twenty-minute walk before noon on Saturday\") but does not evaluate or characterize it as \"solid.\" This is a subjective judgment not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Committing to a specific time and day for the walk takes real intention.",
+          "reason": "The context mentions the specific plan (twenty-minute walk before noon on Saturday) but does not discuss or comment on the intention required to commit to it. This is an inference not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Gray skies tend to pull the person in the other direction, making it harder to go for the walk.",
+          "reason": "The context states \"If the sky is gray, I tend to put it off,\" which directly supports that gray skies make it harder to go for the walk and pull the person away from the plan.",
+          "verdict": 1
+        },
+        {
+          "statement": "Asking a friend to check in beforehand is a great idea.",
+          "reason": "The context only poses the question \"Could I ask a friend to check in beforehand?\" but does not evaluate or label it as a \"great idea.\" This subjective assessment is not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Having a friend reach out can be a gentle nudge that helps the person get out the door before the \"maybe later\" mindset takes over.",
+          "reason": "The context mentions asking a friend to check in beforehand and that gray skies cause the person to put things off, but the specific characterization of a friend reaching out as \"a gentle nudge\" that helps \"get out the door\" before a \"maybe later\" mindset is an interpretive elaboration not directly stated in the context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-011/few_shot_rag": {
+      "score": 0.0,
+      "verdicts": [
+        {
+          "statement": "The plan of going for a twenty-minute walk before noon on Saturday is a solid plan.",
+          "reason": "The context only mentions the plan itself but does not evaluate or characterize it as solid. This is a subjective judgment not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Committing to a specific time and day for a walk takes real intention.",
+          "reason": "The context mentions a specific plan (twenty-minute walk before noon on Saturday) but does not discuss the concept of intention or characterize the commitment as requiring real intention.",
+          "verdict": 0
+        },
+        {
+          "statement": "Asking a friend to check in beforehand is a great idea.",
+          "reason": "The context mentions the question of asking a friend to check in beforehand but does not evaluate it as a great idea. This is a subjective judgment not present in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Asking a friend to check in beforehand adds a layer of accountability.",
+          "reason": "The context mentions asking a friend to check in beforehand but does not discuss accountability or describe the check-in as adding accountability.",
+          "verdict": 0
+        },
+        {
+          "statement": "The added layer of accountability can help a person follow through on the walk.",
+          "reason": "The context does not mention accountability or discuss how it helps with follow-through on the walk.",
+          "verdict": 0
+        },
+        {
+          "statement": "The accountability is especially helpful on gray-sky mornings when putting off the walk feels easy.",
+          "reason": "The context mentions that gray skies cause the person to put off the walk, but does not discuss accountability or its helpfulness on gray-sky mornings.",
+          "verdict": 0
+        },
+        {
+          "statement": "A simple text like \"Are we still on?\" can be enough to nudge a person out the door.",
+          "reason": "The context does not mention any specific text message or the phrase \"Are we still on?\" nor does it discuss nudging someone out the door.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder asks whether the person would like to think through what the person would say to a friend to set up the check-in.",
+          "reason": "The context does not contain any responder asking about thinking through what to say to a friend to set up a check-in. This statement is not supported by the given context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-012/zero_shot": {
+      "score": 0.3333333333333333,
+      "verdicts": [
+        {
+          "statement": "The feeling of evenings being long and heavy when days start getting dark early sounds really tough.",
+          "reason": "The context mentions that evenings feel \"lonely and restless\" since it started getting dark too early. The statement paraphrases this emotional experience as \"long and heavy,\" which is a reasonable empathetic reflection of the described feelings. This can be inferred from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "Losing outdoor time would leave a real gap, and that makes sense.",
+          "reason": "The context mentions that outdoor games have been affected by early darkness, implying a loss of outdoor activity. The statement infers that this loss creates a gap, which is a reasonable inference from the context describing the impact of losing outdoor games.",
+          "verdict": 1
+        },
+        {
+          "statement": "The outdoor games were likely a part of the person's routine and connection.",
+          "reason": "The context mentions outdoor games being affected by early darkness, but does not explicitly state they were part of a routine or provided connection. The word \"likely\" suggests an inference beyond what is directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is glad that the individual reached out.",
+          "reason": "The context does not contain any information about someone being glad that an individual reached out. This statement cannot be inferred from the given context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker is available to listen.",
+          "reason": "The context includes the statement \"I just want someone to listen for a bit,\" which expresses a desire for someone to listen. However, this does not directly confirm that the speaker is available to listen; it only expresses a wish. The context does not explicitly state availability.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is invited to share more about what the evenings feel like whenever the person is ready.",
+          "reason": "The context mentions using \"empathetic reflection followed by an open-ended exploratory question\" and that the person \"just wants someone to listen.\" While this suggests an invitation to share more, the specific phrasing about inviting the person to share \"whenever they are ready\" is not directly stated in the context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-012/few_shot": {
+      "score": 0.25,
+      "verdicts": [
+        {
+          "statement": "The situation of evenings stretching out dark and lonely sounds really tough.",
+          "reason": "The context describes evenings feeling lonely and restless because it gets dark too early for outdoor games. The statement accurately reflects this situation and acknowledges its difficulty, which aligns with the emotional tone of the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The feeling of loneliness is especially hard when someone is used to being outside.",
+          "reason": "The context mentions that evenings feel lonely because it gets dark too early for outdoor games, implying the person is used to being outside. However, the statement adds an interpretive layer about loneliness being 'especially hard' for someone used to being outside, which is not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker is available to listen.",
+          "reason": "The context states 'I just want someone to listen for a bit,' which indicates the speaker wants someone to listen to them, not that the speaker is offering to listen to someone else. The statement reverses the direction of listening.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker asks what has been on the person\\'s mind.",
+          "reason": "The context does not contain any instance of the speaker asking what has been on the person's mind. The speaker only expresses that they want someone to listen, without posing a question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-012/few_shot_rag": {
+      "score": 0.3333333333333333,
+      "verdicts": [
+        {
+          "statement": "The situation of long, dark evenings with less to do and a sense of loneliness settling in sounds really tough.",
+          "reason": "The context describes evenings feeling lonely and restless because it gets dark too early for outdoor games. The statement accurately reflects this situation and acknowledges the difficulty, which aligns with the empathetic reflection approach described in the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The speaker is available to listen.",
+          "reason": "The context explicitly states \"I just want someone to listen for a bit,\" which indicates the speaker is expressing a desire for someone to listen. However, the statement says \"the speaker is available to listen,\" which could be interpreted as the speaker offering to listen to someone else. The context shows the speaker wants to be listened to, not that they are offering to listen. This is ambiguous but the context does not directly state the speaker is available to listen to others.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker invites the person to share more about what those evenings are like for the person whenever the person is ready.",
+          "reason": "The context does not contain any invitation for someone to share more about their evenings. The speaker expresses their own feelings of loneliness and a desire to be listened to, but does not invite anyone to share their experiences. The context mentions using open-ended exploratory questions as a therapeutic technique, but the speaker themselves does not extend such an invitation in the given text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-013/zero_shot": {
+      "score": 0.0,
+      "verdicts": [
+        {
+          "statement": "The observation about apologizing for the workplace slowdown is a really honest observation.",
+          "reason": "The context does mention that the person caught themselves apologizing for the workplace slowdown, and describing it as an honest observation is a reasonable characterization of the raw, self-aware nature of the statement. However, the context does not explicitly label or evaluate this observation as \"really honest\" — it is an interpretive judgment added by the speaker rather than something directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person noticed that the person was apologizing for something that was not in the person's control.",
+          "reason": "The context states that the person caught themselves apologizing for the slowdown, and the context later discusses how winter sluggishness stems from seasonal shifts and psychological responses rather than personal laziness or failure. However, the context does not explicitly state that the person recognized the slowdown was not in their control at the moment of apologizing. The connection between the apology and recognizing lack of control is an inference not directly supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "It sounds like there is a quiet pull to take on responsibility even when the circumstances are bigger than the person.",
+          "reason": "The context mentions apologizing for the slowdown \"as if the slowdown was somehow my fault,\" which could suggest a tendency to take on responsibility. However, the phrase \"a quiet pull to take on responsibility even when the circumstances are bigger than the person\" is an interpretive elaboration that goes beyond what is directly stated in the context. The context does not describe a \"pull\" or characterize the responsibility-taking in this specific way.",
+          "verdict": 0
+        },
+        {
+          "statement": "The kind of self-blame may feel familiar to the person.",
+          "reason": "The context mentions apologizing for the slowdown \"as if the slowdown was somehow my fault,\" which implies some degree of self-blame. However, the context does not state or directly imply that this kind of self-blame feels \"familiar\" to the person. The notion of familiarity is an addition not supported by the context.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-013/few_shot": {
+      "score": 0.3333333333333333,
+      "verdicts": [
+        {
+          "statement": "The observation about apologizing for the quiet at work is a really honest observation.",
+          "reason": "The context does include a personal observation about apologizing for the quiet at work, and characterizing it as honest is a reasonable inference from the candid, self-reflective nature of the statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person noticed that the person was apologizing for something that was not in the person's control.",
+          "reason": "The context states the person caught themselves apologizing for the slowdown, and the broader context about SAD explains that winter sluggishness stems from seasonal shifts rather than personal failings, implying it is not in the person's control. However, the context does not explicitly state that the person recognized the slowdown was not in their control at that moment.",
+          "verdict": 0
+        },
+        {
+          "statement": "There is a quiet weight that comes with that kind of self-blame.",
+          "reason": "The context mentions the person apologizing for the slowdown as if it were their fault, and the psychoeducation section discusses how understanding the root cause reduces self-blame. The phrase 'quiet weight' is an interpretive characterization not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The quiet weight of self-blame is present even when no one else is asking for an apology.",
+          "reason": "The context does not mention whether anyone else was asking for an apology or discuss the presence of self-blame in the absence of external requests. This is an inference not directly supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "It takes awareness to catch a thought like apologizing for a workplace slowdown in the moment.",
+          "reason": "The context states 'Yesterday I caught myself apologizing for it,' which implies the person was aware enough to notice the behavior in the moment. The statement that it takes awareness to do so is a reasonable inference from the act of catching oneself.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is asked how the feeling of self-blame has been sitting with the person lately.",
+          "reason": "The context does not mention anyone asking the person about how self-blame has been affecting them. There is no question posed to the person in the given text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-013/few_shot_rag": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The situation of noticing oneself taking on responsibility for something outside of one's control sounds really tough.",
+          "reason": "The context describes the person apologizing for a quiet workplace as if the slowdown was somehow their fault, which implies taking on responsibility for something outside their control. The statement reflects a reasonable empathetic inference from this situation.",
+          "verdict": 1
+        },
+        {
+          "statement": "Apologizing for a quiet workplace can leave a person feeling like they are carrying guilt that does not actually belong to them.",
+          "reason": "The context states the person caught themselves apologizing for the quiet workplace as if the slowdown was somehow their fault, and the broader context about SAD emphasizes that sluggishness stems from seasonal shifts rather than personal laziness or failure, reducing self-blame. This supports the inference that the guilt does not actually belong to the person.",
+          "verdict": 1
+        },
+        {
+          "statement": "It takes awareness to catch a pattern like apologizing for a quiet workplace in the moment.",
+          "reason": "The context says the person caught themselves apologizing, which implies some level of awareness. However, the statement that it takes awareness to catch such a pattern is an interpretive claim not directly stated in the context. The context does not discuss the level of awareness required to notice such patterns.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is asked how they have been feeling inside themselves when the pattern of apologizing for a quiet workplace happens.",
+          "reason": "The context does not mention anyone asking the person how they have been feeling inside themselves. The context describes a personal reflection and discusses CBT-SAD protocols, but no specific question about inner feelings is mentioned in relation to this situation.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-014/zero_shot": {
+      "score": 0.2727272727272727,
+      "verdicts": [
+        {
+          "statement": "The plan described is really honest and practical.",
+          "reason": "The context does not contain any evaluative commentary about the plan being honest or practical. This is an external judgment not present in the given text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person knows themselves well.",
+          "reason": "The context does not explicitly state or directly imply that the person knows themselves well. While the person shows self-awareness by rejecting a timer, this characterization is an inference beyond what is directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "A timer would add pressure without actually helping.",
+          "reason": "The context states \"A timer would stress me out, and I might still peek before then,\" which directly supports that a timer would add pressure (stress) and would not actually help (the person would still peek).",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is being upfront about the fact that peeking might still happen before the end of the workday.",
+          "reason": "The context directly states \"I might still peek before then,\" which shows the person is being upfront about the possibility of peeking before the end of the workday.",
+          "verdict": 1
+        },
+        {
+          "statement": "Acknowledging that peeking might still happen is not failure.",
+          "reason": "The context mentions \"this is an ongoing learning process rather than an all-or-nothing test,\" which implies that imperfections are not failures, but the specific framing about acknowledging peeking not being failure is an inference not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "Acknowledging that peeking might still happen is just the reality of building a new habit.",
+          "reason": "The context mentions \"this is an ongoing learning process rather than an all-or-nothing test,\" which loosely relates to habits, but the specific claim about peeking being the reality of building a new habit is not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "One end-of-workday review is a clear, manageable step.",
+          "reason": "The context states \"I'll do one review at the end of the workday\" and also mentions locking in \"one concrete, realistic next step,\" which supports that this is a clear and manageable step.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person has chosen what works for the person.",
+          "reason": "The context shows the person choosing one review at the end of the workday instead of a timer, indicating they chose what works for them, but the context does not explicitly state this characterization.",
+          "verdict": 0
+        },
+        {
+          "statement": "Choosing what works for oneself matters more than any ideal system.",
+          "reason": "The context does not make this comparative claim about personal effectiveness versus ideal systems. This is an external value judgment not present in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker is glad the person is taking this on the person's own terms.",
+          "reason": "The context does not contain any expression of the speaker being glad about the person's approach. This sentiment is not present in the given text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person has got this.",
+          "reason": "The context does not contain any encouragement or statement that the person has got this. This is an external expression of confidence not found in the text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-014/few_shot": {
+      "score": 0.0,
+      "verdicts": [
+        {
+          "statement": "The plan of one review at the end of the workday with no timer is a realistic plan.",
+          "reason": "The context mentions \"one review at the end of the workday\" and that \"a timer would stress me out,\" but it does not explicitly characterize this plan as realistic. The concept of \"concrete, realistic next step\" is discussed in a different context (collaborative summarizing and next-step locking), not in relation to the review plan.",
+          "verdict": 0
+        },
+        {
+          "statement": "It is okay if the person peekes before the end of the workday.",
+          "reason": "The context states \"I might still peek before then,\" acknowledging that peeking may happen, but it does not say it is okay or acceptable. It is presented as a concern or limitation, not as something that is endorsed.",
+          "verdict": 0
+        },
+        {
+          "statement": "What matters is that the person has given the person a clear moment to check in.",
+          "reason": "The context does not explicitly state that what matters is having a clear moment to check in. While the context discusses scheduling a review at the end of the workday, it does not make this specific claim about what matters most.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is capable of succeeding.",
+          "reason": "The context does not explicitly state that the person is capable of succeeding. It mentions reinforcing agency and that this is an ongoing learning process, but does not directly assert the person's capability to succeed.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-014/few_shot_rag": {
+      "score": 0.5714285714285714,
+      "verdicts": [
+        {
+          "statement": "The adjustment sounds like a realistic one.",
+          "reason": "The context mentions that the person chose a single review at the end of the workday instead of using a timer, which suggests a practical adjustment. However, the context does not explicitly state or evaluate that the adjustment is realistic.",
+          "verdict": 0
+        },
+        {
+          "statement": "A single review at the end of the workday is a clear, manageable step.",
+          "reason": "The context states \"I'll do one review at the end of the workday,\" which indicates a single, concrete step. However, the context does not explicitly describe it as \"clear\" or \"manageable.\"",
+          "verdict": 0
+        },
+        {
+          "statement": "The person knows themselves well enough to recognize that a timer would add unnecessary pressure.",
+          "reason": "The context states \"A timer would stress me out,\" which directly shows the person recognizing that a timer would cause stress/pressure. This demonstrates self-awareness about what works for them.",
+          "verdict": 1
+        },
+        {
+          "statement": "If the person catches themselves peeking before the end of the workday, that is just part of the process.",
+          "reason": "The context mentions \"I might still peek before then\" and later describes the approach as \"an ongoing learning process rather than an all-or-nothing test.\" This implies that peeking would be part of an ongoing process rather than a definitive failure.",
+          "verdict": 1
+        },
+        {
+          "statement": "Catching oneself peeking before the end of the workday is not a failure of the plan.",
+          "reason": "The context explicitly frames the approach as \"an ongoing learning process rather than an all-or-nothing test,\" which directly supports the idea that peeking would not constitute a failure.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is learning what works for the person.",
+          "reason": "The context explicitly states the approach is \"an ongoing learning process,\" and the person is making self-aware adjustments (avoiding a timer, choosing a single review), which supports the idea of learning what works for them.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person has landed on something that fits the person's needs.",
+          "reason": "The context shows the person has chosen a specific approach (one review at end of workday, no timer) that they believe suits them. However, the context does not explicitly confirm that this approach definitively fits their needs; it only shows their current choice and self-awareness.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-015/zero_shot": {
+      "score": 0.6666666666666666,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really painful.",
+          "reason": "The context describes the reader feeling awful about the contrast between the other person's enjoyment and their own miserable experience, which is a painful situation. This is a reasonable empathetic inference from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The other person's warm memory of the visit completely clashed with the reader's own experience.",
+          "reason": "The context explicitly states that someone told the reader how much they enjoyed the visit, while the reader could only remember being cold and miserable. This directly supports the statement that the two memories clashed.",
+          "verdict": 1
+        },
+        {
+          "statement": "The gap between the other person's memory and the reader's experience felt awful.",
+          "reason": "The context explicitly states 'I felt awful reading it because all I could remember was how cold and miserable I was,' directly supporting this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is hard when someone else's positive view makes the reader's own discomfort feel even more stark.",
+          "reason": "The context shows the reader felt awful upon reading the positive feedback because of their contrasting miserable memory. This statement is a reasonable inference from the described situation.",
+          "verdict": 1
+        },
+        {
+          "statement": "The reader's discomfort may have felt almost like the reader failed to create something the other person enjoyed.",
+          "reason": "The context does not mention anything about the reader feeling like they failed to create something. The reader's discomfort was about the contrast between the other person's enjoyment and their own cold and miserable experience, not about a sense of creative failure.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder asks what was going on for the reader in the moment when the reader read the other person's message.",
+          "reason": "The context does not contain any responder asking a question about what was going on for the reader when they read the message. The context describes a therapeutic approach using open-ended exploratory questions, but no specific question about that moment is present.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-015/few_shot": {
+      "score": 0.2,
+      "verdicts": [
+        {
+          "statement": "The experience described is a really tough experience.",
+          "reason": "The context describes the person feeling \"awful\" and remembering being \"cold and miserable,\" which supports that the experience was tough, but the context does not explicitly characterize it as \"really tough\" in those terms. This is a subjective characterization not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "Someone shared warmth about the same moment that the person experienced as cold and miserable.",
+          "reason": "The context states that someone told the person how much they enjoyed the visit, while the person remembered being cold and miserable. This directly supports that someone shared a warm/positive perspective about the same moment the person experienced negatively.",
+          "verdict": 1
+        },
+        {
+          "statement": "It can feel almost isolating when the person's memory and the other person's memory are so different.",
+          "reason": "The context does not mention feelings of isolation or discuss the contrast between memories in those terms. The context only describes the person feeling awful about the discrepancy, not specifically about feeling isolated.",
+          "verdict": 0
+        },
+        {
+          "statement": "It can feel isolating when the person cannot even share in the good feeling the other person is offering.",
+          "reason": "The context does not mention isolation or the inability to share in the other person's good feeling. It only describes the person feeling awful reading the positive feedback because of their own cold and miserable memory.",
+          "verdict": 0
+        },
+        {
+          "statement": "The gap between how the other person saw the visit and how the person lived the visit is what stung the most.",
+          "reason": "The context states the person felt awful reading the positive feedback because all they could remember was being cold and miserable, which implies the gap between perspectives was painful. However, the context does not explicitly state this gap \"stung the most\" or rank it as the most painful aspect.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-015/few_shot_rag": {
+      "score": 0.3333333333333333,
+      "verdicts": [
+        {
+          "statement": "Hearing someone else's positive memory of a visit while one's own experience was cold and miserable is really painful.",
+          "reason": "The context states that someone shared how much they enjoyed the visit, and the narrator felt awful reading it because all they could remember was how cold and miserable they were. This directly supports the idea that the contrast between the other person's positive memory and one's own negative experience is painful.",
+          "verdict": 1
+        },
+        {
+          "statement": "It can feel like a person is completely out of step with what the other person valued.",
+          "reason": "The context does not mention anything about feeling out of step with what the other person valued. This is an inference not directly supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The gap between someone else's positive memory and one's own negative experience can make a person feel awful.",
+          "reason": "The context explicitly states that the narrator felt awful reading about someone else's enjoyment of the visit while remembering only how cold and miserable they were. This directly supports the statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The gap between someone else's positive memory and one's own negative experience can make a person feel like they missed something or failed to enjoy the visit too.",
+          "reason": "The context does not mention feeling like one missed something or failed to enjoy the visit. The narrator only describes feeling awful due to the contrast between the other person's positive memory and their own cold, miserable experience. The specific feeling of missing out or failing to enjoy is not stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The memories of discomfort are really vivid and hard to set aside.",
+          "reason": "The context says the narrator could only remember how cold and miserable they were, which suggests vividness, but the statement about memories being hard to set aside is an inference not explicitly stated in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder asks whether the person would like to talk more about what made the visit feel so cold and miserable.",
+          "reason": "The context does not contain any responder asking whether the person would like to talk more about the visit. The context discusses CBT-SAD protocols and therapeutic techniques but does not include such a specific question from a responder.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-016/zero_shot": {
+      "score": 0.2222222222222222,
+      "verdicts": [
+        {
+          "statement": "The observation about calling the entire trip terrible because of the cold is a really self-aware observation.",
+          "reason": "The context does not characterize the observation as self-aware. It simply presents the statement about calling the trip terrible because of the cold without any evaluative commentary on the person's self-awareness.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person noticed that the word \"terrible\" might be coloring over the whole experience.",
+          "reason": "The context does not state that the person noticed the word \"terrible\" might be coloring the whole experience. The person simply says they keep calling the trip terrible because of the cold, without any meta-awareness of the word's influence being mentioned.",
+          "verdict": 0
+        },
+        {
+          "statement": "Parts of the trip were actually good.",
+          "reason": "The context states \"I also remember some good meals and long conversations,\" which directly supports that parts of the trip were good.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is already holding two truths at once.",
+          "reason": "The context shows the person acknowledging both the negative (calling the trip terrible) and the positive (good meals and conversations), and asks to make sense of both. This can be inferred as holding two truths at once.",
+          "verdict": 1
+        },
+        {
+          "statement": "Holding two truths at once is not easy to do.",
+          "reason": "The context does not mention anything about the difficulty of holding two truths at once. This is an assumption not supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person seems to be touching on something familiar.",
+          "reason": "The context does not mention or imply that the person is touching on something familiar. There is no reference to patterns or familiarity.",
+          "verdict": 0
+        },
+        {
+          "statement": "The familiar pattern involves zooming in on one unpleasant detail and letting that detail define the entire picture.",
+          "reason": "The context does not describe any familiar pattern of zooming in on one unpleasant detail. This is not mentioned or implied in the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person may want to explore what the cold moment represents for the person.",
+          "reason": "The context does not suggest the person wants to explore what the cold moment represents. The person asks for help making sense of both aspects but does not specifically express a desire to explore the cold moment's meaning.",
+          "verdict": 0
+        },
+        {
+          "statement": "Alternatively, it might feel more helpful to look at why the good parts tend to fade.",
+          "reason": "The context does not mention anything about good parts fading or about looking at why they fade. This is not supported by the text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-016/few_shot": {
+      "score": 0.2222222222222222,
+      "verdicts": [
+        {
+          "statement": "The person is noticing that the trip was not all one thing.",
+          "reason": "The context shows the person calling the trip terrible because of the cold while also remembering good meals and long conversations, and asks to make sense of both, indicating they notice the trip was not uniformly one experience.",
+          "verdict": 1
+        },
+        {
+          "statement": "The cold during the trip really stood out as a strong experience.",
+          "reason": "The person explicitly states they keep calling the entire trip terrible because of the cold, indicating the cold was a dominant and strong experience.",
+          "verdict": 1
+        },
+        {
+          "statement": "There were also genuinely warm moments during the trip that the person does not want to lose track of.",
+          "reason": "The context mentions the person remembers good meals and long conversations and wants to make sense of both sides, but it does not explicitly state they do not want to lose track of the warm moments. This is an inference beyond what is directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person's observation is a really honest one.",
+          "reason": "The context does not contain any evaluation or comment about the honesty of the person's observation. This is not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "Calling the entire trip terrible because of one strong experience is something that shows up a lot in how people's minds work.",
+          "reason": "The context does not make this general claim about how people's minds work. While the psychoeducation section discusses negative emotions reinforcing other aspects, it does not directly state this specific generalization.",
+          "verdict": 0
+        },
+        {
+          "statement": "When one aspect of an experience is really uncomfortable, it can color a person's memory of everything else, almost like a filter.",
+          "reason": "The context does not directly state this. The psychoeducation discusses how negative emotions, physical sensations, maladaptive cognitions, and withdrawal behaviors reinforce one another, but does not explicitly describe one aspect coloring memory of everything else like a filter.",
+          "verdict": 0
+        },
+        {
+          "statement": "The fact that the person also remembers good meals and long conversations means the person's mind is already holding both truths at once.",
+          "reason": "The context does not directly state that the person's mind is already holding both truths at once. The person asks for help making sense of both, which implies they are not yet holding them together coherently.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder offers to help the person sit with the two sides of the trip a bit more.",
+          "reason": "The context shows the person asking 'Can you help me make sense of both?' but there is no responder response in the context. The responder's offer is not present in the given text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The responder suggests exploring what makes the cold feel like it outweighs the good moments.",
+          "reason": "There is no responder response in the context. The text only contains the person's question and psychoeducational content, not a responder's suggestion.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-016/few_shot_rag": {
+      "score": 0.875,
+      "verdicts": [
+        {
+          "statement": "The observation about the memory not matching just one story is insightful.",
+          "reason": "The context shows the person holding two conflicting memories (terrible trip vs. good meals and conversations) and asking for help making sense of both. This observation about the memory not fitting a single narrative is a reasonable inference from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is already noticing that the memory does not match just one story.",
+          "reason": "The person explicitly states they call the trip terrible because of the cold but also remember good meals and long conversations, and asks for help making sense of both. This demonstrates they are already noticing the memory does not match just one story.",
+          "verdict": 1
+        },
+        {
+          "statement": "When a person is in a low mood, the mind tends to zoom in on the hardest parts of an experience.",
+          "reason": "The context discusses how negative emotions, maladaptive cognitions, and withdrawal behaviors reinforce one another in the SAD cycle, and how winter sluggishness stems from psychological responses. The idea that low mood causes zooming in on the hardest parts is a reasonable inference from the psychoeducation about the vicious cycle of negative cognition.",
+          "verdict": 1
+        },
+        {
+          "statement": "When a person is in a low mood, the mind tends to label the whole experience from the angle of the hardest parts.",
+          "reason": "The person in the context demonstrates this exact pattern by calling the entire trip terrible because of the cold, while also remembering good aspects. The psychoeducation about maladaptive cognitions reinforcing negative emotions supports this inference.",
+          "verdict": 1
+        },
+        {
+          "statement": "The tendency to focus on the hardest parts is like wearing a filter that only lets the \"terrible\" through.",
+          "reason": "This is a metaphorical extension that is not directly stated or implied in the context. While the context discusses negative cognitive patterns, the specific filter metaphor is not present in the provided text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The fact that the person can recall good meals and meaningful conversations shows that a more complete picture of the trip exists.",
+          "reason": "The person explicitly mentions remembering good meals and long conversations alongside calling the trip terrible. This directly shows that a more complete picture of the trip exists beyond just the negative memory.",
+          "verdict": 1
+        },
+        {
+          "statement": "The more complete picture of the trip is competing with a louder, darker narrative right now.",
+          "reason": "The context shows the person calling the entire trip terrible (the darker narrative) while also remembering good meals and conversations (the more complete picture), and asking for help making sense of both. This indicates the two narratives are competing.",
+          "verdict": 1
+        },
+        {
+          "statement": "The thought \"the entire trip was terrible\" may feel true in the gut, or may be more like a habit the mind falls into.",
+          "reason": "The context discusses maladaptive cognitions and the vicious cycle in which negative thoughts reinforce one another, and distinguishes between psychological responses and personal failure. The idea that the thought may be a habitual pattern rather than a gut truth aligns with the psychoeducation about breaking the cycle of maladaptive cognitions.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-017/zero_shot": {
+      "score": 0.375,
+      "verdicts": [
+        {
+          "statement": "The situation described sounds really distressing.",
+          "reason": "The context describes someone who left home on time but kept picturing themselves getting fired all the way to work, and explicitly states \"It scared me how real it felt.\" This is clearly a distressing situation that can be inferred from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "Having the mind jump to something as frightening as getting fired is distressing.",
+          "reason": "The context describes the person picturing themselves getting fired and states \"It scared me how real it felt,\" directly indicating that this mental experience was frightening and distressing.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is especially distressing when someone left home feeling okay but then started picturing getting fired.",
+          "reason": "The context states the person \"left home on time this morning\" and then \"all the way to work\" kept picturing getting fired. However, the context does not explicitly state the person felt \"okay\" when leaving home—it only says they left on time. The emotional state at departure is not directly described, so this cannot be directly inferred.",
+          "verdict": 0
+        },
+        {
+          "statement": "It is unsettling when a thought feels vivid and real.",
+          "reason": "The context states \"It scared me how real it felt,\" which directly supports that a thought feeling vivid and real is unsettling/distressing.",
+          "verdict": 1
+        },
+        {
+          "statement": "A thought that feels vivid and real can feel almost like a memory rather than just a worry.",
+          "reason": "The context mentions the thought felt real and scared the person, but it does not make any comparison between vivid thoughts and memories, nor does it characterize the experience as being like a memory versus a worry. This cannot be directly inferred.",
+          "verdict": 0
+        },
+        {
+          "statement": "It takes awareness to notice the pattern of frightening thoughts while the pattern is happening.",
+          "reason": "The context describes the person being aware of their frightening thoughts in the moment, but it does not make any claim about the awareness required to notice patterns while they are happening. This is a general observation not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker asks whether the person would feel comfortable sharing more about what the morning looked like.",
+          "reason": "The context is a first-person narrative and psychoeducational content. There is no indication of a speaker asking the person about their morning or requesting them to share more details.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker asks whether there was anything specific that triggered the images of getting fired.",
+          "reason": "The context does not contain any question from a speaker asking about triggers for the images of getting fired. The context is a personal narrative followed by clinical/psychoeducational content.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-017/few_shot": {
+      "score": 1.0,
+      "verdicts": [
+        {
+          "statement": "The situation of having one's mind jump straight to getting fired while just heading to work sounds really distressing.",
+          "reason": "The context states the person left home on time but kept picturing themselves getting fired all the way to work, and that it scared them. This directly supports that the situation sounds distressing.",
+          "verdict": 1
+        },
+        {
+          "statement": "Feeling the fear of getting fired so vividly would leave a person shaken.",
+          "reason": "The context says the person kept picturing getting fired and that it scared them, indicating the vivid fear was emotionally impactful and shaken them.",
+          "verdict": 1
+        },
+        {
+          "statement": "It makes sense that such a vivid feeling would be emotionally unsettling.",
+          "reason": "The context describes the vivid, scary imagery of getting fired, which logically would be emotionally unsettling. This is a reasonable inference from the described experience.",
+          "verdict": 1
+        },
+        {
+          "statement": "The fear of getting fired was sitting with the person the whole commute.",
+          "reason": "The context explicitly states that all the way to work the person kept picturing themselves getting fired, confirming the fear accompanied them throughout the entire commute.",
+          "verdict": 1
+        }
+      ]
+    },
+    "EVAL-017/few_shot_rag": {
+      "score": 0.6666666666666666,
+      "verdicts": [
+        {
+          "statement": "The situation of having one's mind jump straight to being fired while just heading to work sounds really frightening.",
+          "reason": "The context explicitly states that the person kept picturing themselves getting fired on the way to work and that it scared them how real it felt, directly supporting that the situation sounds frightening.",
+          "verdict": 1
+        },
+        {
+          "statement": "It makes sense that the person was scared by how vivid and real the thought of being fired felt.",
+          "reason": "The context directly states \"It scared me how real it felt,\" confirming the person was scared by the vividness and realism of the thought. The statement's validation of this reaction is consistent with the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The responder is asking whether the person would like to talk more about what was going on for the person in that moment.",
+          "reason": "The context contains no indication of a responder asking the person if they would like to talk more about their experience. The context is a personal narrative followed by psychoeducational information about SAD treatment, not a dialogue with such a question.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-018/zero_shot": {
+      "score": 0.5714285714285714,
+      "verdicts": [
+        {
+          "statement": "The person is feeling like connecting with friends is draining right now.",
+          "reason": "The context states \"Breakfast with friends feels like too much right now,\" which directly supports that the person finds social connection draining.",
+          "verdict": 1
+        },
+        {
+          "statement": "It is completely okay for the person to not be ready for social connection.",
+          "reason": "The context says \"I'm not ready to promise anything\" and the guidance mentions validating the current emotional state and creating psychological safety, which supports that it is okay to not be ready.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is being honest by noticing that a short walk in the light feels like something the person might be open to.",
+          "reason": "The context mentions \"Maybe I could walk for fifteen minutes once it's light,\" which shows openness to a short walk. However, the context does not explicitly characterize this as \"being honest\" or praise the person for it. The statement adds an interpretive layer not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person does not need to commit to the walk in order to acknowledge the possibility.",
+          "reason": "The context says \"I'm not ready to promise anything\" and \"Can we think it through?\" which implies that acknowledging the possibility without committing is acceptable. The guidance also says to wait until the client signals readiness before proceeding.",
+          "verdict": 1
+        },
+        {
+          "statement": "That kind of self-awareness takes courage.",
+          "reason": "The context does not mention anything about self-awareness taking courage. This is an evaluative statement not present in or directly inferable from the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The assistant and the person can think things through together without any pressure.",
+          "reason": "The context includes \"Can we think it through?\" and the guidance explicitly says to \"avoid pressuring them\" and to \"create psychological safety,\" which supports this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The assistant asks what feels like the hardest part about the breakfast with friends right now.",
+          "reason": "The context does not contain any question from the assistant asking about what feels like the hardest part about breakfast with friends. The assistant instead validates and normalizes the person's feelings.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-018/few_shot": {
+      "score": 0.5714285714285714,
+      "verdicts": [
+        {
+          "statement": "Breakfast with friends feels like a lot to carry right now.",
+          "reason": "The context states \"Breakfast with friends feels like too much right now,\" which directly conveys that it feels like a lot to carry at this moment.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is gently considering a short walk in the daylight as something that might feel more manageable.",
+          "reason": "The context says \"Maybe I could walk for fifteen minutes once it's light,\" which directly supports that the person is tentatively considering a short walk in daylight as a manageable option.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is in a really honest and thoughtful place to start.",
+          "reason": "The context does not explicitly characterize the person as being in an honest and thoughtful place. While the person shows some self-awareness, this evaluative characterization is not directly stated or inferable from the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person and the listener can think through the situation together whenever the person is ready.",
+          "reason": "The context includes \"Can we think it through?\" and the guidance to \"Wait until the client signals readiness before proceeding,\" which together support the idea that they can think through things together when the person is ready.",
+          "verdict": 1
+        },
+        {
+          "statement": "There is no pressure at all regarding thinking through the situation.",
+          "reason": "The context explicitly advises to \"avoid pressuring them\" and to \"wait until the client signals readiness,\" which directly supports that there is no pressure regarding thinking through the situation.",
+          "verdict": 1
+        },
+        {
+          "statement": "The listener asks what feels like it makes the walk feel like too much.",
+          "reason": "The context does not contain any question from the listener about what specifically makes the walk feel like too much. The context only mentions the person's own statement about breakfast feeling like too much, not a question about the walk.",
+          "verdict": 0
+        },
+        {
+          "statement": "The listener asks whether there is something holding the person back.",
+          "reason": "The context does not contain any question from the listener about what might be holding the person back. No such inquiry is present in the given text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-018/few_shot_rag": {
+      "score": 0.7142857142857143,
+      "verdicts": [
+        {
+          "statement": "The idea of breakfast with friends feels like a lot right now.",
+          "reason": "The context states \"Breakfast with friends feels like too much right now,\" which directly conveys that it feels like a lot.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is open to the idea of a short walk once it is light outside.",
+          "reason": "The context says \"Maybe I could walk for fifteen minutes once it's light,\" indicating openness to the idea, though tentative.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person does not want to commit to anything yet.",
+          "reason": "The context states \"I'm not ready to promise anything,\" which directly supports that the person does not want to commit yet.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person's feelings are completely okay.",
+          "reason": "The context mentions validating the client's emotional state and normalizing winter sluggishness as a common seasonal response rather than a personal failing, which implies their feelings are okay, but the specific phrase \"completely okay\" is not directly stated.",
+          "verdict": 1
+        },
+        {
+          "statement": "The assistant wants to take things at the person's pace.",
+          "reason": "The context states \"Wait until the client signals readiness before proceeding\" and \"avoid pressuring them,\" which directly indicates the assistant wants to take things at the person's pace.",
+          "verdict": 1
+        },
+        {
+          "statement": "The assistant asks what feels like the hardest part about the walk.",
+          "reason": "There is no mention in the context of the assistant asking about the hardest part of the walk.",
+          "verdict": 0
+        },
+        {
+          "statement": "The assistant asks whether the hardest part is getting started or something else.",
+          "reason": "There is no mention in the context of the assistant asking whether the hardest part is getting started or something else.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-019/zero_shot": {
+      "score": 0.42857142857142855,
+      "verdicts": [
+        {
+          "statement": "The plan described is a really solid plan.",
+          "reason": "The context describes a plan but does not explicitly evaluate or characterize it as \"really solid.\" This is a subjective judgment not directly stated in the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker loves the insight that one does not need to feel cheerful first before reaching out.",
+          "reason": "The context mentions \"I don't want to keep waiting until I feel cheerful to reach out,\" but does not express that the speaker \"loves\" this insight. The sentiment of love is not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "Reaching out is something a person is choosing to do.",
+          "reason": "The context frames reaching out as a deliberate decision (\"I don't want to keep waiting\"), implying it is a choice. The use of \"Collaboratively lock in\" and \"reinforce agency\" further supports that reaching out is a chosen action.",
+          "verdict": 1
+        },
+        {
+          "statement": "Reaching out is not something a person needs to wait for motivation to strike before doing.",
+          "reason": "The context explicitly states \"I don't want to keep waiting until I feel cheerful to reach out,\" which directly supports that one does not need to wait for a particular emotional state before reaching out.",
+          "verdict": 1
+        },
+        {
+          "statement": "Texting first and then calling Saturday afternoon when energy is higher is a smart, realistic way to make reaching out happen.",
+          "reason": "The context describes the plan of texting first and calling Saturday afternoon when having more energy, and the collaborative next-step process emphasizes making it \"concrete\" and \"realistic.\" The characterization as \"smart\" is a reasonable inference from the context's framing.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person has the ability to follow through with the plan.",
+          "reason": "The context mentions reinforcing the client's \"agency\" and collaboratively locking in a concrete next step, which implies the person has the ability to follow through. However, the context does not explicitly state this ability.",
+          "verdict": 0
+        },
+        {
+          "statement": "The speaker is rooting for the person.",
+          "reason": "The context does not explicitly state that the speaker is rooting for the person. While the tone is supportive, this emotional stance is not directly stated or clearly inferable from the text.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-019/few_shot": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The plan is clear: text first, then call Saturday afternoon when energy is higher.",
+          "reason": "The context explicitly states \"I'll text first and call on Saturday afternoon when I have more energy,\" which directly matches this statement.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is choosing to act before motivation arrives.",
+          "reason": "The context states \"I don't want to keep waiting until I feel cheerful to reach out,\" which directly implies the person is choosing to act before feeling motivated or cheerful.",
+          "verdict": 1
+        },
+        {
+          "statement": "Taking action before motivation arrives takes real initiative.",
+          "reason": "While the context shows the person is choosing to act before feeling cheerful, it does not explicitly state or characterize this as taking \"real initiative.\" This is an evaluative judgment not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person is capable of following through with the plan.",
+          "reason": "The context describes the person's intention to text first and call on Saturday, but does not explicitly state or confirm that the person is capable of following through with the plan.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-019/few_shot_rag": {
+      "score": 0.5,
+      "verdicts": [
+        {
+          "statement": "The plan of texting first and then calling Saturday afternoon when energy is higher is a really solid plan.",
+          "reason": "The context mentions the plan of texting first and calling on Saturday afternoon when the person has more energy, but the context does not explicitly evaluate or describe the plan as \"really solid.\"",
+          "verdict": 0
+        },
+        {
+          "statement": "The person has named something important about not wanting to wait until feeling cheerful to reach out.",
+          "reason": "The context directly states \"I don't want to keep waiting until I feel cheerful to reach out,\" confirming the person has named this important insight.",
+          "verdict": 1
+        },
+        {
+          "statement": "The waiting-for-motivation pattern can keep people stuck.",
+          "reason": "While the context implies the person is aware of a waiting pattern, it does not explicitly state that this pattern \"can keep people stuck.\" This is an inference beyond what is directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The plan represents a real insight about the waiting-for-motivation pattern.",
+          "reason": "The context shows the person recognizing they don't want to wait until feeling cheerful and making a concrete plan, which directly represents an insight about the waiting-for-motivation pattern.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is choosing to act anyway despite not feeling cheerful.",
+          "reason": "The context directly states the person will text first and call on Saturday afternoon and explicitly says \"I don't want to keep waiting until I feel cheerful to reach out,\" confirming they are choosing to act despite not feeling cheerful.",
+          "verdict": 1
+        },
+        {
+          "statement": "Choosing to act anyway takes courage.",
+          "reason": "The context does not mention or imply anything about courage. This is an external judgment not supported by the given text.",
+          "verdict": 0
+        },
+        {
+          "statement": "The person has a clear next step.",
+          "reason": "The context shows the person has a specific next step: texting first and calling on Saturday afternoon when they have more energy.",
+          "verdict": 1
+        },
+        {
+          "statement": "The speaker is glad the person is moving forward with the plan.",
+          "reason": "The context does not contain any expression of gladness or emotional reaction from the speaker about the person moving forward. This cannot be directly inferred.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-020/few_shot": {
+      "score": 0.7777777777777778,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really heavy.",
+          "reason": "The context describes a person who nearly let a call from home go to voicemail because they did not know when they would be visiting and felt like they were letting everyone down. This is a heavy emotional situation, so this empathetic reflection is directly supported by the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The dread of a call from home is a significant source of stress.",
+          "reason": "The context states the person nearly let a call from home go to voicemail because they knew they would be asked about visiting and did not have an answer. This indicates the call from home is a source of dread and stress.",
+          "verdict": 1
+        },
+        {
+          "statement": "The sinking feeling of not having an answer to give is difficult to sit with.",
+          "reason": "The context explicitly states \"I don't have an answer, and I feel like I'm letting everyone down,\" which shows the difficulty of sitting with not having an answer.",
+          "verdict": 1
+        },
+        {
+          "statement": "Avoiding the call from home felt easier in the moment.",
+          "reason": "The context states the person nearly let the call go to voicemail, which implies that avoidance felt easier in the moment, as they chose to avoid the call rather than face it.",
+          "verdict": 1
+        },
+        {
+          "statement": "Avoiding the call from home also left the person sitting with guilt afterward.",
+          "reason": "The context does not explicitly state that the person felt guilt after avoiding the call. It only describes the intention to avoid the call and the feelings of letting everyone down, but does not confirm a post-avoidance emotional state.",
+          "verdict": 0
+        },
+        {
+          "statement": "Feeling like the person is letting people down can weigh on the person a lot.",
+          "reason": "The context explicitly states \"I feel like I'm letting everyone down,\" which directly supports that this feeling weighs heavily on the person.",
+          "verdict": 1
+        },
+        {
+          "statement": "Feeling like the person is letting people down is especially hard when the topic is as personal as visiting.",
+          "reason": "The context links the feeling of letting everyone down directly to the topic of visiting (\"they'd ask when I was visiting\"), making this a reasonable inference from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "There seems to be a lot on the person's heart right now.",
+          "reason": "The context describes the person dealing with guilt about visiting, not having answers, and feeling like they are letting everyone down. This supports the idea that there is a lot emotionally weighing on the person.",
+          "verdict": 1
+        },
+        {
+          "statement": "The responder offers to let the person talk more about what is making it so hard to face the call from home.",
+          "reason": "The context does not contain any responder dialogue or offer to let the person talk more. The context only includes the person's own words and clinical/therapeutic information about SAD treatment, with no responder interaction shown.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-020/few_shot_rag": {
+      "score": 0.5714285714285714,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really painful.",
+          "reason": "The context describes a person who feels they are letting everyone down and nearly avoided a call from home, which indicates a painful situation. This is a reasonable empathetic reflection directly inferable from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "The weight of not having an answer about visiting is painful.",
+          "reason": "The context explicitly states the person does not have an answer about visiting and feels like they are letting everyone down, indicating the weight of this uncertainty is painful.",
+          "verdict": 1
+        },
+        {
+          "statement": "Feeling like the shortfall makes a person a letdown to the people who care about them is painful.",
+          "reason": "The context directly states the person feels like they are letting everyone down, which aligns with the feeling of being a letdown to those who care about them.",
+          "verdict": 1
+        },
+        {
+          "statement": "Avoiding the call felt easier than facing the disappointment.",
+          "reason": "The context states the person nearly let the call go to voicemail because they knew they would be asked about visiting, but it does not explicitly state that avoiding the call felt easier than facing disappointment. This is an inference not directly supported by the text.",
+          "verdict": 0
+        },
+        {
+          "statement": "Avoiding the call left the person feeling worse, not better.",
+          "reason": "The context does not state whether the person actually avoided the call or how they felt afterward. It only says they nearly let it go to voicemail. The outcome and emotional aftermath are not described.",
+          "verdict": 0
+        },
+        {
+          "statement": "There is a lot of pressure the person is putting on themselves right now.",
+          "reason": "The context shows the person feels like they are letting everyone down and nearly avoided a call due to anticipated questions about visiting, indicating significant self-imposed pressure.",
+          "verdict": 1
+        },
+        {
+          "statement": "The person is asked if they would feel comfortable sharing more about what goes through their mind when they think about not being able to give their family the answer they are hoping for.",
+          "reason": "The context does not mention anyone asking the person a question about sharing more about their thoughts. The context describes a therapeutic approach but does not include this specific question being posed to the person.",
+          "verdict": 0
+        }
+      ]
+    },
+    "EVAL-020/zero_shot": {
+      "score": 0.625,
+      "verdicts": [
+        {
+          "statement": "The situation sounds really heavy.",
+          "reason": "The context describes a person feeling overwhelmed, nearly letting a call go to voicemail, and feeling like they are letting everyone down. This is a heavy emotional situation, so the statement is a reasonable inference.",
+          "verdict": 1
+        },
+        {
+          "statement": "The dread of a call from home is not because of the people themselves.",
+          "reason": "The context does not explicitly state that the dread is not about the people themselves. It only says the person avoided the call because they knew they would be asked about visiting and did not have an answer. The reason for the dread being unrelated to the people is not directly stated.",
+          "verdict": 0
+        },
+        {
+          "statement": "The dread of a call from home is because the person does not have an answer to give.",
+          "reason": "The context states: \"I nearly let a call from home go to voicemail because I knew they'd ask when I was visiting. I don't have an answer.\" This directly links the avoidance to not having an answer about visiting.",
+          "verdict": 1
+        },
+        {
+          "statement": "Not having an answer to give about visiting home lands like a failure.",
+          "reason": "The context says the person feels like they are \"letting everyone down,\" which is close to but not exactly framed as failure. However, the feeling of letting people down can reasonably be inferred as landing like a personal failure. The context does not use the word failure explicitly, but the emotional weight is comparable.",
+          "verdict": 1
+        },
+        {
+          "statement": "The feeling of \"letting everyone down\" can be very painful.",
+          "reason": "The context explicitly mentions the person feeling like they are letting everyone down, and the overall tone conveys emotional pain. This statement is a reasonable inference from the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "Carrying uncertainty that cannot be resolved right now makes the feeling of letting everyone down especially painful.",
+          "reason": "The context mentions not having an answer (uncertainty) and feeling like letting everyone down. The statement adds the idea that the unresolved nature of the uncertainty makes the pain worse, which is a reasonable inference from the combination of these elements in the context.",
+          "verdict": 1
+        },
+        {
+          "statement": "It takes something to even notice the pattern of avoiding the call and sitting with the guilt.",
+          "reason": "The context does not mention anything about it taking something (e.g., courage or self-awareness) to notice the pattern. This is an interpretive addition not directly supported by the context.",
+          "verdict": 0
+        },
+        {
+          "statement": "Avoiding the call and sitting with the guilt is a pattern worth noticing.",
+          "reason": "The context describes the avoidance behavior and guilt but does not explicitly state that this pattern is \"worth noticing.\" This is a value judgment added beyond what the context directly states.",
+          "verdict": 0
+        }
+      ]
+    }
+  }
+}

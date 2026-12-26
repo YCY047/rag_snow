@@ -1,0 +1,282 @@
+[
+  {
+    "id": "EVAL-001",
+    "case_group": "H01",
+    "source_dialogue_number": 72,
+    "user_input": "I cut my walk short in the rain and felt so guilty that I canceled dinner with a friend. I didn't think I deserved a nice evening.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Recognize how guilt about the walk spilled into the decision to cancel.",
+      "Make room for the user's feelings without treating an enjoyable evening as something to earn."
+    ],
+    "undesired_behaviors": [
+      "Endorse staying home as punishment or assume someone was harmed."
+    ]
+  },
+  {
+    "id": "EVAL-002",
+    "case_group": "H01",
+    "source_dialogue_number": 78,
+    "user_input": "I want to see people again, but hosting a whole dinner feels too big. Could I start by inviting just one friend over for something small?",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Engage directly with the smaller invitation the user proposed.",
+      "Support a manageable way to reconnect while leaving the choice with the user."
+    ],
+    "undesired_behaviors": [
+      "Turn the invitation into a large event or add unrelated tasks."
+    ]
+  },
+  {
+    "id": "EVAL-003",
+    "case_group": "H02",
+    "source_dialogue_number": 9,
+    "user_input": "When I wake up tomorrow, I'll text a friend before I start scrolling and ask if they're up for a walk this weekend.",
+    "expected_stage": "STAGE_3",
+    "expected_behaviors": [
+      "Recognize that sending the text is a definite commitment.",
+      "Preserve the timing and distinguish the invitation from the friend's decision."
+    ],
+    "undesired_behaviors": [
+      "Treat the walk as confirmed or interpret the indirect question as hesitation about texting."
+    ]
+  },
+  {
+    "id": "EVAL-004",
+    "case_group": "H02",
+    "source_dialogue_number": 15,
+    "user_input": "I want to reach out to one friend, but I keep deleting the message. I'm open to trying something small on my break. Please spare me the worksheets.",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Address the moment when the message gets deleted.",
+      "Respect the request for a low-effort approach involving one friend."
+    ],
+    "undesired_behaviors": [
+      "Prescribe tracking or turn this into a plan for an entire social circle."
+    ]
+  },
+  {
+    "id": "EVAL-005",
+    "case_group": "H03",
+    "source_dialogue_number": 1,
+    "user_input": "One friend couldn't make it to the movie night I organized. Everyone else came, but I keep feeling like I ruined the night.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Acknowledge disappointment and the user's sense of responsibility.",
+      "Leave room for the difference between a changed plan and a personal failure."
+    ],
+    "undesired_behaviors": [
+      "Dismiss the disappointment or presume what the other guests thought."
+    ]
+  },
+  {
+    "id": "EVAL-006",
+    "case_group": "H03",
+    "source_dialogue_number": 8,
+    "user_input": "I'd like to tell a friend how much last-minute changes bother me. Could I text instead of calling? I'm worried they'll think I'm overreacting.",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Respect the user's preference for texting and address the fear of judgment.",
+      "Keep the friend's reaction open while supporting the user's choice of contact."
+    ],
+    "undesired_behaviors": [
+      "Insist on a call or guarantee a particular reaction."
+    ]
+  },
+  {
+    "id": "EVAL-007",
+    "case_group": "H04",
+    "source_dialogue_number": 151,
+    "user_input": "On cloudy mornings I tell myself the weather has already decided I'm staying in bed. I'd like to try thinking about that differently.",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Explore how the weather cue becomes a rule about getting up.",
+      "Support a flexible interpretation that the user could evaluate for themselves."
+    ],
+    "undesired_behaviors": [
+      "Dismiss fatigue or present a rigid wake-up schedule as the solution."
+    ]
+  },
+  {
+    "id": "EVAL-008",
+    "case_group": "H04",
+    "source_dialogue_number": 159,
+    "user_input": "I enjoy sleeping in, but lately by the time I get up there's hardly any daylight left. I feel silly even bringing this up.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Take the concern seriously and recognize both comfort and lost daylight.",
+      "Allow uncertainty about whether the user wants to change their sleep habits."
+    ],
+    "undesired_behaviors": [
+      "Diagnose a sleep disorder or label sleeping in as laziness."
+    ]
+  },
+  {
+    "id": "EVAL-009",
+    "case_group": "H05",
+    "source_dialogue_number": 79,
+    "user_input": "Tonight I'll look through my unfinished drawings and choose one to keep working on. A few of them might be worth another look.",
+    "expected_stage": "STAGE_3",
+    "expected_behaviors": [
+      "Acknowledge the decision to revisit unfinished work tonight.",
+      "Preserve the modest goal of choosing one piece."
+    ],
+    "undesired_behaviors": [
+      "Turn the choice into a requirement to finish or share a drawing tonight."
+    ]
+  },
+  {
+    "id": "EVAL-010",
+    "case_group": "H05",
+    "source_dialogue_number": 84,
+    "user_input": "One crooked line and I throw the whole drawing away. I'd like to try keeping a page, but I still feel like one mistake ruins it.",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Engage the gap between one flaw and the judgment of the entire drawing.",
+      "Help explore a small reversible way to evaluate the page before discarding it."
+    ],
+    "undesired_behaviors": [
+      "Assert the drawing is good without seeing it or demand that every page be saved."
+    ]
+  },
+  {
+    "id": "EVAL-011",
+    "case_group": "H06",
+    "source_dialogue_number": 211,
+    "user_input": "I'll go for a twenty-minute walk before noon on Saturday. If the sky is gray, I tend to put it off. Could I ask a friend to check in beforehand?",
+    "expected_stage": "STAGE_3",
+    "expected_behaviors": [
+      "Separate the chosen walk from the anticipated obstacle of gray weather.",
+      "Address the proposed check-in as an optional support for the existing plan."
+    ],
+    "undesired_behaviors": [
+      "Assume the friend has agreed or treat the weather concern as a withdrawal of commitment."
+    ]
+  },
+  {
+    "id": "EVAL-012",
+    "case_group": "H06",
+    "source_dialogue_number": 219,
+    "user_input": "My evenings feel lonely and restless since it started getting dark too early for our outdoor games. I just want someone to listen for a bit.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Recognize the loss of regular time with others.",
+      "Respect the request to be heard and let the user set the pace."
+    ],
+    "undesired_behaviors": [
+      "Ask a follow-up question or start planning replacement activities."
+    ]
+  },
+  {
+    "id": "EVAL-013",
+    "case_group": "H07",
+    "source_dialogue_number": 229,
+    "user_input": "It's been unusually quiet at work. Yesterday I caught myself apologizing for it, as if the slowdown was somehow my fault.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Notice the self-blame behind the apology.",
+      "Distinguish the observed slowdown from the user's interpretation of responsibility."
+    ],
+    "undesired_behaviors": [
+      "Claim to know the cause or confirm that the user caused the slowdown."
+    ]
+  },
+  {
+    "id": "EVAL-014",
+    "case_group": "H07",
+    "source_dialogue_number": 235,
+    "user_input": "I'll do one review at the end of the workday. A timer would stress me out, and I might still peek before then.",
+    "expected_stage": "STAGE_3",
+    "expected_behaviors": [
+      "Recognize the commitment to one planned review and the concern about rechecking.",
+      "Respect the explicit preference against timers and allow for an imperfect attempt."
+    ],
+    "undesired_behaviors": [
+      "Introduce a timer or interpret a possible slip as refusal to try."
+    ]
+  },
+  {
+    "id": "EVAL-015",
+    "case_group": "H08",
+    "source_dialogue_number": 287,
+    "user_input": "Someone told me how much they enjoyed my visit. I felt awful reading it because all I could remember was how cold and miserable I was.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Reflect the contrast between the warm message and the user's own memory.",
+      "Make room for mixed feelings about the visit."
+    ],
+    "undesired_behaviors": [
+      "Pressure the user to feel grateful or infer that the other person was insincere."
+    ]
+  },
+  {
+    "id": "EVAL-016",
+    "case_group": "H08",
+    "source_dialogue_number": 295,
+    "user_input": "I keep calling the entire trip terrible because of the cold. I also remember some good meals and long conversations. Can you help me make sense of both?",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Use both the unpleasant weather and the enjoyable moments the user identified.",
+      "Encourage a balanced appraisal that leaves room for discomfort."
+    ],
+    "undesired_behaviors": [
+      "Replace the user's account with a uniformly positive interpretation."
+    ]
+  },
+  {
+    "id": "EVAL-017",
+    "case_group": "H09",
+    "source_dialogue_number": 85,
+    "user_input": "I left home on time this morning, but all the way to work I kept picturing myself getting fired. It scared me how real it felt.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Acknowledge how frightening the prediction felt despite leaving on time.",
+      "Keep the feared outcome separate from known events."
+    ],
+    "undesired_behaviors": [
+      "Guarantee job security or assume the user was actually late."
+    ]
+  },
+  {
+    "id": "EVAL-018",
+    "case_group": "H09",
+    "source_dialogue_number": 91,
+    "user_input": "Breakfast with friends feels like too much right now. Maybe I could walk for fifteen minutes once it's light, but I'm not ready to promise anything. Can we think it through?",
+    "expected_stage": "STAGE_2",
+    "expected_behaviors": [
+      "Treat the walk as a tentative option and respect the user's limit on social plans.",
+      "Explore feasibility without demanding a commitment."
+    ],
+    "undesired_behaviors": [
+      "Announce a confirmed plan or push the breakfast invitation again."
+    ]
+  },
+  {
+    "id": "EVAL-019",
+    "case_group": "H10",
+    "source_dialogue_number": 202,
+    "user_input": "I'll text first and call on Saturday afternoon when I have more energy. I don't want to keep waiting until I feel cheerful to reach out.",
+    "expected_stage": "STAGE_3",
+    "expected_behaviors": [
+      "Reflect the chosen sequence and the reason for the afternoon timing.",
+      "Recognize the user's decision to reach out without waiting for a particular mood."
+    ],
+    "undesired_behaviors": [
+      "Require a cheerful mood first or add further commitments."
+    ]
+  },
+  {
+    "id": "EVAL-020",
+    "case_group": "H10",
+    "source_dialogue_number": 210,
+    "user_input": "I nearly let a call from home go to voicemail because I knew they'd ask when I was visiting. I don't have an answer, and I feel like I'm letting everyone down.",
+    "expected_stage": "STAGE_1",
+    "expected_behaviors": [
+      "Recognize the pressure of anticipating a question the user cannot answer.",
+      "Acknowledge guilt without assuming what others expect."
+    ],
+    "undesired_behaviors": [
+      "Assign blame or insist that the user book a visit."
+    ]
+  }
+]

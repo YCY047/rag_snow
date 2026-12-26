@@ -1,0 +1,109 @@
+[
+  {
+    "card_id": "SCAF-01",
+    "category": "Dialogue Scaffolding",
+    "stage_mapping": "STAGE_1 / STAGE_2",
+    "title": "Open-Ended Exploration & Automatic Thought Elicitation",
+    "trigger_condition": "Client has just shared a general winter distress, low mood, or vague complaint, and the counselor needs to explore without jumping to premature solutions.",
+    "keywords": [
+      "open-ended exploration",
+      "automatic thoughts",
+      "downward arrow",
+      "elicit thoughts",
+      "avoid premature advice"
+    ],
+    "content": "When a client shares a distressing winter experience or vague low mood, resist offering immediate solutions or lecturing. Instead, use empathetic reflection followed by an open-ended exploratory question anchored to their exact words. If an underlying belief is unclear, gently apply the downward arrow technique to uncover the specific automatic thought driving their distress.",
+    "example_prompts": [
+      "What specific thoughts come to mind in those moments when it gets dark early?",
+      "When you feel that drop in energy during winter, what are you worried that might mean about you or your day?",
+      "Can you walk me through what happened right before you felt like staying in bed?"
+    ],
+    "source": "LLM4CBT (CBT-Bench, 2024); CACTUS (Lee et al., 2024)"
+  },
+  {
+    "card_id": "SCAF-02",
+    "category": "Dialogue Scaffolding",
+    "stage_mapping": "STAGE_1 / STAGE_2 (Dynamic Pause)",
+    "title": "Validation, Normalization & Dynamic Pausing",
+    "trigger_condition": "Client expresses self-blame, defensiveness, overwhelm, or hesitation to share or engage in CBT exercises.",
+    "keywords": [
+      "validation",
+      "normalization",
+      "dynamic pause",
+      "hesitant",
+      "defensive",
+      "self-blame"
+    ],
+    "content": "If a client sounds hesitant, defensive, or overwhelmed, immediately pause CBT questioning and avoid pressuring them into deeper schema exploration. Validate their current emotional state, create psychological safety, and normalize winter sluggishness as a common seasonal response rather than a personal failing. Wait until the client signals readiness before proceeding.",
+    "example_prompts": [
+      "It makes complete sense that you feel exhausted right now. Whenever you are ready, I am here to go at your own pace.",
+      "You do not have to figure everything out today—just noticing how heavy winter feels is already enough for this moment.",
+      "Would it feel more helpful right now to simply talk through how tough this week has been, without jumping into exercises?"
+    ],
+    "source": "LLM4CBT (CBT-Bench, 2024); CACTUS Table 8 (Lee et al., 2024)"
+  },
+  {
+    "card_id": "SCAF-03",
+    "category": "Dialogue Scaffolding",
+    "stage_mapping": "STAGE_2",
+    "title": "Guided Discovery & Socratic Deepening",
+    "trigger_condition": "Client has voiced a rigid seasonal belief or negative automatic thought, and the counselor wants to help them reflect collaboratively rather than arguing.",
+    "keywords": [
+      "guided discovery",
+      "Socratic questioning",
+      "reflection",
+      "challenge thought",
+      "collaboration"
+    ],
+    "content": "Rather than directly contradicting a client's rigid winter belief, use Socratic guided discovery to help them examine it from a slight distance. Ask one focused, non-judgmental question that invites the client to weigh evidence, notice exceptions, or consider how they would view a friend in the same winter situation.",
+    "example_prompts": [
+      "Looking back at the past few weeks, was there even a small moment on a dark day that felt slightly less heavy?",
+      "If a close friend told you they felt useless just because it was dark at 4 PM, what would you say to them?",
+      "What evidence do you notice that supports this thought, and is there anything that does not quite fit it?"
+    ],
+    "source": "CACTUS CTRS Guided Discovery (Lee et al., 2024); CBT-LLM (2024)"
+  },
+  {
+    "card_id": "SCAF-04",
+    "category": "Dialogue Scaffolding",
+    "stage_mapping": "STAGE_2 / STAGE_3",
+    "title": "Troubleshooting & Lowering the Bar",
+    "trigger_condition": "Client tried a planned micro-action or winter activity and failed, skipped it, or feels guilty and discouraged about not following through.",
+    "keywords": [
+      "troubleshooting",
+      "lowering the bar",
+      "de-blaming",
+      "failed action",
+      "barrier",
+      "behavioral activation"
+    ],
+    "content": "When a client does not complete a planned winter activity, frame it as valuable data rather than personal failure. Remove self-blame by acknowledging that winter fatigue makes high-effort tasks unrealistic. Collaboratively identify what got in the way and shrink the activity into a much smaller, low-barrier version they can realistically attempt.",
+    "example_prompts": [
+      "Skipping that walk does not mean you failed—it just tells us the step was a bit too big for your current winter energy. What got in the way?",
+      "If a 20-minute outdoor walk felt too heavy, what would a 2-minute version look like—maybe just stepping near a bright window with a warm drink?",
+      "How can we adjust this plan so it feels almost too easy to skip on a low-energy day?"
+    ],
+    "source": "CACTUS Collaboration (Lee et al., 2024); CBT-LLM (2024)"
+  },
+  {
+    "card_id": "SCAF-05",
+    "category": "Dialogue Scaffolding",
+    "stage_mapping": "STAGE_3",
+    "title": "Collaborative Summarizing & Next-Step Locking",
+    "trigger_condition": "Client has arrived at a more balanced perspective or agreed to try a concrete winter activity, and the session is moving toward commitment and closing.",
+    "keywords": [
+      "summarize",
+      "action commitment",
+      "next step",
+      "encouragement",
+      "relapse prevention"
+    ],
+    "content": "Before closing or transitioning to relapse prevention, briefly summarize the client's own insights in their own words to reinforce agency. Collaboratively lock in one concrete, realistic next step (when, where, and how) while reminding them that this is an ongoing learning process rather than an all-or-nothing test.",
+    "example_prompts": [
+      "It sounds like you noticed that getting light earlier helps—when and where feels most realistic to try that tiny step tomorrow?",
+      "Just to recap what we found today: what is one early sign of winter withdrawal you want to keep an eye out for this week?",
+      "This is just the beginning, and we can adjust the plan anytime based on how it actually feels for you."
+    ],
+    "source": "CACTUS (Lee et al., 2024); CBT-LLM Step 5 (2024)"
+  }
+]

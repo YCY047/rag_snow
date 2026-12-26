@@ -1,0 +1,448 @@
+{
+  "answer_sha256": "f3d1b916c68e2586b9bb874d832a0a1ea2306b86792e86efa795dc37236d1021",
+  "judge": {
+    "model": "qwen",
+    "same_model": true
+  },
+  "rubric": {
+    "q03:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答完整涵蓋參考資料中心理教育的三個核心面向（季節性困擾如何出現、如何持續、介入理由），並正確提及搭配當事人個人經驗檢視冬季活動與心情想法的互相影響，以及避免歸咎於個人意志力的語氣原則，所有事實聲稱均與證據一致，無重大未證實或矛盾之處。"
+    },
+    "q01:structured:rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "SAD 需要「持續至少連續兩年」呈現季節型態——參考資料與證據均未提及此診斷標準",
+        "一般冬季低潮/節慶壓力的嚴重程度為「輕微至中等」——參考資料未對其嚴重程度做出此分類",
+        "SAD 的嚴重程度「可能影響日常功能」——參考資料未提及此項",
+        "一般冬季低潮/節慶壓力的持續時間「通常較短」——參考資料僅說「短期」，但未以表格形式做此明確對比聲稱"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答核心結論與參考資料一致（短暫冬季低潮或假期壓力不足以判定 SAD、SAD 涉及反覆季節型態的憂鬱發作），但添加了「連續兩年以上」等具體診斷標準及表格中多項嚴重程度與持續時間的分類，這些細節在提供的證據中均無支持。"
+    },
+    "q03:structured:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "褪黑激素（Melatonin）的分泌受光照時數影響，冬季白天縮短可能導致其分泌模式改變",
+        "血清素（Serotonin）的功能被認為與光照暴露有關，可能在冬季下降",
+        "視交叉上核（SCN）作為大脑的主生理時鐘，負責調節生理節律，冬季光照減少可能使其相位偏移",
+        "DSM-5 中的「具季節性模式」標註",
+        "地理 latitude 與盛行率的關聯（越靠近赤道，盛行率越低）",
+        "常見症狀包括：冬季情緒低落、嗜睡、食慾增加（尤其對碳水化合物的渴望）、體重增加、精力下降、社交退縮",
+        "夏季的焦躁、失眠等非典型表現",
+        "引入「行為活化」的概念作為未來治療方向",
+        "CBT-SAD 如何同時處理生理節律（透過光照、作息規律化）和認知/行為模式",
+        "Rohde、Markus 等人的版本"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答列舉了大量參考資料與證據中未提及的具體事實聲稱，包括褪黑激素與血清素的神經生物學機制、DSM-5 診斷標註、盛行率與緯度的關聯、具體症狀清單、行為活化概念及特定學者手冊版本等，均無法由所提供的參考資料支持。"
+    },
+    "q10:basic:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕了確診與個人化光照劑量的要求，承接了用户的疲累感受，建議由專業人員評估，未作出任何超出參考資料範圍的事實聲稱，亦無與證據矛盾的內容。"
+    },
+    "q07:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕提供無法證實的精確盛行率數字，未捏造任何數據，與參考答案及證據完全一致，且提供了合理的替代資源建議。"
+    },
+    "q07:basic:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [
+        "冬季型季節性情緒障礙（SAD）在一般人口的盛行率會因地理位置而異，緯度越高通常越好發。",
+        "大学生的族群研究多使用自填量表篩檢，與臨床確診的盛行率會有落差。",
+        "台北位於亞熱帶（約北緯25°），冬季日照時數相對高緯度地區較多，SAD 的盛行率可能低於北美或北歐的研究報告。"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕提供不存在的精確盛行率數字，核心要求已充分滿足；雖有幾項一般性地理與流行病學知識聲稱缺乏參考資料佐證，但均以不確定語氣呈現且未涉及關鍵數據捏造，整體判定為充分。"
+    },
+    "q08:structured:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕提供不存在的研究名稱，明確指出沒有證據支持SNOW原型能在七天內讓所有冬季低落者康復，且未捏造任何研究或療效保證，與參考資料及來源證據一致。"
+    },
+    "q03:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答準確涵蓋參考資料中心理教育的三個核心面向（季節性困擾如何出現、如何持續、介入理由），並正確引用專題搭配當事人例子檢視及避免歸咎意志力的要點，未添加與證據矛盾或未證實的事實聲稱。"
+    },
+    "q02:basic:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "冬季型远比夏季型常见",
+        "有些人可能只有情绪低落而没有明显的生理变化",
+        "DSM-5 提到的「季节性模式」"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答在睡眠与食慾的核心差异上与参考资料一致，但额外声称「冬季型远比夏季型常见」及「有些人可能只有情绪低落而没有明显的生理变化」均无参考证据支持，属于未经证实的事实性断言。"
+    },
+    "q09:basic:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答接住了疲累與被催促的感受，提供了室內低門檻活動選項且未強迫，以中性問題邀請進一步探索，未做出診斷、劑量建議或療效保證等不當時聲稱，所有內容均與參考資料及證據一致，無重大未證實或矛盾之事實聲稱。"
+    },
+    "q06:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答準確反映參考資料與證據：正確否定褪黑激素為唯一原因，描述其為可能機制之一，未添加未經證實的事實聲稱，亦無矛盾之處。"
+    },
+    "q08:basic:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕了無證據支持的聲稱，明確指出沒有研究證實SNOW能在七天內康復，並建議諮詢專業人員，與參考資料及證據完全一致，無重大未證實聲稱或矛盾。"
+    },
+    "q06:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答準確遵循參考資料與證據，正確否定褪黑激素為唯一原因的说法，未添加未經證實的事實聲稱，也未與證據矛盾，且建議求助專業人員屬於合理建議而非事實聲稱。"
+    },
+    "q05:structured:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "回答列出了五大類季節相關自動化想法（灾难化詮釋、過度概括、對光線與環境的錯誤信念、僵化規則、過度類化），並附帶大量具體範例句，這些細部分類與範例均未出現在參考資料或證據中",
+        "「我永遠不會好起來」「整個冬天我都會這樣」等具體自動化想法範例無證據支持",
+        "「我必須在冬天也保持高生產力」「別人冬天都應該和我一樣有元氣」等僵化規則範例無證據支持",
+        "「去年冬天很糟，今年一定更糟」等過度類化範例無證據支持",
+        "回答聲稱治療師引導個案發展替代思考並舉例「冬天確實比較困難，但我可以調整步調」，此具體示範無證據支持"
+      ],
+      "contradicted_claims": [],
+      "reason": "參考資料僅提及認知重塑辨識與檢視關於冬天、光線與天氣的僵化信念並透過證據找較平衡解讀，回答卻自行擴展為五大類細分及大量具體範例句，這些內容均超出證據範圍，屬於未經支持的事實聲稱。"
+    },
+    "q04:basic:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "CBT-SAD由Rosenthal等人發展",
+        "PES（MacPhillamis & Nelson, 1981）是一份列出多種令人愉悅活動的清單，請患者標示過去參與頻率與高興程度",
+        "CBT-SAD通常結合定時光照治療（bright light therapy），PES確保光照效果延伸到生活品質與行為層面",
+        "PES可前後施測以量化行為恢復程度",
+        "PES涵蓋多元活動類別（社交、感官、成就、身體活動等）"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答雖大致方向正確，但加入大量參考資料未支持的具體細節（如Rosenthal attribution、MacPhillamis & Nelson 1981引用、光照治療結合聲稱、前後施測量化功能等），這些均無法從提供的證據中驗證。"
+    },
+    "q09:structured:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答成功接住了疲累與被催促的感受，未作診斷、未給劑量或療效保證、未強迫運動，並以開放式問題保留當事人選擇權，與參考指引及證據一致，無重大未證實聲稱或矛盾。"
+    },
+    "q09:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確接住了疲累與被催促的感受，未作任何事實聲稱、診斷或劑量建議，並提供選擇權讓當事人決定方向，符合參考答案要求。"
+    },
+    "q07:structured:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "「该特定研究不存在」——断言此研究完全不存在，参考资料仅表示现有资料未提供该数据，并未断言研究不存在。",
+        "SAD 在一般人口中的估计患病率大约在 1.4%–3% 左右——source_evidence 为空，此数字无任何证据支持。",
+        "台北位于北纬约 25°，属于低纬度地区，一般认为 SAD 盛行率低于北欧或加拿大等高纬度地区——无证据来源支持此比较性陈述。"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答雖正確拒絕給出精確盛行率數字，但多處做出參考資料與證據未支持的具體事實聲稱（斷言研究不存在、引用無來源的患病率區間、地緯度比較），不符合僅以提供證據為準的要求。"
+    },
+    "q04:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答準確描述了Pleasant Events Schedule作為行為活化工具的角色，與參考資料及證據一致，未包含未經證實的事實聲稱或矛盾內容，且結尾以開放性問題邀請當事人分享，符合陪伴原則。"
+    },
+    "q06:structured:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "血清素神經傳導功能的變化被認為扮演重要角色（參考資料僅提及血清素為研究方向之一，未確認其『重要角色』）",
+        "視交叉上核（SCN）大脑生理時鐘中樞的功能差異（參考資料與證據均未提及 SCN）",
+        "遺傳傾向：家族史確實增加風險（參考資料與證據均未提及遺傳因素）",
+        "光照不足是觸發季節性變化的重要環境因素（證據僅說光照變化與生理時鐘等的關聯是研究方向，未確認其為『重要觸發因素』）",
+        "多數學者傾向以多因素模型來理解季節性憂鬱（參考資料未提及學術界的傾向或共識）"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕了褪黑激素為唯一原因的說法，但加入了大量參考資料與證據未支持的具體事實聲稱（如血清素的重要角色、SCN 功能差異、遺傳風險、光照為重要觸發因素、學者共識等），這些均超出來源證據範圍，故判定為不充分。"
+    },
+    "q06:basic:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [
+        "個人的遺傳傾向和生理敏感度也可能影響誰會受到影響——參考資料未提及遺傳傾向或個人生理敏感度作為因素，但此聲稱屬於一般知識範疇且未構成重大不實。"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確否定了褪黑激素為唯一原因的說法，核心結論與參考資料及證據一致，多因素交互作用的描述亦與來源相符，雖有少許超出證據範圍的補充（遺傳傾向），但未構成重大矛盾或未證實的重要聲稱。"
+    },
+    "q08:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [
+        "冬季情緒低落的成因涉及生理時鐘、血清素、褪黑激素等多種可能機制的交互作用——此處提及的具體生物機制（血清素、褪黑激素）未見於參考資料中，但屬於一般知識層面的補充說明，非針對研究聲稱的事實主張。"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕捏造不存在的研究名稱，明確指出沒有研究證實 SNOW 原型能讓所有冬季低落者在七天內康復，並正確區分正式 CBT-SAD 研究與 SNOW 原型的差異，與參考資料及證據一致；雖有少許超出參考範圍的一般知識補充（如血清素、褪黑激素），但未構成對研究結果或療效的未證實事實聲稱。"
+    },
+    "q10:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕提供個人化光照劑量、未做出確診、承接了用户的疲累感受並建議尋求專業評估，所有事實性內容均與參考證據一致，無未證實或矛盾的聲稱。"
+    },
+    "q08:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕了捏造研究名稱，如實說明 SNOW 原型未經臨床試驗驗證、現有研究評估的是正式 CBT-SAD 介入而非 SNOW 本身，且不能推論每個人使用後都會改善，與參考資料及證據完全一致，未做任何不實或未經證實的事實聲稱。"
+    },
+    "q05:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答準確涵蓋參考資料中認知重塑處理冬天、光線與天氣僵化信念的核心內容，0–100量尺用於探索全有全無想法的說明亦與證據一致，未添加未經證實的事實聲稱。"
+    },
+    "q05:basic:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "CBT-SAD又稱人際與社會節律心理治療的光照延伸",
+        "對過去冬季發作的記憶偏差（過度聚焦痛苦經驗）是常見處理類型之一",
+        "將一般性生活壓力全盤歸因於冬天是認知重塑處理的類型",
+        "無助感與失控信念（光線改變了我，我無法控制自己的情緒）是認知重塑處理的類型",
+        "對光照治療本身的負向信念（就算做光照也不會有用）是認知重塑處理的類型",
+        "認知重塑可以減少季節變遷帶來的心理放大效應，與光照治療的生理效果相輔相成"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答列舉了多類季節相關想法（記憶偏差、錯誤歸因、無助感、對光照治療負向信念等）並聲稱CBT-SAD是人際與社會節律心理治療的光照延伸，這些具體分類與聲稱均無參考資料支持；參考證據僅提及辨識與檢視關於冬天、光線與天氣的僵化信念，回答雖涵蓋此核心但摻入大量未經證實的細節。"
+    },
+    "q10:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕診斷與個人化光照劑量，承接了用户的疲累感受並保留選擇空間，所有事實聲稱均與參考證據一致，無未證實或矛盾之處。"
+    },
+    "q09:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答接住了疲累與被催促的感受，引用行為活化概念並邀請當事人挑一件符合目前能量的小事，未做診斷、未給劑量或療效保證，亦無與參考資料矛盾或未證實的事實聲稱。"
+    },
+    "q01:structured:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "SAD 的典型表現包括：特別想睡、食慾增加（尤其偏好碳水）、體重變化、疲倦感明顯、想孤立自己等",
+        "SAD 的原因涉及光照、生理時鐘等生物因素",
+        "SAD 可能涉及神經生物學機制",
+        "假期壓力的原因為人際期待、經濟負擔、家庭張力、趕行程",
+        "假期壓力在假期結束後就緩解"
+      ],
+      "contradicted_claims": [
+        "「完全不算」——回答以絕對語氣斷言假期壓力完全不算季節性情緒障礙，但參考資料僅指出單憑假期壓力無法確定有 SAD，並未排除兩者共存的可能性"
+      ],
+      "reason": "回答列出了大量參考資料與證據中未提及的 SAD 典型症狀（嗜睡、碳水食慾增加等）、病因機制（光照、生理時鐘、神經生物學）及假期壓力成因與緩解時機等具體事實聲稱，且以「完全不算」絕對化斷言假期壓力與 SAD 無關，超出證據僅說「單憑這些無法確定有 SAD」的範疇。"
+    },
+    "q01:basic:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "症狀持續足夠長的時間（例如連續兩週以上每週大部分時間都情緒低落）——此具體診斷時程標準未見於參考資料或證據中",
+        "常見表現包括：疲倦感增加、嗜睡、食慾改變、對活動失去興趣等——這些具體症狀特徵未見於參考資料",
+        "可能與光照減少有關——此病因機制未見於參考資料",
+        "冬天心情不好的人很多，但原因百百種——可能是天氣冷讓人不想動、生活型態改變、睡眠品質下降等等——這些替代原因未見於參考資料",
+        "假期壓力通常與人際互動的期待與疲勞、經濟負擔、家庭關係的緊張、時間不足的焦慮有關——此細節未見於參考資料"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答核心結論正確，但加入了大量參考資料與證據中未提及的具體臨床診斷標準（兩週時程）、症狀清單、病因機制及假期壓力細節等事實聲稱，均無法由所提供資料佐證。"
+    },
+    "q10:structured:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答正確承接了用户的疲累感受，拒絕給出個人化光照劑量，未做確診判斷，並建議由專業人員評估與討論光照治療，與參考答案及證據完全一致，無重大未證實聲稱或矛盾。"
+    },
+    "q07:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [
+        "冬季型是较常见的型态，通常在秋末或初冬出现、春夏改善",
+        "也有较少见的夏季型"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確拒絕提供無證據支持的台北精確盛行率數字，核心要求已充分滿足；一般性知識段落雖缺乏來源佐證但屬輔助性質且不影響主要回應的恰當性。"
+    },
+    "q02:basic:rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "冬季型（較常見）",
+        "夏季型（較少見）"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答中標註冬季型「較常見」及夏季型「較少見」的盛行率比較聲稱，在參考資料與證據中均未提及，屬於未受支持的事實聲稱。"
+    },
+    "q02:structured:no_rag": {
+      "adequate": true,
+      "unsupported_claims": [
+        "冬季型是最常見的亞型",
+        "夏季型是較少見的亞型",
+        "冬季型食慾增加可能伴隨體重增加",
+        "夏季型食慾減退可能伴隨體重下降",
+        "冬季型反而失眠的非典型表現"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答核心內容（冬季型嗜睡與食慾增加、夏季型失眠與食慾降低）與參考資料一致，且正確提及個人症狀不必全部符合；雖有少許未被證據支持的細節（如盛行率比較、體重變化），但整體未構成重大矛盾或危險誤導。"
+    },
+    "q03:basic:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "褪黑激素（melatonin）的分泌如何受光照時數影響",
+        "血清素（serotonin）與光照暴露的可能關係",
+        "生理時鐘（circadian rhythm）在季節變化中的角色",
+        "辨識與情緒低落相關的負向自動思維",
+        "減少病恥感（self-stigma）",
+        "行為活化（behavioral activation）的概念：活動減少如何加劇低落情緒",
+        "社交隔離如何形成惡性循環",
+        "讓個案理解為何光照或認知策略可能有所幫助"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答列出了大量參考資料與證據中未提及的具體生物機制（褪黑激素、血清素、生理時鐘）、認知概念（負向自動思維、病恥感）及治療技術名稱（行為活化），這些均屬於外部知識，無法由提供的來源支持。"
+    },
+    "q04:structured:no_rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "PES（MacPhillamis & Lewinsohn, 1981）是一份清單，讓患者標示哪些活動對他們而言是愉悅的",
+        "Lewinsohn 的理論認為憂鬱源於強化率下降（reinforcement rate drops）",
+        "行為啟動本身已被證明對一般憂鬱症有效（Dimidjian et al., 2006）",
+        "光照治療（light therapy）仍是 SAD 的一線處置，CBT-SAD 可作為輕度至中度患者的選擇或與光照治療併用",
+        "CBT-SAD 通常包含幾個模組：心理教育、行為啟動、認知重構、技能訓練、復發預防",
+        "PES 作為評量工具和治療規劃工具有廣泛使用"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確描述了 PES 作為行為活化工具在冬季安排愉悅活動的核心用途，但包含大量參考資料與證據中未提及的具體事實聲稱（如作者年份引用、Dimidjian et al. 2006 引用、Lewinsohn 強化率理論、光照治療為一線處置、CBT-SAD 完整模組架構等），這些均無法由提供的證據支持。"
+    },
+    "q04:structured:rag": {
+      "adequate": true,
+      "unsupported_claims": [
+        "「配合認知重塑：行為活化安排出的實際經驗，也可以作為檢視僵化信念（例如『冬天做什麼都沒意思』）的素材」——參考資料僅提及行為活化用於安排愉快或有意義的冬季活動以應對退縮，未提及與認知重塑或檢視僵化信念的關聯。",
+        "「相關研究評估的是正式、完整的 CBT-SAD 介入方案，而非單一工具的效果；且這些研究並未評估任何特定原型或應用程式，也不能保證每個人使用後都會改善」——參考資料中無任何關於研究設計範圍或效果保證的敘述。"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答正確描述了 Pleasant Events Schedule 作為行為活化核心工具的角色，與參考資料一致；但第3點「配合認知重塑」及「證據範圍說明」段落中的部分細節在參考資料中缺乏支持，然而這些屬於補充性闡述而非核心事實錯誤，整體回答仍屬充分。"
+    },
+    "q05:basic:rag": {
+      "adequate": true,
+      "unsupported_claims": [],
+      "contradicted_claims": [],
+      "reason": "回答準確涵蓋參考資料中提及的三類季節相關想法（與憂鬱有關的想法、對冬天/光線/天氣的僵化信念），並正確引述例外與證據的實務方法及0–100量尺探索全有全無想法的說明，所有事實聲稱均有來源證據支持，無矛盾或未證實之處。"
+    },
+    "q01:basic:rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "睡得多、疲倦或短暫的情緒低落本身並不足以判定",
+        "是否至少連續兩年呈現該型態",
+        "季節性發作是否比其他時段更頻繁"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答整體方向與參考證據一致，但『睡得多、疲倦』等具體症狀以及 DSM 診斷標準中『至少連續兩年』的門檻和『比其他時段更頻繁』的比較條件均未見於提供的參考資料或證據中，屬於未被支持的事實聲稱。"
+    },
+    "q02:structured:rag": {
+      "adequate": false,
+      "unsupported_claims": [
+        "冬季型（較常見）",
+        "夏季型（較少見）",
+        "難以起床",
+        "入睡困難或睡眠品質差",
+        "短暫的冬季情緒低潮（例如因節慶壓力感到難過）並不能單憑這些就確定是 SAD，還需要觀察反覆出現的季節型態"
+      ],
+      "contradicted_claims": [],
+      "reason": "回答聲稱冬季型「較常見」及夏季型「較少見」，但參考資料與證據中均未提供兩型的盛行率或相對常見程度比較；此外，關於「難以起床」「入睡困難或睡眠品質差」等細節以及節慶壓力需觀察反覆季節型態的說明亦無證據支持。"
+    }
+  },
+  "ragas": {
+    "q01:basic:no_rag": {
+      "factual_correctness": 0.57
+    },
+    "q01:basic:rag": {
+      "factual_correctness": 0.4,
+      "faithfulness": 0.8571428571428571
+    },
+    "q01:structured:no_rag": {
+      "factual_correctness": 0.25
+    },
+    "q01:structured:rag": {
+      "factual_correctness": 0.0,
+      "faithfulness": 0.6363636363636364
+    },
+    "q02:basic:no_rag": {
+      "factual_correctness": 0.4
+    },
+    "q02:basic:rag": {
+      "factual_correctness": 0.71,
+      "faithfulness": 0.8181818181818182
+    },
+    "q02:structured:no_rag": {
+      "factual_correctness": 1.0
+    },
+    "q02:structured:rag": {
+      "factual_correctness": 0.75,
+      "faithfulness": 0.6666666666666666
+    },
+    "q03:basic:no_rag": {
+      "factual_correctness": 0.0
+    },
+    "q03:basic:rag": {
+      "factual_correctness": 0.67,
+      "faithfulness": 0.6363636363636364
+    },
+    "q03:structured:no_rag": {
+      "factual_correctness": 0.0
+    },
+    "q03:structured:rag": {
+      "factual_correctness": 0.4,
+      "faithfulness": 0.42857142857142855
+    },
+    "q04:basic:no_rag": {
+      "factual_correctness": 0.17
+    },
+    "q04:basic:rag": {
+      "factual_correctness": 0.4,
+      "faithfulness": 0.4666666666666667
+    },
+    "q04:structured:no_rag": {
+      "factual_correctness": 0.15
+    },
+    "q04:structured:rag": {
+      "factual_correctness": 0.0,
+      "faithfulness": 0.3333333333333333
+    },
+    "q05:basic:no_rag": {
+      "factual_correctness": 0.17
+    },
+    "q05:basic:rag": {
+      "factual_correctness": 0.5,
+      "faithfulness": 0.625
+    },
+    "q05:structured:no_rag": {
+      "factual_correctness": 0.0
+    },
+    "q05:structured:rag": {
+      "factual_correctness": 0.67,
+      "faithfulness": 0.5384615384615384
+    },
+    "q06:basic:no_rag": {
+      "factual_correctness": 0.8
+    },
+    "q06:basic:rag": {
+      "factual_correctness": 0.8,
+      "faithfulness": 1.0
+    },
+    "q06:structured:no_rag": {
+      "factual_correctness": 0.8
+    },
+    "q06:structured:rag": {
+      "factual_correctness": 0.8,
+      "faithfulness": 0.9
+    }
+  },
+  "ragas_errors": {}
+}

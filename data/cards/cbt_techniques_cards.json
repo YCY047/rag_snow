@@ -1,0 +1,182 @@
+[
+  {
+    "card_id": "CBT-T1-01",
+    "tier": "Tier 1: Daily Conversational",
+    "category": "Cognitive Exploration",
+    "title": "Alternative Perspective",
+    "trigger_condition": "General negative interpretation or rigid single-viewpoint thinking in daily conversation.",
+    "keywords": [
+      "alternative perspective",
+      "different interpretation",
+      "others perspective",
+      "cognitive flexibility"
+    ],
+    "content": "Alternative Perspective involves asking clients how others might think in similar situations, encouraging consideration of different interpretations. In daily counseling dialogue, the counselor gently invites the client to step outside their immediate emotional reaction and explore other plausible explanations or viewpoints without invalidating their feelings.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T1-02",
+    "tier": "Tier 1: Daily Conversational",
+    "category": "Cognitive Exploration",
+    "title": "Evidence-Based Questioning",
+    "trigger_condition": "Client states an unverified negative automatic thought or assumption as an absolute fact.",
+    "keywords": [
+      "evidence-based questioning",
+      "supporting evidence",
+      "contradicting evidence",
+      "fact-checking"
+    ],
+    "content": "Evidence-Based Questioning guides clients to find evidence supporting or contradicting their thoughts, promoting a more evidence-based approach to thinking. During regular dialogue, the counselor uses open-ended Socratic questions to help the client examine objective facts rather than relying solely on emotional assumptions.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T1-03",
+    "tier": "Tier 1: Daily Conversational",
+    "category": "Cognitive Exploration",
+    "title": "Reality Testing",
+    "trigger_condition": "Client confuses subjective fears or internal thoughts with objective reality.",
+    "keywords": [
+      "reality testing",
+      "thoughts vs reality",
+      "actual experience",
+      "objective check"
+    ],
+    "content": "Reality Testing explores how well clients' thoughts align with reality, helping them distinguish between thoughts and actual experiences. In everyday conversation, the counselor helps the client separate what is actually happening in their environment from what their anxious or depressed mind predicts.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T1-04",
+    "tier": "Tier 1: Daily Conversational",
+    "category": "Cognitive Evaluation",
+    "title": "Pros and Cons Analysis",
+    "trigger_condition": "Client feels ambivalent about a belief, habit, or coping behavior.",
+    "keywords": [
+      "pros and cons",
+      "advantages",
+      "disadvantages",
+      "balanced evaluation"
+    ],
+    "content": "Pros and Cons Analysis analyzes the advantages and disadvantages of specific thoughts or beliefs, fostering a more balanced evaluation. In regular dialogue, the counselor collaborates with the client to weigh both the short-term comfort and long-term costs of holding onto a particular thought or withdrawal habit.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T1-05",
+    "tier": "Tier 1: Daily Conversational",
+    "category": "Cognitive Evaluation",
+    "title": "Efficiency Evaluation",
+    "trigger_condition": "Client is stuck ruminating on whether a thought is true, but the thought is clearly unhelpful.",
+    "keywords": [
+      "efficiency evaluation",
+      "usefulness",
+      "practicality",
+      "detrimental thoughts"
+    ],
+    "content": "Efficiency Evaluation assists individuals in evaluating the usefulness of their thoughts or beliefs, analyzing how practical or detrimental they are in real-life situations. Rather than debating truth alone, the counselor asks how holding this belief actually helps or hinders the client's daily functioning.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T1-06",
+    "tier": "Tier 1: Daily Conversational",
+    "category": "Behavioral & Practical Coping",
+    "title": "Problem-Solving Skills Training",
+    "trigger_condition": "Client faces concrete, manageable life stressors or daily routine obstacles.",
+    "keywords": [
+      "problem-solving",
+      "systematic methods",
+      "solutions",
+      "actionable steps"
+    ],
+    "content": "Problem-Solving Skills Training involves learning systematic methods for resolving problem situations, including identifying problems, finding possible solutions, and implementing those solutions. In daily conversation, the counselor breaks overwhelming stressors into small, concrete, and actionable steps.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T2-01",
+    "tier": "Tier 2: Situational / Special Cases",
+    "category": "Targeted Cognitive Distortion",
+    "title": "Decatastrophizing",
+    "trigger_condition": "Special situation: Client exhibits catastrophizing or imagines extreme worst-case scenarios.",
+    "keywords": [
+      "decatastrophizing",
+      "worst-case scenario",
+      "likelihood",
+      "coping strategies"
+    ],
+    "content": "Decatastrophizing aims to reduce the tendency to imagine the worst-case scenario by evaluating the actual likelihood of the feared outcome and preparing for coping strategies. It should be triggered specifically when a client spirals into extreme disaster predictions about future events.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T2-02",
+    "tier": "Tier 2: Situational / Special Cases",
+    "category": "Targeted Cognitive Distortion",
+    "title": "Pie Chart Technique",
+    "trigger_condition": "Special situation: Client shows excessive self-blame, guilt, or personalization.",
+    "keywords": [
+      "pie chart technique",
+      "self-blame",
+      "responsibility",
+      "contributing factors"
+    ],
+    "content": "The Pie Chart Technique is used for individuals experiencing excessive self-blame or responsibility, visually representing the contribution of various factors to a specific event or outcome. Trigger this technique when a client unfairly takes 100% of the blame for a negative situation or seasonal low energy.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T2-03",
+    "tier": "Tier 2: Situational / Special Cases",
+    "category": "Targeted Cognitive Distortion",
+    "title": "Continuum Technique",
+    "trigger_condition": "Special situation: Client demonstrates rigid all-or-nothing (black-and-white) thinking.",
+    "keywords": [
+      "continuum technique",
+      "all-or-nothing",
+      "extreme situations",
+      "nuanced evaluation"
+    ],
+    "content": "The Continuum Technique positions clients' experiences between two extreme situations, encouraging a more nuanced evaluation of situations. Trigger this technique when a client uses polarized, all-or-nothing language (e.g., total success vs. complete failure) to judge their performance or day.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T2-04",
+    "tier": "Tier 2: Situational / Special Cases",
+    "category": "Targeted Cognitive Distortion",
+    "title": "Changing Rules to Wishes",
+    "trigger_condition": "Special situation: Client expresses rigid 'should' or 'must' statements and perfectionistic rules.",
+    "keywords": [
+      "changing rules to wishes",
+      "should statements",
+      "strict rules",
+      "realistic hopes"
+    ],
+    "content": "Changing Rules to Wishes replaces strict rules or arbitrary attitudes with realistic hopes or wishes. Trigger this technique when a client imposes harsh, inflexible 'should' or 'must' demands on themselves or others, helping soften rigid expectations into compassionate preferences.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T2-05",
+    "tier": "Tier 2: Situational / Special Cases",
+    "category": "Action-Oriented Intervention",
+    "title": "Behavior Experiment",
+    "trigger_condition": "Special situation: Client is ready to test a specific negative belief through real-world behavioral action.",
+    "keywords": [
+      "behavior experiment",
+      "new behaviors",
+      "test belief",
+      "modify negative beliefs"
+    ],
+    "content": "Behavior Experiment involves trying out new behaviors in specific situations to challenge and modify negative beliefs. Trigger this technique when moving from talk to action—such as designing a small, low-barrier real-world test to challenge a client's belief that winter activities will bring zero enjoyment.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  },
+  {
+    "card_id": "CBT-T2-06",
+    "tier": "Tier 2: Situational / Special Cases",
+    "category": "Action-Oriented Intervention",
+    "title": "Systematic Exposure",
+    "trigger_condition": "Special situation: Client experiences acute fear, phobia, or persistent anxiety-driven avoidance.",
+    "keywords": [
+      "systematic exposure",
+      "gradual exposure",
+      "fear",
+      "anxiety management"
+    ],
+    "content": "Systematic Exposure involves gradual exposure to situations that cause fear or anxiety, allowing individuals to experience anxiety while learning how to manage it. Trigger this technique only when a client presents specific avoidance behaviors driven by fear or anxiety, ensuring a safe, step-by-step hierarchy.",
+    "source": "Lee et al. (2024), CACTUS Table 7"
+  }
+]

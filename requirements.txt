@@ -1,0 +1,3 @@
+openai>=2,<4
+python-dotenv>=1,<2
+fastembed==0.10.0
