@@ -30,7 +30,7 @@ PROMPTS = {
 }
 # Live conversation styles. PROMPTS above is also the historical experiment manifest.
 CHAT_PROMPTS = {
-    "basic": (
+    "basic": ( #ask, chat的預設風格
         "Answer directly and concisely, in a friendly tone."
         "\nIf the user shares a personal difficulty, even as a why-question, first reflect "
         "the specific feeling or situation they described. Often, simply listening, validating the feeling, "

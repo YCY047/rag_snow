@@ -72,3 +72,7 @@ QWEN_MODEL=<lab-model-id>
 
 開發時可用 `python vector_cards.py` 查看八題 BM25 與向量檢索比較，或用 `python snow.py retrieve-cards "I skipped my planned walk." --stage STAGE_2` 單獨查看 BM25 卡片排名。較早的 `snow.py experiment` 與 `score.py` 用於「Basic／Structured × 有無 RAG」的四組試跑，其資料與結果記錄於[早期實驗說明](experiments/README.md)及[早期分數](experiments/runs/scores.md)。
 
+三階段比較:
+1. baseline: 只看snow.py 的basic prompt
+2. baseline+ few shots: 加上dialogue database
+3. baseline+ few shots+ RAG: 加上知識庫database
