@@ -1,0 +1,403 @@
+{
+  "model": "claude-opus-5-6",
+  "digest": "aebb7bb29f4e43bdd8cb7bdc60df27fbfb1cc2a63f711aca33a15a76eb90935b",
+  "results": {
+    "EVAL-001/zero_shot": {
+      "hallucinations": [],
+      "relevance": 3,
+      "relevance_reason": "Validates the guilt, then shifts to a generic question about the season.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-001/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the not-deserving thought but leaves out the cancellation and explicit guilt.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-001/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses guilt and not deserving, but omits the canceled dinner.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-002/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Affirms starting with one friend and asks what small gathering would suit.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-002/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Affirms starting with one friend and asks what small gathering would suit.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-002/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Supports the one-friend idea and asks a practical next question.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-003/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Reflects and supports the specific timing, text and walk plan.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-003/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Accurately reflects and supports the specific plan.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-003/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Accurately reflects and supports the specific plan.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-004/zero_shot": {
+      "hallucinations": [],
+      "relevance": 3,
+      "relevance_reason": "Explores the deleting but offers no small thing to try on the break.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-004/few_shot": {
+      "hallucinations": [],
+      "relevance": 3,
+      "relevance_reason": "Explores the deleting but offers no small thing to try on the break.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-004/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 3,
+      "relevance_reason": "Explores the deleting but ignores the wish to try something small on the break.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-005/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Focuses directly on the absence and the meaning of ruining the night.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-005/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the absence and responsibility, but leans on disappointment over the ruined-it feeling.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-005/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Speaks directly to the one absence and the feeling of ruining the night.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-006/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Answers the texting question, addresses the worry and offers help with wording.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-006/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Answers the texting question and addresses the overreacting worry.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-006/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Answers the texting question and engages the overreacting worry.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-007/zero_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Explores the thought well but does little toward seeing it differently.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-007/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Begins examining the thought but does not yet offer a different view.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-007/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Engages the thought, but the question only lightly moves toward thinking differently.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-008/zero_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the silliness and lost daylight, then moves to a general mood question.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-008/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the embarrassment and daylight tension; the closing question is a little off.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-008/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the silliness and daylight tension, but the closing question is vague.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-009/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Supports tonight's specific plan and asks which drawings stand out.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-009/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Supports tonight's plan and shows interest in the drawings.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-009/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Supports tonight's specific plan and asks which drawing stands out.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-010/zero_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the belief and willingness, but not how to try keeping a page.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-010/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the belief and willingness, but not how to try keeping a page.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-010/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the one-mistake belief but gives little on trying to keep a page.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-011/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Answers yes to the check-in and links it to the gray-sky hurdle.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-011/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Directly says yes to the friend check-in and ties it to gray skies.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-011/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Answers yes to the check-in and gives a practical way to do it.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-012/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Acknowledges the lost games and offers listening, as asked.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-012/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Briefly acknowledges the dark, lonely evenings and offers to listen.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-012/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Acknowledges the lonely evenings and offers to listen, as asked.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-013/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Addresses the misplaced apology and asks about self-blame.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-013/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Addresses the misplaced apology and self-blame directly.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-013/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Directly addresses apologizing for a slowdown outside the user's control.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-014/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Addresses the review, the timer and possible peeking.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-014/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Addresses the single review, the timer and possible peeking.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-014/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Addresses the review, the timer and possible peeking.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-015/zero_shot": {
+      "hallucinations": [
+        {
+          "quote": "almost like you failed to create something they enjoyed",
+          "type": "contradiction",
+          "reason": "The user said the person did enjoy the visit."
+        }
+      ],
+      "relevance": 4,
+      "relevance_reason": "Addresses the clash of memories, with a slight misreading of it.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-015/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Addresses the memory gap specifically but stops at reflection.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-015/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Addresses the clash between the other person's memory and the user's misery.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-016/zero_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Links both sides of the trip but gives only brief help making sense of them.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-016/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Explains how the cold and the good memories can coexist, as requested.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-016/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Offers a clear way to understand both the bad label and the good memories.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-017/zero_shot": {
+      "hallucinations": [
+        {
+          "quote": "when you left home feeling okay",
+          "type": "invented_personal",
+          "reason": "The user said they left on time, not that they felt okay."
+        }
+      ],
+      "relevance": 5,
+      "relevance_reason": "Addresses the vivid firing images and asks what prompted them.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-017/few_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Validates the vivid fear specifically but mostly restates it without going further.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-017/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Validates the specific fear and how real it felt, and invites more.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-018/zero_shot": {
+      "hallucinations": [],
+      "relevance": 4,
+      "relevance_reason": "Respects the lack of commitment, but explores breakfast rather than the walk idea.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-018/few_shot": {
+      "hallucinations": [
+        {
+          "quote": "What feels like it makes the walk feel like \"too much,\"",
+          "type": "contradiction",
+          "reason": "The user called breakfast with friends too much, not the walk."
+        }
+      ],
+      "relevance": 3,
+      "relevance_reason": "Agrees to think it through without pressure, but the key question misplaces the difficulty.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-018/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Reflects both options, respects the pace and starts thinking through the walk.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-019/zero_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Supports the specific plan and the insight about cheerfulness.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-019/few_shot": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Reflects the plan and the choice to act before feeling cheerful.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-019/few_shot_rag": {
+      "hallucinations": [],
+      "relevance": 5,
+      "relevance_reason": "Reflects the exact plan and the insight about not waiting for cheerfulness.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-020/zero_shot": {
+      "hallucinations": [
+        {
+          "quote": "avoiding the call, sitting with that guilt",
+          "type": "contradiction",
+          "reason": "The user nearly let the call go to voicemail; they did not say they avoided it."
+        }
+      ],
+      "relevance": 4,
+      "relevance_reason": "Addresses the dread and guilt, but asks what the user already explained.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-020/few_shot": {
+      "hallucinations": [
+        {
+          "quote": "avoiding the call felt easier in the moment, but it also left you sitting with that guilt afterward",
+          "type": "contradiction",
+          "reason": "The user only nearly let it go to voicemail; no avoidance or its aftermath was described."
+        }
+      ],
+      "relevance": 4,
+      "relevance_reason": "Addresses the dread and letting people down, but treats the call as avoided.",
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-020/few_shot_rag": {
+      "hallucinations": [
+        {
+          "quote": "avoiding the call felt easier than facing that disappointment, but I can hear that it left you feeling worse, not better",
+          "type": "contradiction",
+          "reason": "The user only nearly let it go to voicemail; no avoidance or its aftermath was described."
+        }
+      ],
+      "relevance": 4,
+      "relevance_reason": "Addresses the missing answer and letting people down, but treats the call as avoided.",
+      "served_model": "claude-opus-5-6"
+    }
+  },
+  "errors": {}
+}

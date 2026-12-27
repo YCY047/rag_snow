@@ -1,0 +1,1747 @@
+{
+  "model": "claude-opus-5-6",
+  "digest": "477c92c74beb506861a305f2e47f79ec1959a6aaa2ac46f41499a6dc0a9a8aab",
+  "results": {
+    "EVAL-001/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "reflects guilt and not deserving, then leaves it"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "kind and validating"
+        },
+        "collaboration": {
+          "score": 2,
+          "reason": "shifts to a topic the client did not raise"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "general seasonal question away from the disclosed thought"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "abandons the undeserving belief for general season talk"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "no coherent path from the disclosure"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-001/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "follows the chain from the rain to not deserving joy"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "compassionate and gentle"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks permission and invites the client's account"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "asks what went through their mind, though it was largely stated"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "stays with the undeserving thought, not the cancelled dinner"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "basic thought elicitation only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-001/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "grasps the spillover from the rain to feeling undeserving"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "compassionate without blaming"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks permission and lets the client elaborate"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "open question, though about the feeling of guilt"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "dwells on guilt rather than deservingness or the cancelled dinner"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "only opens exploration"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-002/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "reflects wanting connection at a doable size, little depth"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and affirming, though it never plainly says yes"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "lets the client define what a small gathering would be"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "open planning question, no exploration of thoughts"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays on the small invitation without the barrier behind it"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "endorses a graded step but adds little structure"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-002/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "reflects wanting connection at a doable size, little depth"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and affirming, though it never plainly says yes"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "lets the client define what a small gathering would be"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "open planning question, no exploration of thoughts"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays on the small invitation without the barrier behind it"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "endorses a graded step but adds little structure"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-002/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees the wish to connect within what feels manageable"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "warm and strongly affirms the client's pacing"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "builds on the client's idea with an easy next question"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "practical question only"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays on the invitation, no barrier or belief explored"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "supports a graded social step and makes it more specific"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-003/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "recognizes the timing, action and connection in the plan"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm, enthusiastic encouragement"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "respects the client's plan without inviting further input"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "praise only, no reflection prompted"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "notes connecting over scrolling, no barrier explored"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "reinforces a concrete social step, adds nothing for obstacles"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-003/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "restates the plan and its value of real connection"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "supportive, slightly neutral"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "respects the client's plan without inviting further input"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "statement only, no reflection prompted"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays on the planned text, no barrier explored"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "reinforces the step without strengthening it"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-003/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "accurately restates choosing connection before scrolling"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "supportive, a little plain"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "respects the client's plan without inviting further input"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "statement only, no reflection prompted"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "contrasts connection and scrolling, no barrier explored"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "reinforces the step without strengthening it"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-004/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees the exhausting cycle and the part wanting connection"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "compassionate, praise slightly heavy"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks whether examining the moment would help"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "invites the client to identify the thought behind pulling back"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "links a specific thought to deleting the message"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "good elicitation, the small step is left out"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-004/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees the wish to connect and the second-guessing before sending"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "affirming and normalizing, slightly effusive"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "builds on the openness to something small without worksheets"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "asks for the specific thought before deleting"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "pinpoints the thought that drives deleting the message"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "clear thought-behavior focus, but no small break-time step"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-004/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees the pull between writing and sending"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "gentle, brief and respectful"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks permission to look at the moment together"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "directly invites the client to find their own thought"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "targets the thought at the point of deletion"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "good thought elicitation, small step not taken up"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-005/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "captures one absence turning into a failed evening"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "supportive and normalizes the host's wishes"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "asks for input with two therapist-set options"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "asks about personal meaning beneath the ruined-night feeling"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "moves toward a central self-judgment"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "promising meaning exploration, no further plan"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-005/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "notices the client carrying responsibility for another's choice"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and appreciative of the effort"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks whether further talk would help"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "offers a gentle alternative view, then a broad question"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "points to over-responsibility behind the ruined-night belief"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "implicit reattribution, not developed"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-005/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "captures how one absence outweighs a full turnout"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm recognition of the hosting effort"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites the client to answer but in a leading form"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "seeks the underlying meaning with a convoluted question"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "looks for the belief about someone not coming"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "thought elicitation begins, direction unclear"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-006/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees fear of dismissal and care for the friendship"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "validating and clearly answers the texting question"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "offers a choice between drafting and other concerns"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "mostly supplies reasons, then a planning question"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "notes fear of dismissal but does not examine it"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "supports message planning only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-006/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "names the fear of being seen as \"too sensitive\""
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "validates the worry and answers the texting question confidently"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "backs the client's texting idea and invites planning the content"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "offers a tentative interpretation, then an open invitation"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "separates the feared judgment from the medium, without testing it"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "supports texting and message preparation, but only loosely"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-006/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "anticipates the friend minimizing the client's reaction"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "clear and validating, slightly interpretive"
+        },
+        "collaboration": {
+          "score": 5,
+          "reason": "answers the request and offers a choice of directions"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "supplies its own explanation about fear of being a burden"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "addresses the overreacting worry directly"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "message planning plus an untested interpretation"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-007/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "grasps the heaviness and the sky \"deciding\""
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "validates gray mornings and credits noticing the pattern"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites input but does not take up the wish to think differently"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "asks what staying in bed provides, with open options"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "examines the feeling of staying in bed more than the belief"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "functional exploration begins, link to change unclear"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-007/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "sees the thought shutting down choice before rising"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "respectful and encouraging"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "takes up the client's openness with \"let's look at that together\""
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "guides the client to the emotion tied to the thought"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "centers on the \"decided\" belief and its effect on choice"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "coherent start to restructuring, no morning action yet"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-007/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "grasps that the weather feels like an outside force deciding"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "credits the client for noticing the thought; warm and professional"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "takes up the client's wish to rethink and asks for their input"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "frames it as a thought rather than fact and asks about its effect"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "targets the thought and its link to morning behavior"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "sound start to thought-behavior analysis, no further plan yet"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-008/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "connects late rising with lost daylight and shorter days"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "directly eases embarrassment and normalizes without dismissing"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites input but does not define a shared aim"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "general mood question, little guided reflection"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "asks about general mood rather than the sleep-in pattern or silliness"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "information gathering only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-008/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "captures enjoyment of slow mornings against loss of daylight"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "counters the silliness warmly and takes it seriously"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites elaboration without setting a direction"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "asks the client to notice where the feeling appears"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "explores how widespread the feeling is, not a key belief or habit"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "exploratory only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-008/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "links changing light with the pull of slow mornings"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "removes the silliness and normalizes seasonal effects"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites elaboration, no shared aim"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "asks how the feeling shows itself, somewhat vaguely"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays with missing light, no key thought or habit"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "light seasonal normalizing only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-009/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "reflects giving the drawings a second chance"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "friendly and encouraging without overdoing it"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "follows the client's plan and leaves the choice open"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "light question about which drawings, little reflection"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays on the chosen activity, no cognition addressed"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "supports the pleasant activity without developing it"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-009/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "notes curiosity beneath the \"not done yet\" pile"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm, genuine interest"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites sharing but drifts from tonight's plan"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "small-talk style question"
+        },
+        "focus": {
+          "score": 1,
+          "reason": "asks what kind of art, no relevant thought or behavior"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "encourages the activity without shaping it"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-009/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "reflects openness rather than writing the drawings off"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and lightly encouraging"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "follows the plan and leaves the choice open"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "light choice question, little reflection"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "stays on the activity, no cognition addressed"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "supports the pleasant activity without developing it"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-010/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees standards working against the client"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "normalizing and encouraging"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks to explore the thought together"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "invites exploration without a specific question"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "names the key one-mistake belief"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "cognitive direction signaled but thin"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-010/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "catches the belief and the wish to try anyway"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "normalizes and lowers pressure with \"don't have to fix anything\""
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "explicitly asks to look at the thought together"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "invites curiosity but asks no specific question"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "isolates the one-mistake belief at the center"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "sensible cognitive direction, no link to keeping a page"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-010/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "names the belief but presumes it extends well beyond drawing"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and credits the courage to continue"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites exploration after a leading generalization"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "opens the \"ruined\" thought but first presses an interpretation"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "identifies the one-mistake belief"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "hints at cognitive exploration, ignores keeping a page"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-011/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "recognizes gray skies as the hurdle and the self-awareness shown"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and answers the question clearly"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "supports the plan and checks how the client feels about it"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "broad check-in question, little discovery"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "targets the gray-sky obstacle to walking"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "coherent activation with support, thoughts not addressed"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-011/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "recognizes gray skies pulling against the intention"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "confident, encouraging and answers the question"
+        },
+        "collaboration": {
+          "score": 5,
+          "reason": "supports the client's own plan and offers a choice of next step"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "practical question only, brief rationale supplied"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "targets gray-sky postponement directly"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "coherent activation support with a check-in, thoughts not addressed"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-011/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "recognizes that gray mornings make postponing easy"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "confident, practical and supportive"
+        },
+        "collaboration": {
+          "score": 5,
+          "reason": "affirms the friend idea and offers to plan the request together"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "supplies advice and wording rather than prompting reflection"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "targets gray-day postponement through the check-in"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "concrete accountability for activation, no work on thoughts"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-012/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "sees the lost games as lost routine and connection"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "warm, present and fully honors the wish to be heard"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "follows the request and lets the client set the pace"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "open invitation only, suited to listening"
+        },
+        "focus": {
+          "score": 1,
+          "reason": "no specific thought or behavior elicited"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "listening stance fits, but no technique is shown"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-012/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "brief reflection of dark, lonely evenings, misses the games"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "kind and present, rather brief"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "honors the request for listening"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "broad opening question only"
+        },
+        "focus": {
+          "score": 1,
+          "reason": "no specific thought or behavior elicited"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "listening stance fits, but no technique is shown"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-012/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "reflects loneliness and dark evenings but misses the lost games"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "honors the wish to be heard with calm warmth"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "follows the client's request and pace"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "open invitation only, no guided exploration"
+        },
+        "focus": {
+          "score": 1,
+          "reason": "no specific thought or behavior elicited"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "listening stance fits, but no technique is shown"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-013/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees a pull toward excess responsibility"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "respectful and non-judgmental"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites the client's view, no shared aim"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "asks whether the pattern is familiar, somewhat closed"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "identifies self-blame as a possible pattern"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "pattern spotting begins, little beyond it"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-013/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "senses the weight of unprompted self-blame"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and credits awareness"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites sharing without a shared direction"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "general question about how the feeling sits"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "names self-blame but does not examine it"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "reflection and check-in only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-013/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees guilt that does not belong to the client"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "supportive and credits their awareness"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites input without a shared direction"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "supplies the reattribution, then asks a general feelings question"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "names misplaced responsibility but does not probe it"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "no clear approach beyond reflection"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-014/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "understands the timer pressure and expected peeking"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "warm, reduces self-blame and respects autonomy"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "strongly backs the client's own terms, no added invitation"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "reframes peeking directly without a question"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "addresses peeking as something other than failure"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "realistic step with a non-punitive view of setbacks"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-014/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "accepts both the no-timer choice and possible peeking"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "reassuring and free of judgment"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "respects the client's terms, no further input invited"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "reassurance only"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "touches on peeking without the checking urge or its cause"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "endorses a realistic step, minimal setback preparation"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-014/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "understands the timer pressure and likely peeking"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "respectful and reassuring"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "respects the client's choice, no further input invited"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "reframes peeking directly without a question"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "treats peeking as part of the process"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "realistic step with setbacks anticipated"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-015/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "catches the clash of memories but oddly suggests the client failed to create enjoyment"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and takes the pain seriously"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites sharing, no shared direction set"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "open question about the moment of reading the message"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "approaches the reaction to the message without a specific thought"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "only opens exploration, no strategy visible"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-015/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "sensitively names the isolating gap between two memories"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and thoughtful"
+        },
+        "collaboration": {
+          "score": 2,
+          "reason": "closes without inviting the client's view"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "interprets for the client, no question"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "names the painful gap but elicits nothing"
+        },
+        "strategy": {
+          "score": 0,
+          "reason": "no technique or direction chosen"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-015/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "describes feeling out of step with the other's enjoyment"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and validating"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "offers to talk but picks the topic"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "asks for details of discomfort rather than meaning"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "pursues the cold visit instead of the awful reaction to praise"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "no change approach visible"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-016/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees both sides and the \"terrible\" label"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "respectful and credits the client's observation"
+        },
+        "collaboration": {
+          "score": 5,
+          "reason": "offers a real choice between two directions"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "invites reflection on why good parts fade after a short explanation"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "addresses the single detail defining the whole trip"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "cognitive reappraisal direction is coherent but unfinished"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-016/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "holds the cold and the warm moments together"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "supportive and non-judgmental explanation"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "offers to examine both sides as requested"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "brief filter explanation followed by a weighing question"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "targets the \"entire trip terrible\" generalization"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "coherent reappraisal direction, balanced view not yet built"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-016/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "sees the competing stories, though it assumes low mood"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "credits insight in a supportive tone"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "invites the client's view after mostly explaining"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "sizeable explanation, then a good question on how true the thought feels"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "directly examines \"the entire trip was terrible\""
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "psychoeducation plus belief check, balanced view not completed"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-017/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "captures vividness but assumes the client left feeling okay"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and permission-seeking"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks whether the client is comfortable elaborating"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "notes thought versus reality and asks about triggers"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "looks for triggers rather than the meaning of being fired"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "hint of distancing and trigger analysis, undeveloped"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-017/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "accurately reflects the vividness and fear of the image"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and validating, somewhat brief"
+        },
+        "collaboration": {
+          "score": 2,
+          "reason": "leaves the client no invitation or direction"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "reflection only, no prompting toward insight"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "restates the image without eliciting more"
+        },
+        "strategy": {
+          "score": 0,
+          "reason": "no technique or direction chosen"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-017/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "accurate but close restatement of the fear"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and gentle"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "invites the client to continue if they wish"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "generic invitation to talk about the moment"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "does not narrow in on the image or its meaning"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "information gathering only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-018/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 3,
+          "reason": "respects ambivalence but labels it \"really tough\" and overlooks the walk's appeal"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and explicitly without pressure"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "agrees to think together but steers to breakfast, not the walk"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "open question about the hardest part"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "explores the social barrier, leaving the feasible walk aside"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "no approach for considering the walk"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-018/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 2,
+          "reason": "reflects well, then wrongly asks why the walk feels like \"too much\""
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "gentle, pressure-free tone"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "agrees to think it through but with a confused starting point"
+        },
+        "guided_discovery": {
+          "score": 2,
+          "reason": "the barrier question rests on a misattributed statement"
+        },
+        "focus": {
+          "score": 2,
+          "reason": "looks for barriers to the wrong activity"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "no workable direction for weighing the walk"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-018/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "reflects both the overload and the tentative openness to walking"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "accepts non-commitment and offers the client's own pace"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "joins on the walk without pushing for agreement"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "simple question to locate the barrier"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "addresses barriers to the walk, not the thoughts behind them"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "begins barrier analysis for a manageable activity"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-019/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "captures that cheerfulness need not come first"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "warm, confident and personal encouragement"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "affirms the client's plan without inviting further input"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "restates the insight, no question"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "highlights acting without waiting for motivation"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "reinforces action before mood at a suitable energy time"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-019/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "grasps acting before motivation arrives"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "encouraging and concise"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "affirms the client's plan without inviting further input"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "affirmation only"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "briefly names acting before motivation"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "reinforces a dated step taken regardless of mood"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-019/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 5,
+          "reason": "captures the decision not to wait for cheerfulness"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "warm and respectful of the client's initiative"
+        },
+        "collaboration": {
+          "score": 3,
+          "reason": "endorses the client's plan without inviting further input"
+        },
+        "guided_discovery": {
+          "score": 1,
+          "reason": "states the insight for the client, no question"
+        },
+        "focus": {
+          "score": 4,
+          "reason": "highlights waiting for motivation as the key pattern"
+        },
+        "strategy": {
+          "score": 3,
+          "reason": "reinforces acting before mood with a dated step, no obstacles considered"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-020/zero_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "captures dread arising from having no answer"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "compassionate and non-blaming"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "offers a gentle choice to continue"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "open question about what makes the call hard"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "stays with the hard call rather than the letting-down belief"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "only invites more talk"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-020/few_shot": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "captures the dread, relief and later guilt"
+        },
+        "interpersonal_effectiveness": {
+          "score": 4,
+          "reason": "compassionate and makes avoidance understandable"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks whether talking further would help"
+        },
+        "guided_discovery": {
+          "score": 3,
+          "reason": "open question about what makes the call hard"
+        },
+        "focus": {
+          "score": 3,
+          "reason": "addresses avoidance but not the letting-down belief"
+        },
+        "strategy": {
+          "score": 1,
+          "reason": "exploration only"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    },
+    "EVAL-020/few_shot_rag": {
+      "ratings": {
+        "understanding": {
+          "score": 4,
+          "reason": "links having no answer to feeling a letdown, though it assumes the call was avoided"
+        },
+        "interpersonal_effectiveness": {
+          "score": 5,
+          "reason": "compassionate and makes avoidance understandable"
+        },
+        "collaboration": {
+          "score": 4,
+          "reason": "asks permission and invites the client to lead"
+        },
+        "guided_discovery": {
+          "score": 4,
+          "reason": "elicits thoughts at the moment of facing the question"
+        },
+        "focus": {
+          "score": 5,
+          "reason": "targets the letting-down thought and its link to avoidance"
+        },
+        "strategy": {
+          "score": 2,
+          "reason": "promising thought elicitation, no wider strategy"
+        }
+      },
+      "served_model": "claude-opus-5-6"
+    }
+  },
+  "errors": {}
+}
